@@ -149,9 +149,11 @@ end
 
 % p-norm aggregation over elements, independently per mode
 p = opts.p; % 8 16 32
-Hp  = (sum(HashinIdx.^p, 1)).^(1/p);      % 1 x nmode
+Hs  = (sum(HashinIdx.^p, 1)).^(1/p);      % 1 x nmode, plain p-norm
+nrm = 1;  if strcmp(opts.agg_norm, 'mean'), nrm = numele^(-1/p); end   % (sum/N)^(1/p) = N^(-1/p) * sum^(1/p)
+Hp  = nrm * Hs;
 g   = Hp' - 1;                            % nmode x 1
-fac = (HashinIdx.^(p-1)) ./ (Hp.^(p-1));  % numele x nmode
+fac = nrm * (HashinIdx.^(p-1)) ./ (Hs.^(p-1));   % numele x nmode, dHp/dH_e
 
 FailIdx = HashinIdx; % per-element, per-mode aggregated index (for diagnostics/plotting)
 

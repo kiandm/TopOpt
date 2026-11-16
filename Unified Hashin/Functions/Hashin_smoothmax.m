@@ -124,9 +124,11 @@ for e = 1:numele
 end
 % p-norm aggregation over elements 
 p = opts.p; % 8 16 32
-Hp  = (sum(HashinIdx.^p))^(1/p);
+Hs  = (sum(HashinIdx.^p))^(1/p);          % plain p-norm
+nrm = 1;  if strcmp(opts.agg_norm, 'mean'), nrm = numele^(-1/p); end
+Hp  = nrm * Hs;
 g_h = Hp - 1;
-fac = (HashinIdx.^(p-1)) / (Hp^(p-1));
+fac = nrm * (HashinIdx.^(p-1)) / (Hs^(p-1));   % dHp/dH_e
 % HashinIdx_gp = HashinIdx; 
 % assemble adjoint RHS
 fadj = accumarray(edofMat(:), reshape(fac .* fadj_elem, [], 1), [size(U,1) 1]);

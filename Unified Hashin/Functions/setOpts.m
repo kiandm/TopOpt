@@ -19,6 +19,7 @@ d.q           = 0.8;         % stress relaxation exponent
 % ---- failure constraint --------------------------------------------------------------
 d.agg         = 'separated'; % 'separated': 4 Hashin modes, one p-norm each   |   'smoothmax': Dong-type, one p-norm
 d.p           = 8;           % p-norm exponent P, applied to the (linear) stress-ratio index
+d.agg_norm    = 'none';      % 'none' : g = (sum H^P) ^ (1/P) - 1 | 'mean' : g = (sum H^P / N) ^ (1/P) - 1, N = numele (void elements count; not conservative)
 d.gate        = 'sigmoid';   % separated only. 'sigmoid' (a cubic gate is added in Phase 2)
 d.k_gate      = 50;          % sigmoid sharpness [1/MPa]
 d.eps_max     = 1e-3;        % smoothmax only: smooth-max regularisation
@@ -69,6 +70,7 @@ oneOf(opts, 'gate',        {'sigmoid'}, '  (the cubic gate is added in Phase 2)'
 oneOf(opts, 'pcorr',       {'off'},     '  (the adaptive correction is added in Phase 2)');
 oneOf(opts, 'thetafilter', {'double'},  '  (the continuity filter is added in Phase 2)');
 oneOf(opts, 'projection',  {'heaviside', 'none'});
+oneOf(opts, 'agg_norm',    {'none', 'mean'});
 if opts.p < 1,                          error('setOpts:p', 'opts.p must be >= 1.'); end
 if opts.beta_max < opts.beta0,          error('setOpts:beta', 'opts.beta_max must be >= opts.beta0.'); end
 if opts.maxiter < 1 || opts.maxiter ~= round(opts.maxiter), error('setOpts:maxiter', 'opts.maxiter must be a positive integer.'); end
