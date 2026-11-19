@@ -72,6 +72,7 @@ oneOf(opts, 'thetafilter', {'double'},  '  (the continuity filter is added in Ph
 oneOf(opts, 'projection',  {'heaviside', 'none'});
 oneOf(opts, 'agg_norm',    {'none', 'mean'});
 if opts.p < 1,                          error('setOpts:p', 'opts.p must be >= 1.'); end
+if mod(opts.ndiv,5) ~= 0,              error('setOpts:ndiv', 'opts.ndiv must be a multiple of 5.'); end
 if opts.beta_max < opts.beta0,          error('setOpts:beta', 'opts.beta_max must be >= opts.beta0.'); end
 if opts.maxiter < 1 || opts.maxiter ~= round(opts.maxiter), error('setOpts:maxiter', 'opts.maxiter must be a positive integer.'); end
 if opts.win >= opts.maxiter,            error('setOpts:win', 'opts.win must be smaller than opts.maxiter.'); end

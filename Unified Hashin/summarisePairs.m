@@ -61,8 +61,10 @@ fprintf('\ndV is not averaged: it depends on where each run lands relative to it
 if doPlot
     figure;  hold on;  grid on
     plot(loads, V(:,1), '-o', 'DisplayName', aggs{1});  plot(loads, V(:,2), '-s', 'DisplayName', aggs{2});
-    plot(loads(stl(:,ia)), V(stl(:,ia), ia), 'k+', 'MarkerSize', 12, 'HandleVisibility', 'off');
-    for ia = 1:2, plot(loads(~feas(:,ia)), V(~feas(:,ia), ia), 'kx', 'MarkerSize', 12, 'HandleVisibility', 'off'); end
+    for ia = 1:2, ...
+        plot(loads(stl(:,ia)), V(stl(:,ia), ia), 'k+', 'MarkerSize', 12, 'HandleVisibility', 'off');    
+        plot(loads(~feas(:,ia)), V(~feas(:,ia), ia), 'kx', 'MarkerSize', 12, 'HandleVisibility', 'off');...
+    end
     xlabel('load\_scale');  ylabel('volume fraction V');  legend('Location', 'northwest');
     title(sprintf('four-mode cantilever, ndiv = %d  (x = own constraint violated by > %.2f)', ndiv, tolfeas));
 end

@@ -2,7 +2,7 @@ function out = gpEval(U, xphy, numele, gs, edofMat, matprop, strength, opts, dph
 % EXPERIMENT: GAUSS-POINT-level failure indices of a design, no aggregation.  Classical Hashin with HARD sign gating
 % (ft/fc by the sign of s1, mt/mc by the sign of s2) using the same relaxed stress x^q*C*eps as the optimiser, plus the
 % Dong-type index H_gp = smooth-max(FI_f, FI_m).  Max is over the Gauss points of elements with density > xmin_solid.
-if nargin < 11, xmin_solid = 0.5; end
+if nargin < 11, xmin_solid = 0.3; end
 Xt = strength.Xt; Xc = strength.Xc; Yt = strength.Yt; Yc = strength.Yc; S = strength.S;
 q = opts.q;  delta_f = opts.delta_frac*min(Xt,Xc);  delta_m = opts.delta_frac*min(Yt,Yc);  eps_max = opts.eps_max;
 E1 = matprop.E1; E2 = matprop.E2; nu12 = matprop.nu12; nu21 = matprop.nu21; G12 = matprop.G12;

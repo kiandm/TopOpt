@@ -2,7 +2,7 @@
 % By Zahur Ullah 21/5/2025 and edited to add Hashin stress-constraint by Kian Das 18/8/2026
 % Here it is optimising both density and theta for a fibre-reinforced composite in 2D
 % With Heaviside
-clearvars -except opts; clc;
+clearvars -except opts;
 tStart = tic;
 addpath('Functions')                 % forward slash: works on Windows, Linux and Octave
 %% Options: every run option lives in Functions/setOpts.m (defaults + validation).
@@ -70,8 +70,8 @@ xval = [x; theta];                           % Combine design variables
 % Bounds for densities and fiber directions
 xmin_x = 1e-4 * ones(numele,1);              % Lower bound for densities
 xmax_x = 1 * ones(numele,1);                 % Upper bound for densities
-xmin_theta = (0) * ones(numele,1);           % Lower bound for fiber directions
-xmax_theta =  (pi) * ones(numele,1);         % Upper bound for fiber directions
+xmin_theta = (theta_init - pi/2) * ones(numele,1);           % Lower bound for fiber directions
+xmax_theta = (theta_init + pi/2) * ones(numele,1);           % Upper bound for fiber directions
 if opts.theta_fixed, xmin_theta = theta - 1e-4; xmax_theta = theta + 1e-4; end   % frozen fibre angle: MMA may move it by 1e-4 rad at most
 %%
 % INITIALIZE MMA OPTIMIZER
