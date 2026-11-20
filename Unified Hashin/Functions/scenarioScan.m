@@ -4,9 +4,9 @@
 % g_k ~ 0 alone is not enough: a constraint can sit at 0 with a price of 1e-4 while compliance does the work.
 % Shadow prices are only meaningful in a CONVERGED run (at maxiter they saturate at hundreds when a constraint is violated).
 addpath('Functions');  if ~exist('Results','dir'), mkdir('Results'); end
-base      = struct('problem','cantilever','agg','separated','ndiv',50,'rmin_phys',4,'theta_init',0,'theta_fixed',true, ...
+base      = struct('problem','cantilever','agg','separated','ndiv',50,'rmin_phys',4,'theta_init',0,'theta_fixed',false, ...
                    'maxiter',1000,'beta_step',25,'win',20,'min_iter',0,'plot',false,'save',false);
-loads     = [0.35 0.5 0.65 0.8];       % load_scale
+loads     = [0.35 0.5 0.65 0.8 0.85 0.9];       % load_scale
 c_rels    = [10 30];                   % c_max / compliance of the solid starting design
 tol_lam   = 1e-3;
 modes     = {'ft','fc','mt','mc'};
