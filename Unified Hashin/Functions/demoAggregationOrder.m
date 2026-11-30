@@ -25,7 +25,7 @@ function demoAggregationOrder()
 
 % Crosses threshold at 97.07% allowable stress fraction with mode-collapsed (index squared, like-for-like with the
 % separated I = (s/X)^2 + (t/S)^2) vs 99.76% mode-separated.  (With the un-squared collapsed index it is 92.99%.)
-
+addpath('Functions')
 strength.Xt = 1062; strength.Xc = 610; strength.Yt = 31; strength.Yc = 118; strength.S = 72;
 Xt = strength.Xt; Yt = strength.Yt;
 o = setOpts();
