@@ -6,7 +6,8 @@
 addpath('Functions');  if ~exist('Results','dir'), mkdir('Results'); end
 %% settings (edit here)
 aggs  = {'separated', 'smoothmax'};
-loads = 0.76:0.01:0.90;                  % load_scale instances (0.74 - 0.86 was the feasible window in my ndiv = 50 runs)
+loads = [0.76 0.78 0.80];
+%loads = 0.76:0.01:0.90;                  % load_scale instances (0.74 - 0.86 was the feasible window in my ndiv = 50 runs)
 c_rel = 30;                              % c_max = c_rel * compliance of the solid starting design
 ndiv  = 50;                              % 50 reproduces my numbers (2 mm load patch); then repeat with 100
 base  = struct('problem','cantilever','ndiv',ndiv,'rmin_phys',4,'theta_init',0,'theta_fixed',false, ...

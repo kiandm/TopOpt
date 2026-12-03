@@ -1,0 +1,4 @@
+task 16 on cn009.ham8.dur.ac.uk, 1 cpu
+{Error using scenarioPairs
+task 16, but there are 6 runs: use --array=1-6
+} 
