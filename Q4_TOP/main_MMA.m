@@ -94,10 +94,10 @@ for it = 1:maxit
     % ----- Iteration history ----------------
     iterationHistory(it, :) = [it, c, sum(Ae.*x)/Atot, change];
     % ----- Quick plot -----------------------
-    %if mod(it,5)==1 || change<tol
-        %plotDensityMesh(nodes, enodes, x);
-        %drawnow;
-    %end
+    if mod(it,5)==1 || change<tol
+        plotDensityMesh(nodes, enodes, x);
+        drawnow;
+    end
     if change < tol
         break;
     end

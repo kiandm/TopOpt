@@ -14,7 +14,7 @@ function plotDensityMesh(nodes, enodes, x)
     %           'EdgeColor', [0.7 0.7 0.7], ...
     %           'LineWidth', 0.25);
     % end
-    patch('Faces', enodes, 'Vertices', nodes(:,2:3), 'FaceVertexCData', 1-x, 'FaceColor', 'flat', 'EdgeColor', [0.7 0.7 0.7], 'LineWidth', 0.25);
+    patch('Faces', enodes, 'Vertices', nodes(:,2:3), 'FaceVertexCData', x, 'FaceColor', 'flat', 'EdgeColor', [0.7 0.7 0.7], 'LineWidth', 0.25);
     axis equal tight off;
     title(sprintf('Density (vol=%.3f)', mean(x)));
     hold off;
