@@ -1,0 +1,4983 @@
+task 22 on cn048.ham8.dur.ac.uk, 1 cpu
+Options: agg=smoothmax  p=8  rmin_phys=4  c_max=1000  projection=heaviside  beta_max=32  maxiter=2   (opts stays in the workspace: "clear opts" returns to the defaults)
+crow = 29.214 (automatic)
+It 1: C = 176.951993, obj(V) = 1.000000, M = 0.000000, g_hs = 1.117981, Change = 0.300000, Change in x = 0.245207, Change in theta = 0.300000
+It 2: C = 201.000447, obj(V) = 0.936497, M = 23.722682, g_hs = -0.103392, Change = 0.250398, Change in x = 0.154283, Change in theta = 0.250398
+Exit: maxiter after 2 iterations | V = 0.9365 | c/c_max = 0.2010 | max(g) = -0.1034 | M = 23.72 %
+Elapsed time: 6.9 s
+Options: agg=smoothmax  p=8  rmin_phys=4  c_max=5308.56  projection=heaviside  beta_max=32  maxiter=1500   (opts stays in the workspace: "clear opts" returns to the defaults)
+crow = 155.083 (automatic)
+It 1: C = 176.951993, obj(V) = 1.000000, M = 0.000000, g_hs = 1.117981, Change = 0.300000, Change in x = 0.245207, Change in theta = 0.300000
+It 2: C = 201.000447, obj(V) = 0.936497, M = 23.722682, g_hs = -0.103392, Change = 0.250398, Change in x = 0.154283, Change in theta = 0.250398
+It 3: C = 279.495330, obj(V) = 0.833275, M = 55.393698, g_hs = 0.113544, Change = 0.133929, Change in x = 0.067899, Change in theta = 0.133929
+It 4: C = 329.708170, obj(V) = 0.786627, M = 66.874157, g_hs = -0.374843, Change = 0.056525, Change in x = 0.056525, Change in theta = 0.034963
+It 5: C = 402.418703, obj(V) = 0.735307, M = 77.523216, g_hs = -0.352070, Change = 0.054552, Change in x = 0.054552, Change in theta = 0.033784
+It 6: C = 493.733777, obj(V) = 0.685595, M = 85.807585, g_hs = -0.316363, Change = 0.050836, Change in x = 0.050836, Change in theta = 0.044536
+It 7: C = 598.484073, obj(V) = 0.639901, M = 91.667437, g_hs = -0.253106, Change = 0.045273, Change in x = 0.045273, Change in theta = 0.025082
+It 8: C = 701.153774, obj(V) = 0.601200, M = 95.333291, g_hs = -0.187914, Change = 0.040896, Change in x = 0.040896, Change in theta = 0.019167
+It 9: C = 800.155371, obj(V) = 0.568246, M = 97.502394, g_hs = -0.142536, Change = 0.037960, Change in x = 0.037960, Change in theta = 0.021599
+It 10: C = 897.302366, obj(V) = 0.539298, M = 98.650061, g_hs = -0.116228, Change = 0.037288, Change in x = 0.037288, Change in theta = 0.035616
+It 11: C = 1002.969506, obj(V) = 0.512601, M = 99.047452, g_hs = -0.095760, Change = 0.063392, Change in x = 0.040852, Change in theta = 0.063392
+It 12: C = 1119.275194, obj(V) = 0.486975, M = 98.833663, g_hs = -0.057622, Change = 0.091387, Change in x = 0.051502, Change in theta = 0.091387
+It 13: C = 1285.177875, obj(V) = 0.459734, M = 98.015904, g_hs = 0.004746, Change = 0.082260, Change in x = 0.051243, Change in theta = 0.082260
+It 14: C = 1397.720266, obj(V) = 0.438898, M = 96.897530, g_hs = 0.003656, Change = 0.038663, Change in x = 0.038663, Change in theta = 0.033395
+It 15: C = 1458.395162, obj(V) = 0.425129, M = 95.796656, g_hs = -0.016455, Change = 0.066055, Change in x = 0.042969, Change in theta = 0.066055
+It 16: C = 1568.089164, obj(V) = 0.408134, M = 94.321862, g_hs = 0.012416, Change = 0.074801, Change in x = 0.052823, Change in theta = 0.074801
+It 17: C = 1683.568834, obj(V) = 0.391754, M = 92.608194, g_hs = 0.046722, Change = 0.079206, Change in x = 0.054634, Change in theta = 0.079206
+It 18: C = 1846.464016, obj(V) = 0.373656, M = 90.478770, g_hs = 0.114153, Change = 0.115752, Change in x = 0.075794, Change in theta = 0.115752
+It 19: C = 2087.776126, obj(V) = 0.352440, M = 87.730986, g_hs = 0.169362, Change = 0.076751, Change in x = 0.069260, Change in theta = 0.076751
+It 20: C = 1917.742269, obj(V) = 0.357804, M = 87.783618, g_hs = 0.052384, Change = 0.048292, Change in x = 0.048292, Change in theta = 0.038886
+It 21: C = 1876.928131, obj(V) = 0.354964, M = 86.926678, g_hs = 0.000469, Change = 0.032191, Change in x = 0.032191, Change in theta = 0.026794
+It 22: C = 1914.141382, obj(V) = 0.348098, M = 85.548248, g_hs = -0.018222, Change = 0.030002, Change in x = 0.030002, Change in theta = 0.028414
+It 23: C = 1960.514217, obj(V) = 0.340077, M = 83.937696, g_hs = -0.022434, Change = 0.028214, Change in x = 0.028214, Change in theta = 0.026365
+It 24: C = 2016.919219, obj(V) = 0.331895, M = 82.244676, g_hs = -0.022903, Change = 0.026942, Change in x = 0.026942, Change in theta = 0.026294
+It 25: C = 2071.710306, obj(V) = 0.323853, M = 80.493077, g_hs = -0.020933, Change = 0.027852, Change in x = 0.027852, Change in theta = 0.022333
+   >>> Beta updated to: 1.500000e+00
+It 26: C = 2306.537153, obj(V) = 0.305494, M = 76.495916, g_hs = 0.038129, Change = 0.051067, Change in x = 0.035126, Change in theta = 0.051067
+It 27: C = 2273.425264, obj(V) = 0.302337, M = 75.662301, g_hs = 0.021416, Change = 0.056443, Change in x = 0.042435, Change in theta = 0.056443
+It 28: C = 2343.746531, obj(V) = 0.293290, M = 73.576944, g_hs = 0.073017, Change = 0.089609, Change in x = 0.058193, Change in theta = 0.089609
+It 29: C = 2691.678592, obj(V) = 0.274369, M = 70.361901, g_hs = 0.359582, Change = 0.085882, Change in x = 0.074666, Change in theta = 0.085882
+It 30: C = 3674.154601, obj(V) = 0.238831, M = 64.081981, g_hs = 0.680258, Change = 0.125356, Change in x = 0.074437, Change in theta = 0.125356
+It 31: C = 4656.523050, obj(V) = 0.214980, M = 59.471831, g_hs = 1.101661, Change = 0.104760, Change in x = 0.104760, Change in theta = 0.092302
+It 32: C = 5209.013875, obj(V) = 0.204701, M = 57.416750, g_hs = 1.150313, Change = 0.143620, Change in x = 0.132755, Change in theta = 0.143620
+It 33: C = 3715.616323, obj(V) = 0.234380, M = 62.047979, g_hs = 0.823077, Change = 0.154242, Change in x = 0.112878, Change in theta = 0.154242
+It 34: C = 3597.099302, obj(V) = 0.232171, M = 61.473579, g_hs = 0.520881, Change = 0.086911, Change in x = 0.086911, Change in theta = 0.086900
+It 35: C = 2966.303211, obj(V) = 0.246670, M = 63.148907, g_hs = 0.250198, Change = 0.065590, Change in x = 0.065590, Change in theta = 0.048295
+It 36: C = 2571.525115, obj(V) = 0.258145, M = 64.410833, g_hs = 0.126945, Change = 0.056035, Change in x = 0.056035, Change in theta = 0.054084
+It 37: C = 2273.187018, obj(V) = 0.268224, M = 65.185188, g_hs = 0.025039, Change = 0.032732, Change in x = 0.028425, Change in theta = 0.032732
+It 38: C = 2278.294215, obj(V) = 0.267215, M = 64.765597, g_hs = 0.002512, Change = 0.028094, Change in x = 0.028094, Change in theta = 0.021835
+It 39: C = 2290.796449, obj(V) = 0.265715, M = 64.313714, g_hs = -0.003002, Change = 0.025842, Change in x = 0.025842, Change in theta = 0.010308
+It 40: C = 2306.363898, obj(V) = 0.264114, M = 63.839889, g_hs = -0.004238, Change = 0.027296, Change in x = 0.027296, Change in theta = 0.010210
+It 41: C = 2320.059252, obj(V) = 0.262464, M = 63.337751, g_hs = -0.004447, Change = 0.027231, Change in x = 0.027231, Change in theta = 0.009846
+It 42: C = 2330.544782, obj(V) = 0.260823, M = 62.823581, g_hs = -0.004567, Change = 0.020841, Change in x = 0.020841, Change in theta = 0.011901
+It 43: C = 2338.123561, obj(V) = 0.259181, M = 62.306297, g_hs = -0.004559, Change = 0.018945, Change in x = 0.018945, Change in theta = 0.013406
+It 44: C = 2342.144164, obj(V) = 0.257506, M = 61.768889, g_hs = -0.004744, Change = 0.018857, Change in x = 0.018857, Change in theta = 0.013847
+It 45: C = 2345.132702, obj(V) = 0.255770, M = 61.209086, g_hs = -0.004926, Change = 0.020500, Change in x = 0.020500, Change in theta = 0.013184
+It 46: C = 2348.733593, obj(V) = 0.254038, M = 60.658598, g_hs = -0.004744, Change = 0.022988, Change in x = 0.022988, Change in theta = 0.012389
+It 47: C = 2352.416886, obj(V) = 0.252307, M = 60.104436, g_hs = -0.004401, Change = 0.022275, Change in x = 0.022275, Change in theta = 0.013928
+It 48: C = 2356.495626, obj(V) = 0.250516, M = 59.546318, g_hs = -0.002460, Change = 0.022677, Change in x = 0.020639, Change in theta = 0.022677
+It 49: C = 2365.546150, obj(V) = 0.248570, M = 58.965902, g_hs = 0.001249, Change = 0.022817, Change in x = 0.020665, Change in theta = 0.022817
+It 50: C = 2372.764426, obj(V) = 0.246562, M = 58.367408, g_hs = 0.005304, Change = 0.040277, Change in x = 0.028727, Change in theta = 0.040277
+   >>> Beta updated to: 2.250000e+00
+It 51: C = 2778.718312, obj(V) = 0.230766, M = 54.465237, g_hs = 0.161071, Change = 0.056233, Change in x = 0.056233, Change in theta = 0.052499
+It 52: C = 2641.809269, obj(V) = 0.232677, M = 54.958232, g_hs = 0.108654, Change = 0.058406, Change in x = 0.058406, Change in theta = 0.054442
+It 53: C = 2589.736859, obj(V) = 0.231257, M = 54.472443, g_hs = 0.079936, Change = 0.042175, Change in x = 0.039378, Change in theta = 0.042175
+It 54: C = 2328.755360, obj(V) = 0.238295, M = 54.952537, g_hs = 0.000082, Change = 0.044470, Change in x = 0.026712, Change in theta = 0.044470
+It 55: C = 2359.263785, obj(V) = 0.235786, M = 54.428766, g_hs = 0.003086, Change = 0.018549, Change in x = 0.015051, Change in theta = 0.018549
+It 56: C = 2345.552276, obj(V) = 0.235162, M = 54.142205, g_hs = -0.002849, Change = 0.015503, Change in x = 0.015503, Change in theta = 0.011114
+It 57: C = 2345.591391, obj(V) = 0.234056, M = 53.794683, g_hs = -0.003448, Change = 0.015839, Change in x = 0.015839, Change in theta = 0.010563
+It 58: C = 2346.559959, obj(V) = 0.232852, M = 53.414798, g_hs = -0.003704, Change = 0.015754, Change in x = 0.015754, Change in theta = 0.009649
+It 59: C = 2346.849259, obj(V) = 0.231564, M = 53.003594, g_hs = -0.004015, Change = 0.015817, Change in x = 0.015817, Change in theta = 0.010611
+It 60: C = 2346.863695, obj(V) = 0.230198, M = 52.567739, g_hs = -0.004115, Change = 0.015850, Change in x = 0.015850, Change in theta = 0.013674
+It 61: C = 2347.481244, obj(V) = 0.228788, M = 52.121283, g_hs = -0.003950, Change = 0.023954, Change in x = 0.015788, Change in theta = 0.023954
+It 62: C = 2347.682434, obj(V) = 0.227327, M = 51.651516, g_hs = -0.003878, Change = 0.015879, Change in x = 0.015879, Change in theta = 0.014910
+It 63: C = 2347.200680, obj(V) = 0.225831, M = 51.162306, g_hs = -0.004145, Change = 0.017555, Change in x = 0.017555, Change in theta = 0.014948
+It 64: C = 2345.441072, obj(V) = 0.224295, M = 50.656988, g_hs = -0.003839, Change = 0.017403, Change in x = 0.016360, Change in theta = 0.017403
+It 65: C = 2348.333274, obj(V) = 0.222667, M = 50.154600, g_hs = -0.001924, Change = 0.022560, Change in x = 0.022560, Change in theta = 0.018341
+It 66: C = 2349.768661, obj(V) = 0.220888, M = 49.594096, g_hs = 0.001365, Change = 0.031374, Change in x = 0.016920, Change in theta = 0.031374
+It 67: C = 2352.265679, obj(V) = 0.219264, M = 49.109467, g_hs = 0.002370, Change = 0.060645, Change in x = 0.025654, Change in theta = 0.060645
+It 68: C = 2353.923258, obj(V) = 0.217373, M = 48.500212, g_hs = 0.011164, Change = 0.083313, Change in x = 0.043030, Change in theta = 0.083313
+It 69: C = 2424.978918, obj(V) = 0.213519, M = 47.786805, g_hs = 0.036686, Change = 0.054901, Change in x = 0.051146, Change in theta = 0.054901
+It 70: C = 2394.741457, obj(V) = 0.212511, M = 47.252791, g_hs = 0.026769, Change = 0.029517, Change in x = 0.023894, Change in theta = 0.029517
+It 71: C = 2331.223341, obj(V) = 0.213610, M = 47.090876, g_hs = 0.000417, Change = 0.016696, Change in x = 0.016696, Change in theta = 0.009260
+It 72: C = 2319.355279, obj(V) = 0.212468, M = 46.648712, g_hs = -0.003241, Change = 0.016333, Change in x = 0.016333, Change in theta = 0.009638
+It 73: C = 2319.556211, obj(V) = 0.211151, M = 46.218695, g_hs = -0.004244, Change = 0.016600, Change in x = 0.016600, Change in theta = 0.006473
+It 74: C = 2319.444245, obj(V) = 0.209766, M = 45.765697, g_hs = -0.004368, Change = 0.016636, Change in x = 0.016636, Change in theta = 0.006447
+It 75: C = 2319.783321, obj(V) = 0.208388, M = 45.310675, g_hs = -0.004341, Change = 0.016646, Change in x = 0.016646, Change in theta = 0.009522
+   >>> Beta updated to: 3.375000e+00
+It 76: C = 2728.081912, obj(V) = 0.192557, M = 40.102929, g_hs = 0.278387, Change = 0.087427, Change in x = 0.081445, Change in theta = 0.087427
+It 77: C = 3542.334456, obj(V) = 0.176501, M = 39.464138, g_hs = 0.463095, Change = 0.113240, Change in x = 0.113240, Change in theta = 0.100941
+It 78: C = 3014.478052, obj(V) = 0.179731, M = 40.035963, g_hs = 0.302881, Change = 0.083903, Change in x = 0.083903, Change in theta = 0.062762
+It 79: C = 2645.301039, obj(V) = 0.187698, M = 40.554658, g_hs = 0.149139, Change = 0.081440, Change in x = 0.081440, Change in theta = 0.070493
+It 80: C = 2302.614500, obj(V) = 0.194470, M = 40.814727, g_hs = 0.047825, Change = 0.062208, Change in x = 0.054728, Change in theta = 0.062208
+It 81: C = 2409.396567, obj(V) = 0.190770, M = 40.298935, g_hs = 0.057439, Change = 0.040619, Change in x = 0.040619, Change in theta = 0.037478
+It 82: C = 2282.827479, obj(V) = 0.193616, M = 40.196426, g_hs = 0.005406, Change = 0.019685, Change in x = 0.019685, Change in theta = 0.018519
+It 83: C = 2272.287395, obj(V) = 0.193016, M = 39.875379, g_hs = -0.002180, Change = 0.016688, Change in x = 0.016688, Change in theta = 0.014644
+It 84: C = 2277.000692, obj(V) = 0.192086, M = 39.566006, g_hs = -0.002980, Change = 0.017216, Change in x = 0.017216, Change in theta = 0.010656
+It 85: C = 2277.444143, obj(V) = 0.191135, M = 39.248394, g_hs = -0.003165, Change = 0.016024, Change in x = 0.016024, Change in theta = 0.014473
+It 86: C = 2278.955434, obj(V) = 0.190182, M = 38.938197, g_hs = -0.003233, Change = 0.016681, Change in x = 0.016681, Change in theta = 0.008300
+It 87: C = 2278.309964, obj(V) = 0.189228, M = 38.623058, g_hs = -0.003174, Change = 0.015642, Change in x = 0.015064, Change in theta = 0.015642
+It 88: C = 2279.332236, obj(V) = 0.188267, M = 38.317346, g_hs = -0.003149, Change = 0.018887, Change in x = 0.018887, Change in theta = 0.007299
+It 89: C = 2277.688421, obj(V) = 0.187267, M = 37.979273, g_hs = -0.002804, Change = 0.023644, Change in x = 0.015969, Change in theta = 0.023644
+It 90: C = 2281.148626, obj(V) = 0.186228, M = 37.681617, g_hs = -0.001934, Change = 0.026825, Change in x = 0.026825, Change in theta = 0.012348
+It 91: C = 2280.708233, obj(V) = 0.185152, M = 37.313097, g_hs = -0.000538, Change = 0.022235, Change in x = 0.017625, Change in theta = 0.022235
+It 92: C = 2282.581904, obj(V) = 0.184152, M = 37.047204, g_hs = -0.000607, Change = 0.026089, Change in x = 0.026089, Change in theta = 0.008932
+It 93: C = 2277.645424, obj(V) = 0.183265, M = 36.706647, g_hs = -0.001816, Change = 0.015656, Change in x = 0.015656, Change in theta = 0.009441
+It 94: C = 2273.849547, obj(V) = 0.182396, M = 36.424455, g_hs = -0.002382, Change = 0.017293, Change in x = 0.017293, Change in theta = 0.010434
+It 95: C = 2274.290350, obj(V) = 0.181483, M = 36.123193, g_hs = -0.001899, Change = 0.018152, Change in x = 0.015587, Change in theta = 0.018152
+It 96: C = 2272.215021, obj(V) = 0.180568, M = 35.836908, g_hs = -0.001488, Change = 0.020260, Change in x = 0.015293, Change in theta = 0.020260
+It 97: C = 2271.379597, obj(V) = 0.179729, M = 35.552511, g_hs = -0.002326, Change = 0.016684, Change in x = 0.016684, Change in theta = 0.010003
+It 98: C = 2268.022963, obj(V) = 0.178889, M = 35.266314, g_hs = -0.002820, Change = 0.016073, Change in x = 0.016073, Change in theta = 0.009172
+It 99: C = 2267.481801, obj(V) = 0.178035, M = 34.980351, g_hs = -0.003058, Change = 0.015669, Change in x = 0.015669, Change in theta = 0.008392
+It 100: C = 2265.673185, obj(V) = 0.177171, M = 34.694599, g_hs = -0.003075, Change = 0.015422, Change in x = 0.015422, Change in theta = 0.008207
+   >>> Beta updated to: 5.062500e+00
+It 101: C = 2563.036499, obj(V) = 0.164478, M = 28.774759, g_hs = 0.418343, Change = 0.108892, Change in x = 0.108892, Change in theta = 0.082861
+It 102: C = 4316.621098, obj(V) = 0.140318, M = 28.004073, g_hs = 2.007159, Change = 0.075383, Change in x = 0.075383, Change in theta = 0.019643
+It 103: C = 5317.780370, obj(V) = 0.124136, M = 26.933922, g_hs = 1.573877, Change = 0.098309, Change in x = 0.087109, Change in theta = 0.098309
+It 104: C = 5223.543768, obj(V) = 0.122520, M = 27.360571, g_hs = 1.327570, Change = 0.135820, Change in x = 0.127164, Change in theta = 0.135820
+It 105: C = 4186.641029, obj(V) = 0.134110, M = 28.065502, g_hs = 1.031660, Change = 0.063350, Change in x = 0.063350, Change in theta = 0.034682
+It 106: C = 5230.984463, obj(V) = 0.120357, M = 27.030568, g_hs = 1.335269, Change = 0.147178, Change in x = 0.147178, Change in theta = 0.124442
+It 107: C = 3470.406727, obj(V) = 0.139920, M = 28.491120, g_hs = 0.596462, Change = 0.130583, Change in x = 0.130583, Change in theta = 0.078749
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.039533e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.039225e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 108: C = 2539.960800, obj(V) = 0.152778, M = 29.134318, g_hs = 0.244940, Change = 0.071052, Change in x = 0.071052, Change in theta = 0.054218
+It 109: C = 2178.204242, obj(V) = 0.161724, M = 29.120557, g_hs = 0.048420, Change = 0.036828, Change in x = 0.034659, Change in theta = 0.036828
+It 110: C = 2125.923748, obj(V) = 0.163049, M = 29.009932, g_hs = 0.005916, Change = 0.037813, Change in x = 0.015524, Change in theta = 0.037813
+It 111: C = 2149.381142, obj(V) = 0.162478, M = 28.891843, g_hs = 0.001590, Change = 0.026494, Change in x = 0.015526, Change in theta = 0.026494
+It 112: C = 2155.448691, obj(V) = 0.162051, M = 28.779123, g_hs = -0.000864, Change = 0.016864, Change in x = 0.016864, Change in theta = 0.010631
+It 113: C = 2162.781990, obj(V) = 0.161582, M = 28.663957, g_hs = -0.001685, Change = 0.015646, Change in x = 0.015646, Change in theta = 0.010665
+It 114: C = 2168.467895, obj(V) = 0.161067, M = 28.539098, g_hs = -0.001819, Change = 0.015275, Change in x = 0.015275, Change in theta = 0.009230
+It 115: C = 2173.340161, obj(V) = 0.160541, M = 28.407774, g_hs = -0.001879, Change = 0.015300, Change in x = 0.015300, Change in theta = 0.009956
+It 116: C = 2176.908378, obj(V) = 0.160001, M = 28.265435, g_hs = -0.001949, Change = 0.016513, Change in x = 0.016513, Change in theta = 0.010922
+It 117: C = 2180.104686, obj(V) = 0.159453, M = 28.121689, g_hs = -0.001929, Change = 0.015850, Change in x = 0.015850, Change in theta = 0.011007
+It 118: C = 2183.429933, obj(V) = 0.158904, M = 27.970711, g_hs = -0.001784, Change = 0.015701, Change in x = 0.015188, Change in theta = 0.015701
+It 119: C = 2186.908356, obj(V) = 0.158330, M = 27.821396, g_hs = -0.000903, Change = 0.014848, Change in x = 0.014848, Change in theta = 0.014570
+It 120: C = 2191.024419, obj(V) = 0.157692, M = 27.658111, g_hs = 0.001641, Change = 0.028149, Change in x = 0.016933, Change in theta = 0.028149
+It 121: C = 2197.030761, obj(V) = 0.156998, M = 27.513981, g_hs = 0.004291, Change = 0.019023, Change in x = 0.014122, Change in theta = 0.019023
+It 122: C = 2195.575100, obj(V) = 0.156498, M = 27.363377, g_hs = 0.004560, Change = 0.038563, Change in x = 0.022650, Change in theta = 0.038563
+It 123: C = 2208.244373, obj(V) = 0.155802, M = 27.227909, g_hs = 0.009681, Change = 0.052965, Change in x = 0.017638, Change in theta = 0.052965
+It 124: C = 2220.885397, obj(V) = 0.154931, M = 27.055465, g_hs = 0.017721, Change = 0.044979, Change in x = 0.018561, Change in theta = 0.044979
+It 125: C = 2231.959028, obj(V) = 0.154359, M = 26.917546, g_hs = 0.018200, Change = 0.046058, Change in x = 0.015679, Change in theta = 0.046058
+   >>> Beta updated to: 7.593750e+00
+It 126: C = 2366.208909, obj(V) = 0.146813, M = 21.423382, g_hs = 0.506505, Change = 0.103929, Change in x = 0.103929, Change in theta = 0.070442
+It 127: C = 2960.404561, obj(V) = 0.133518, M = 22.036350, g_hs = 0.760241, Change = 0.108320, Change in x = 0.087126, Change in theta = 0.108320
+It 128: C = 3333.158304, obj(V) = 0.123807, M = 22.080621, g_hs = 0.996255, Change = 0.100504, Change in x = 0.100504, Change in theta = 0.088034
+It 129: C = 3973.234399, obj(V) = 0.117408, M = 21.575807, g_hs = 1.085849, Change = 0.108068, Change in x = 0.108068, Change in theta = 0.070039
+It 130: C = 3125.144773, obj(V) = 0.130882, M = 21.814486, g_hs = 0.606519, Change = 0.148155, Change in x = 0.148155, Change in theta = 0.084852
+It 131: C = 2240.115184, obj(V) = 0.144987, M = 22.092423, g_hs = 0.176654, Change = 0.050860, Change in x = 0.050860, Change in theta = 0.043239
+It 132: C = 2095.787923, obj(V) = 0.146962, M = 22.225621, g_hs = 0.065427, Change = 0.057258, Change in x = 0.057258, Change in theta = 0.041308
+It 133: C = 2029.024945, obj(V) = 0.147976, M = 22.236615, g_hs = 0.019058, Change = 0.045422, Change in x = 0.020277, Change in theta = 0.045422
+It 134: C = 2018.072995, obj(V) = 0.147716, M = 22.265540, g_hs = 0.005548, Change = 0.046679, Change in x = 0.016792, Change in theta = 0.046679
+It 135: C = 2024.794353, obj(V) = 0.147265, M = 22.266246, g_hs = 0.002233, Change = 0.030766, Change in x = 0.014849, Change in theta = 0.030766
+It 136: C = 2029.110337, obj(V) = 0.146943, M = 22.251491, g_hs = -0.000836, Change = 0.015883, Change in x = 0.015883, Change in theta = 0.013156
+It 137: C = 2037.037572, obj(V) = 0.146533, M = 22.231582, g_hs = -0.001103, Change = 0.016238, Change in x = 0.013885, Change in theta = 0.016238
+It 138: C = 2045.753371, obj(V) = 0.146120, M = 22.199891, g_hs = -0.000905, Change = 0.017948, Change in x = 0.013570, Change in theta = 0.017948
+It 139: C = 2054.603241, obj(V) = 0.145712, M = 22.161387, g_hs = -0.000517, Change = 0.021518, Change in x = 0.013884, Change in theta = 0.021518
+It 140: C = 2060.215380, obj(V) = 0.145316, M = 22.115694, g_hs = -0.000475, Change = 0.014790, Change in x = 0.013736, Change in theta = 0.014790
+It 141: C = 2067.842776, obj(V) = 0.144924, M = 22.064184, g_hs = -0.000314, Change = 0.018748, Change in x = 0.014823, Change in theta = 0.018748
+It 142: C = 2072.486270, obj(V) = 0.144472, M = 22.004679, g_hs = 0.001670, Change = 0.019443, Change in x = 0.015318, Change in theta = 0.019443
+It 143: C = 2088.855418, obj(V) = 0.143935, M = 21.948493, g_hs = 0.006725, Change = 0.025303, Change in x = 0.018647, Change in theta = 0.025303
+It 144: C = 2093.256453, obj(V) = 0.143265, M = 21.856118, g_hs = 0.011926, Change = 0.030729, Change in x = 0.018717, Change in theta = 0.030729
+It 145: C = 2103.983971, obj(V) = 0.142968, M = 21.826036, g_hs = 0.010087, Change = 0.028445, Change in x = 0.020964, Change in theta = 0.028445
+It 146: C = 2090.008811, obj(V) = 0.142794, M = 21.726074, g_hs = 0.005613, Change = 0.024816, Change in x = 0.024816, Change in theta = 0.018142
+It 147: C = 2097.485224, obj(V) = 0.142501, M = 21.655841, g_hs = 0.005358, Change = 0.022820, Change in x = 0.017036, Change in theta = 0.022820
+It 148: C = 2090.546411, obj(V) = 0.142253, M = 21.603160, g_hs = 0.003616, Change = 0.029460, Change in x = 0.014737, Change in theta = 0.029460
+It 149: C = 2093.935072, obj(V) = 0.142033, M = 21.515747, g_hs = 0.002468, Change = 0.037292, Change in x = 0.013529, Change in theta = 0.037292
+It 150: C = 2093.555806, obj(V) = 0.141729, M = 21.467684, g_hs = 0.003893, Change = 0.037514, Change in x = 0.017753, Change in theta = 0.037514
+   >>> Beta updated to: 1.139062e+01
+It 151: C = 2095.221806, obj(V) = 0.137654, M = 17.025933, g_hs = 0.480595, Change = 0.085681, Change in x = 0.085681, Change in theta = 0.063188
+It 152: C = 2772.566207, obj(V) = 0.125063, M = 17.529874, g_hs = 1.099406, Change = 0.102326, Change in x = 0.096934, Change in theta = 0.102326
+It 153: C = 4330.728302, obj(V) = 0.108731, M = 17.371784, g_hs = 2.977961, Change = 0.069908, Change in x = 0.069908, Change in theta = 0.046690
+It 154: C = 5529.510389, obj(V) = 0.099308, M = 17.052762, g_hs = 3.675750, Change = 0.069296, Change in x = 0.069296, Change in theta = 0.057002
+It 155: C = 5561.891102, obj(V) = 0.095899, M = 16.953187, g_hs = 2.579281, Change = 0.126062, Change in x = 0.126062, Change in theta = 0.065984
+It 156: C = 5293.967004, obj(V) = 0.098859, M = 16.842102, g_hs = 2.188555, Change = 0.130402, Change in x = 0.130402, Change in theta = 0.072237
+It 157: C = 5154.785712, obj(V) = 0.099519, M = 16.723465, g_hs = 2.096240, Change = 0.112698, Change in x = 0.112698, Change in theta = 0.104213
+It 158: C = 3345.679380, obj(V) = 0.113549, M = 17.234688, g_hs = 1.216193, Change = 0.152099, Change in x = 0.152099, Change in theta = 0.134858
+It 159: C = 2587.814761, obj(V) = 0.122816, M = 17.370043, g_hs = 0.657728, Change = 0.103609, Change in x = 0.097216, Change in theta = 0.103609
+It 160: C = 2009.363929, obj(V) = 0.133141, M = 17.078158, g_hs = 0.317609, Change = 0.064595, Change in x = 0.064595, Change in theta = 0.061320
+It 161: C = 1946.477199, obj(V) = 0.135687, M = 17.091038, g_hs = 0.176103, Change = 0.039989, Change in x = 0.039989, Change in theta = 0.037757
+It 162: C = 1747.594559, obj(V) = 0.140276, M = 17.080654, g_hs = 0.038149, Change = 0.049674, Change in x = 0.049674, Change in theta = 0.022853
+It 163: C = 1751.424004, obj(V) = 0.140194, M = 17.130744, g_hs = 0.005774, Change = 0.029093, Change in x = 0.029093, Change in theta = 0.016856
+It 164: C = 1783.857425, obj(V) = 0.139063, M = 17.136881, g_hs = 0.003414, Change = 0.025831, Change in x = 0.020877, Change in theta = 0.025831
+It 165: C = 1810.749760, obj(V) = 0.138325, M = 17.192248, g_hs = 0.004286, Change = 0.030393, Change in x = 0.017773, Change in theta = 0.030393
+It 166: C = 1832.838262, obj(V) = 0.137617, M = 17.223265, g_hs = 0.007456, Change = 0.026705, Change in x = 0.014914, Change in theta = 0.026705
+It 167: C = 1847.742924, obj(V) = 0.137347, M = 17.246720, g_hs = 0.002338, Change = 0.022654, Change in x = 0.011867, Change in theta = 0.022654
+It 168: C = 1859.321429, obj(V) = 0.136989, M = 17.265166, g_hs = 0.001482, Change = 0.029657, Change in x = 0.012982, Change in theta = 0.029657
+It 169: C = 1874.481700, obj(V) = 0.136644, M = 17.296145, g_hs = 0.001365, Change = 0.019479, Change in x = 0.013675, Change in theta = 0.019479
+It 170: C = 1883.638195, obj(V) = 0.136297, M = 17.304299, g_hs = 0.001802, Change = 0.022375, Change in x = 0.014413, Change in theta = 0.022375
+It 171: C = 1894.922324, obj(V) = 0.135943, M = 17.323568, g_hs = 0.003088, Change = 0.039994, Change in x = 0.020708, Change in theta = 0.039994
+It 172: C = 1903.804144, obj(V) = 0.135639, M = 17.325425, g_hs = 0.003489, Change = 0.034725, Change in x = 0.025169, Change in theta = 0.034725
+It 173: C = 1919.425110, obj(V) = 0.135185, M = 17.318670, g_hs = 0.006649, Change = 0.020124, Change in x = 0.011729, Change in theta = 0.020124
+It 174: C = 1918.495871, obj(V) = 0.135039, M = 17.333974, g_hs = 0.004531, Change = 0.020116, Change in x = 0.020116, Change in theta = 0.015048
+It 175: C = 1930.141396, obj(V) = 0.134732, M = 17.298798, g_hs = 0.006648, Change = 0.018337, Change in x = 0.016341, Change in theta = 0.018337
+   >>> Beta updated to: 1.708594e+01
+It 176: C = 1867.313460, obj(V) = 0.132573, M = 13.654265, g_hs = 0.338457, Change = 0.089881, Change in x = 0.080971, Change in theta = 0.089881
+It 177: C = 2182.887740, obj(V) = 0.123083, M = 14.169055, g_hs = 0.547776, Change = 0.091268, Change in x = 0.091268, Change in theta = 0.069110
+It 178: C = 2937.449792, obj(V) = 0.114523, M = 14.065411, g_hs = 1.686930, Change = 0.104943, Change in x = 0.104943, Change in theta = 0.047965
+It 179: C = 5183.134306, obj(V) = 0.096189, M = 13.605800, g_hs = 3.734906, Change = 0.083847, Change in x = 0.083847, Change in theta = 0.012499
+It 180: C = 5572.221031, obj(V) = 0.090542, M = 13.396240, g_hs = 3.419651, Change = 0.093152, Change in x = 0.093152, Change in theta = 0.046976
+It 181: C = 5374.904523, obj(V) = 0.089990, M = 13.272752, g_hs = 2.626601, Change = 0.088279, Change in x = 0.088279, Change in theta = 0.074200
+It 182: C = 4837.815077, obj(V) = 0.096118, M = 12.992016, g_hs = 2.281073, Change = 0.102547, Change in x = 0.102547, Change in theta = 0.085448
+It 183: C = 3878.872107, obj(V) = 0.099838, M = 13.468997, g_hs = 1.978779, Change = 0.156558, Change in x = 0.156558, Change in theta = 0.147439
+It 184: C = 2667.306233, obj(V) = 0.112347, M = 13.205954, g_hs = 0.912842, Change = 0.147508, Change in x = 0.147508, Change in theta = 0.093623
+It 185: C = 2024.361063, obj(V) = 0.124320, M = 12.945791, g_hs = 0.534974, Change = 0.143512, Change in x = 0.143512, Change in theta = 0.058906
+It 186: C = 2078.000664, obj(V) = 0.121446, M = 12.908944, g_hs = 0.445932, Change = 0.087788, Change in x = 0.083523, Change in theta = 0.087788
+It 187: C = 1722.366476, obj(V) = 0.132333, M = 12.611399, g_hs = 0.325283, Change = 0.088152, Change in x = 0.088152, Change in theta = 0.077966
+It 188: C = 1525.714371, obj(V) = 0.138001, M = 12.385865, g_hs = 0.122652, Change = 0.062390, Change in x = 0.062390, Change in theta = 0.048159
+It 189: C = 1387.605338, obj(V) = 0.143451, M = 12.290110, g_hs = 0.025952, Change = 0.043645, Change in x = 0.043645, Change in theta = 0.030944
+It 190: C = 1446.700601, obj(V) = 0.141108, M = 12.398798, g_hs = 0.005507, Change = 0.033451, Change in x = 0.033451, Change in theta = 0.015007
+It 191: C = 1507.984304, obj(V) = 0.138919, M = 12.485451, g_hs = -0.001383, Change = 0.028546, Change in x = 0.028546, Change in theta = 0.014961
+It 192: C = 1561.804834, obj(V) = 0.137070, M = 12.583830, g_hs = -0.000853, Change = 0.035113, Change in x = 0.035113, Change in theta = 0.034195
+It 193: C = 1603.455460, obj(V) = 0.135654, M = 12.598409, g_hs = 0.003722, Change = 0.031065, Change in x = 0.031065, Change in theta = 0.028665
+It 194: C = 1632.942049, obj(V) = 0.134638, M = 12.708634, g_hs = 0.001274, Change = 0.025130, Change in x = 0.025130, Change in theta = 0.019549
+It 195: C = 1660.161057, obj(V) = 0.133600, M = 12.750941, g_hs = 0.003082, Change = 0.024703, Change in x = 0.024703, Change in theta = 0.017928
+It 196: C = 1684.225437, obj(V) = 0.132730, M = 12.812535, g_hs = 0.007095, Change = 0.022302, Change in x = 0.022302, Change in theta = 0.021766
+It 197: C = 1708.555455, obj(V) = 0.131770, M = 12.839143, g_hs = 0.015783, Change = 0.042995, Change in x = 0.028876, Change in theta = 0.042995
+It 198: C = 1753.238832, obj(V) = 0.130510, M = 12.890638, g_hs = 0.035528, Change = 0.061001, Change in x = 0.045391, Change in theta = 0.061001
+It 199: C = 1787.896530, obj(V) = 0.129477, M = 12.894956, g_hs = 0.043336, Change = 0.044641, Change in x = 0.043889, Change in theta = 0.044641
+It 200: C = 1757.607806, obj(V) = 0.129726, M = 12.903733, g_hs = 0.028620, Change = 0.028551, Change in x = 0.028551, Change in theta = 0.024736
+   >>> Beta updated to: 2.562891e+01
+It 201: C = 1667.197372, obj(V) = 0.128771, M = 9.769064, g_hs = 0.210697, Change = 0.072485, Change in x = 0.072485, Change in theta = 0.060780
+It 202: C = 1831.983696, obj(V) = 0.122073, M = 10.143113, g_hs = 0.419170, Change = 0.094224, Change in x = 0.076689, Change in theta = 0.094224
+It 203: C = 2873.061313, obj(V) = 0.107120, M = 10.007337, g_hs = 1.271370, Change = 0.098766, Change in x = 0.098766, Change in theta = 0.068821
+It 204: C = 3290.927891, obj(V) = 0.100878, M = 10.113663, g_hs = 2.550905, Change = 0.078405, Change in x = 0.078405, Change in theta = 0.018407
+It 205: C = 6447.910974, obj(V) = 0.086691, M = 9.843491, g_hs = 7.097188, Change = 0.076809, Change in x = 0.076809, Change in theta = 0.005654
+It 206: C = 7289.390384, obj(V) = 0.080655, M = 9.586068, g_hs = 12.400405, Change = 0.075286, Change in x = 0.075286, Change in theta = 0.029740
+It 207: C = 7694.032665, obj(V) = 0.077366, M = 9.442481, g_hs = 6.533156, Change = 0.045621, Change in x = 0.045621, Change in theta = 0.032499
+It 208: C = 5792.574303, obj(V) = 0.080722, M = 9.657107, g_hs = 3.445492, Change = 0.103040, Change in x = 0.089262, Change in theta = 0.103040
+It 209: C = 5707.058096, obj(V) = 0.082516, M = 9.530977, g_hs = 4.655944, Change = 0.064890, Change in x = 0.064890, Change in theta = 0.019608
+It 210: C = 5513.860230, obj(V) = 0.080389, M = 9.682508, g_hs = 2.628749, Change = 0.110869, Change in x = 0.094111, Change in theta = 0.110869
+It 211: C = 4845.998563, obj(V) = 0.084437, M = 9.621563, g_hs = 1.938329, Change = 0.128353, Change in x = 0.116154, Change in theta = 0.128353
+It 212: C = 3016.450525, obj(V) = 0.098497, M = 9.385836, g_hs = 1.574409, Change = 0.114020, Change in x = 0.114020, Change in theta = 0.083706
+It 213: C = 3283.500017, obj(V) = 0.095090, M = 9.381890, g_hs = 1.350001, Change = 0.089091, Change in x = 0.089091, Change in theta = 0.088163
+It 214: C = 2758.785746, obj(V) = 0.101423, M = 9.169955, g_hs = 1.105924, Change = 0.101007, Change in x = 0.101007, Change in theta = 0.096584
+It 215: C = 2897.178535, obj(V) = 0.098275, M = 9.129435, g_hs = 1.180984, Change = 0.082197, Change in x = 0.056832, Change in theta = 0.082197
+It 216: C = 2762.037033, obj(V) = 0.100257, M = 9.095436, g_hs = 1.294904, Change = 0.056084, Change in x = 0.046979, Change in theta = 0.056084
+It 217: C = 3343.233613, obj(V) = 0.093188, M = 9.215445, g_hs = 1.200640, Change = 0.089594, Change in x = 0.089594, Change in theta = 0.063833
+It 218: C = 2651.307194, obj(V) = 0.100935, M = 9.170802, g_hs = 0.789744, Change = 0.050698, Change in x = 0.050698, Change in theta = 0.043280
+It 219: C = 2385.312688, obj(V) = 0.105322, M = 8.973799, g_hs = 0.686474, Change = 0.046319, Change in x = 0.046319, Change in theta = 0.034855
+It 220: C = 2255.410806, obj(V) = 0.108229, M = 8.919020, g_hs = 0.617671, Change = 0.054381, Change in x = 0.054381, Change in theta = 0.046997
+It 221: C = 2101.547246, obj(V) = 0.112060, M = 8.894353, g_hs = 0.492322, Change = 0.068099, Change in x = 0.068099, Change in theta = 0.050953
+It 222: C = 1957.418419, obj(V) = 0.116299, M = 8.774772, g_hs = 0.436979, Change = 0.040251, Change in x = 0.040251, Change in theta = 0.034572
+It 223: C = 1887.774741, obj(V) = 0.119027, M = 8.647986, g_hs = 0.406108, Change = 0.070886, Change in x = 0.070886, Change in theta = 0.051367
+It 224: C = 1819.326007, obj(V) = 0.120979, M = 8.512712, g_hs = 0.392875, Change = 0.080032, Change in x = 0.080032, Change in theta = 0.050286
+It 225: C = 1766.612178, obj(V) = 0.123118, M = 8.476055, g_hs = 0.355279, Change = 0.057001, Change in x = 0.057001, Change in theta = 0.042536
+   >>> Beta updated to: 32
+It 226: C = 1639.202050, obj(V) = 0.125290, M = 6.986785, g_hs = 0.310421, Change = 0.039195, Change in x = 0.039195, Change in theta = 0.024831
+It 227: C = 1587.632105, obj(V) = 0.127829, M = 7.013078, g_hs = 0.295398, Change = 0.079746, Change in x = 0.079746, Change in theta = 0.040159
+It 228: C = 1565.231402, obj(V) = 0.128857, M = 6.917641, g_hs = 0.287584, Change = 0.062855, Change in x = 0.062855, Change in theta = 0.057156
+It 229: C = 1542.692141, obj(V) = 0.130521, M = 7.003819, g_hs = 0.278979, Change = 0.139428, Change in x = 0.139428, Change in theta = 0.051338
+It 230: C = 1527.673863, obj(V) = 0.131029, M = 6.855163, g_hs = 0.274279, Change = 0.059102, Change in x = 0.059102, Change in theta = 0.034114
+It 231: C = 1507.280773, obj(V) = 0.132240, M = 6.816096, g_hs = 0.265318, Change = 0.044874, Change in x = 0.042659, Change in theta = 0.044874
+It 232: C = 1488.792837, obj(V) = 0.133519, M = 6.870588, g_hs = 0.252785, Change = 0.047096, Change in x = 0.047096, Change in theta = 0.042568
+It 233: C = 1475.934279, obj(V) = 0.134387, M = 6.852281, g_hs = 0.242253, Change = 0.040618, Change in x = 0.034724, Change in theta = 0.040618
+It 234: C = 1452.361740, obj(V) = 0.136013, M = 6.935612, g_hs = 0.233138, Change = 0.063911, Change in x = 0.063911, Change in theta = 0.061528
+It 235: C = 1440.231753, obj(V) = 0.137311, M = 7.028794, g_hs = 0.215990, Change = 0.098565, Change in x = 0.098565, Change in theta = 0.031865
+It 236: C = 1402.633590, obj(V) = 0.139636, M = 7.111996, g_hs = 0.202397, Change = 0.133311, Change in x = 0.133311, Change in theta = 0.039153
+It 237: C = 1393.480056, obj(V) = 0.139999, M = 7.073037, g_hs = 0.189155, Change = 0.069531, Change in x = 0.068705, Change in theta = 0.069531
+It 238: C = 1367.523115, obj(V) = 0.142657, M = 7.113087, g_hs = 0.181393, Change = 0.058849, Change in x = 0.039538, Change in theta = 0.058849
+It 239: C = 1340.077081, obj(V) = 0.144768, M = 7.001250, g_hs = 0.156895, Change = 0.039182, Change in x = 0.036823, Change in theta = 0.039182
+It 240: C = 1336.567867, obj(V) = 0.146372, M = 7.028652, g_hs = 0.151829, Change = 0.060679, Change in x = 0.060679, Change in theta = 0.043301
+It 241: C = 1317.869807, obj(V) = 0.147155, M = 6.853713, g_hs = 0.145125, Change = 0.056676, Change in x = 0.056676, Change in theta = 0.024149
+It 242: C = 1315.782936, obj(V) = 0.148520, M = 6.814579, g_hs = 0.131475, Change = 0.037267, Change in x = 0.037267, Change in theta = 0.037263
+It 243: C = 1302.480946, obj(V) = 0.149669, M = 6.761321, g_hs = 0.128703, Change = 0.036004, Change in x = 0.036004, Change in theta = 0.020296
+It 244: C = 1298.872411, obj(V) = 0.150275, M = 6.771361, g_hs = 0.121805, Change = 0.047123, Change in x = 0.047123, Change in theta = 0.017179
+It 245: C = 1286.672848, obj(V) = 0.151380, M = 6.773880, g_hs = 0.114289, Change = 0.062135, Change in x = 0.062135, Change in theta = 0.022960
+It 246: C = 1278.213611, obj(V) = 0.152486, M = 6.739507, g_hs = 0.109541, Change = 0.070307, Change in x = 0.070307, Change in theta = 0.024392
+It 247: C = 1267.052983, obj(V) = 0.153788, M = 6.719441, g_hs = 0.101617, Change = 0.072482, Change in x = 0.072482, Change in theta = 0.021867
+It 248: C = 1259.233588, obj(V) = 0.154966, M = 6.707846, g_hs = 0.083518, Change = 0.083400, Change in x = 0.083400, Change in theta = 0.038461
+It 249: C = 1241.431817, obj(V) = 0.156579, M = 6.507694, g_hs = 0.076970, Change = 0.019844, Change in x = 0.017788, Change in theta = 0.019844
+It 250: C = 1232.869113, obj(V) = 0.157409, M = 6.502695, g_hs = 0.068522, Change = 0.036551, Change in x = 0.036551, Change in theta = 0.022463
+It 251: C = 1222.746870, obj(V) = 0.158552, M = 6.515641, g_hs = 0.066441, Change = 0.044693, Change in x = 0.044693, Change in theta = 0.026221
+It 252: C = 1216.641137, obj(V) = 0.159108, M = 6.458535, g_hs = 0.063565, Change = 0.044759, Change in x = 0.044759, Change in theta = 0.040601
+It 253: C = 1203.998714, obj(V) = 0.160392, M = 6.512243, g_hs = 0.060532, Change = 0.030170, Change in x = 0.030170, Change in theta = 0.028000
+It 254: C = 1205.936316, obj(V) = 0.160538, M = 6.512490, g_hs = 0.053802, Change = 0.040694, Change in x = 0.026570, Change in theta = 0.040694
+It 255: C = 1192.217911, obj(V) = 0.162114, M = 6.539122, g_hs = 0.049945, Change = 0.044476, Change in x = 0.044476, Change in theta = 0.020310
+It 256: C = 1189.880335, obj(V) = 0.162929, M = 6.473331, g_hs = 0.044748, Change = 0.019638, Change in x = 0.016232, Change in theta = 0.019638
+It 257: C = 1183.516306, obj(V) = 0.163792, M = 6.445733, g_hs = 0.041515, Change = 0.022637, Change in x = 0.021492, Change in theta = 0.022637
+It 258: C = 1173.511112, obj(V) = 0.164846, M = 6.467025, g_hs = 0.036272, Change = 0.038790, Change in x = 0.038790, Change in theta = 0.031758
+It 259: C = 1160.570076, obj(V) = 0.166063, M = 6.411649, g_hs = 0.028817, Change = 0.043091, Change in x = 0.043091, Change in theta = 0.020636
+It 260: C = 1140.313298, obj(V) = 0.167784, M = 6.401121, g_hs = 0.018509, Change = 0.055931, Change in x = 0.055931, Change in theta = 0.043553
+It 261: C = 1129.585849, obj(V) = 0.169048, M = 6.301929, g_hs = 0.047300, Change = 0.127243, Change in x = 0.127243, Change in theta = 0.005579
+It 262: C = 10529.093700, obj(V) = 0.136928, M = 6.823524, g_hs = 28.705438, Change = 0.124478, Change in x = 0.124478, Change in theta = 0.091306
+It 263: C = 10410.821791, obj(V) = 0.126927, M = 6.732756, g_hs = 19.182660, Change = 0.133112, Change in x = 0.118527, Change in theta = 0.133112
+It 264: C = 6490.417019, obj(V) = 0.123756, M = 6.308268, g_hs = 11.538232, Change = 0.173493, Change in x = 0.168820, Change in theta = 0.173493
+It 265: C = 5583.609371, obj(V) = 0.128323, M = 5.391006, g_hs = 8.555106, Change = 0.173497, Change in x = 0.146474, Change in theta = 0.173497
+It 266: C = 4028.643005, obj(V) = 0.133752, M = 5.181841, g_hs = 11.209025, Change = 0.097078, Change in x = 0.097078, Change in theta = 0.019473
+It 267: C = 5390.531403, obj(V) = 0.122868, M = 5.053483, g_hs = 8.366649, Change = 0.179982, Change in x = 0.179982, Change in theta = 0.150805
+It 268: C = 4828.110487, obj(V) = 0.130363, M = 4.775232, g_hs = 7.805355, Change = 0.077116, Change in x = 0.074447, Change in theta = 0.077116
+It 269: C = 5385.401824, obj(V) = 0.124551, M = 4.686295, g_hs = 8.087915, Change = 0.119611, Change in x = 0.119611, Change in theta = 0.079397
+It 270: C = 5752.026841, obj(V) = 0.123181, M = 4.435437, g_hs = 8.955545, Change = 0.157165, Change in x = 0.157165, Change in theta = 0.110752
+It 271: C = 5420.611123, obj(V) = 0.129246, M = 4.415044, g_hs = 9.122544, Change = 0.101522, Change in x = 0.086930, Change in theta = 0.101522
+It 272: C = 5052.096526, obj(V) = 0.127984, M = 4.470190, g_hs = 6.664170, Change = 0.098181, Change in x = 0.085173, Change in theta = 0.098181
+It 273: C = 5061.400788, obj(V) = 0.128196, M = 4.294945, g_hs = 6.224705, Change = 0.108452, Change in x = 0.108452, Change in theta = 0.081517
+It 274: C = 4745.020444, obj(V) = 0.132135, M = 4.192612, g_hs = 5.841988, Change = 0.100809, Change in x = 0.083245, Change in theta = 0.100809
+It 275: C = 4293.107127, obj(V) = 0.135722, M = 3.930308, g_hs = 4.950067, Change = 0.141750, Change in x = 0.041009, Change in theta = 0.141750
+It 276: C = 4023.363111, obj(V) = 0.137391, M = 3.827383, g_hs = 4.845527, Change = 0.103822, Change in x = 0.056949, Change in theta = 0.103822
+It 277: C = 4278.081651, obj(V) = 0.138409, M = 3.691545, g_hs = 4.896869, Change = 0.142200, Change in x = 0.040836, Change in theta = 0.142200
+It 278: C = 3942.441511, obj(V) = 0.139756, M = 3.706048, g_hs = 4.733260, Change = 0.072544, Change in x = 0.046475, Change in theta = 0.072544
+It 279: C = 3840.369864, obj(V) = 0.140644, M = 3.750602, g_hs = 4.533124, Change = 0.113217, Change in x = 0.056669, Change in theta = 0.113217
+It 280: C = 3728.931869, obj(V) = 0.141298, M = 3.732026, g_hs = 4.358267, Change = 0.153086, Change in x = 0.108783, Change in theta = 0.153086
+It 281: C = 3740.911483, obj(V) = 0.141413, M = 3.676595, g_hs = 4.303187, Change = 0.070705, Change in x = 0.070705, Change in theta = 0.069894
+It 282: C = 3753.385491, obj(V) = 0.141922, M = 3.731718, g_hs = 4.026575, Change = 0.153697, Change in x = 0.153697, Change in theta = 0.121295
+It 283: C = 3528.847449, obj(V) = 0.143876, M = 3.743274, g_hs = 3.901008, Change = 0.151952, Change in x = 0.151952, Change in theta = 0.090189
+It 284: C = 3426.450999, obj(V) = 0.145752, M = 3.639437, g_hs = 3.805658, Change = 0.096957, Change in x = 0.072911, Change in theta = 0.096957
+It 285: C = 3760.493872, obj(V) = 0.148076, M = 3.505788, g_hs = 6.018453, Change = 0.107427, Change in x = 0.107427, Change in theta = 0.054970
+It 286: C = 4383.632026, obj(V) = 0.133122, M = 4.026416, g_hs = 4.190870, Change = 0.144241, Change in x = 0.068190, Change in theta = 0.144241
+It 287: C = 27637.062727, obj(V) = 0.119367, M = 4.861915, g_hs = 135.049643, Change = 0.109662, Change in x = 0.109662, Change in theta = 0.008626
+It 288: C = 201655631.287746, obj(V) = 0.094278, M = 4.756374, g_hs = 126931.229124, Change = 0.087920, Change in x = 0.087920, Change in theta = 0.076868
+It 289: C = 456234.236204, obj(V) = 0.093079, M = 4.850386, g_hs = 813.241681, Change = 0.103620, Change in x = 0.103620, Change in theta = 0.031426
+It 290: C = 123941791.222798, obj(V) = 0.071654, M = 4.276893, g_hs = 42325.352286, Change = 0.073614, Change in x = 0.073614, Change in theta = 0.035033
+It 291: C = 395120044.776294, obj(V) = 0.060066, M = 3.702130, g_hs = 141936.573825, Change = 0.087998, Change in x = 0.087998, Change in theta = 0.027777
+It 292: C = 491924459.077385, obj(V) = 0.048069, M = 2.845800, g_hs = 152086.228085, Change = 0.070897, Change in x = 0.070897, Change in theta = 0.026483
+It 293: C = 486139027.365297, obj(V) = 0.042235, M = 2.402603, g_hs = 89864.957069, Change = 0.057518, Change in x = 0.057518, Change in theta = 0.023142
+It 294: C = 235401557.678823, obj(V) = 0.038295, M = 2.375271, g_hs = 40885.804832, Change = 0.058113, Change in x = 0.058113, Change in theta = 0.026855
+It 295: C = 78362002.987132, obj(V) = 0.037697, M = 2.646775, g_hs = 13701.426051, Change = 0.058700, Change in x = 0.058700, Change in theta = 0.016522
+It 296: C = 28462170.884892, obj(V) = 0.036597, M = 2.977400, g_hs = 6619.848854, Change = 0.050627, Change in x = 0.050627, Change in theta = 0.018509
+It 297: C = 15512036.919089, obj(V) = 0.033576, M = 3.232831, g_hs = 3798.896374, Change = 0.059547, Change in x = 0.059547, Change in theta = 0.021392
+It 298: C = 17028820.878269, obj(V) = 0.031399, M = 3.308187, g_hs = 8533.806535, Change = 0.056303, Change in x = 0.056303, Change in theta = 0.019171
+It 299: C = 23936438.427024, obj(V) = 0.027161, M = 2.833319, g_hs = 7318.774310, Change = 0.061435, Change in x = 0.061435, Change in theta = 0.020043
+It 300: C = 27809210.972652, obj(V) = 0.024681, M = 2.657707, g_hs = 12247.177445, Change = 0.075182, Change in x = 0.075182, Change in theta = 0.022003
+It 301: C = 25641521.659556, obj(V) = 0.023839, M = 2.643461, g_hs = 5660.449028, Change = 0.083984, Change in x = 0.083984, Change in theta = 0.020640
+It 302: C = 24919947.638629, obj(V) = 0.021935, M = 2.780560, g_hs = 8421.615365, Change = 0.073815, Change in x = 0.073815, Change in theta = 0.020395
+It 303: C = 17620233.960210, obj(V) = 0.019577, M = 2.770456, g_hs = 4020.132197, Change = 0.093433, Change in x = 0.093433, Change in theta = 0.033509
+It 304: C = 74358724.668038, obj(V) = 0.017663, M = 3.230763, g_hs = 42114.606814, Change = 0.061438, Change in x = 0.061438, Change in theta = 0.020499
+It 305: C = 12273223.343860, obj(V) = 0.016890, M = 3.041035, g_hs = 3606.532506, Change = 0.094982, Change in x = 0.094982, Change in theta = 0.035712
+It 306: C = 22236139.183266, obj(V) = 0.016625, M = 3.435460, g_hs = 17209.399815, Change = 0.088255, Change in x = 0.088255, Change in theta = 0.024871
+It 307: C = 37237432.627536, obj(V) = 0.014093, M = 3.204528, g_hs = 10933.397533, Change = 0.074290, Change in x = 0.074290, Change in theta = 0.020597
+It 308: C = 13159577.038442, obj(V) = 0.013949, M = 3.144960, g_hs = 3037.933951, Change = 0.092989, Change in x = 0.092989, Change in theta = 0.031622
+It 309: C = 94044588.878423, obj(V) = 0.012566, M = 3.015879, g_hs = 22613.914673, Change = 0.064494, Change in x = 0.064494, Change in theta = 0.037697
+It 310: C = 17312613.453054, obj(V) = 0.013019, M = 3.000752, g_hs = 3303.433551, Change = 0.071821, Change in x = 0.071821, Change in theta = 0.017041
+It 311: C = 25546284.987363, obj(V) = 0.011708, M = 2.853419, g_hs = 6205.114653, Change = 0.060547, Change in x = 0.038113, Change in theta = 0.060547
+It 312: C = 21506644.574167, obj(V) = 0.010927, M = 2.657143, g_hs = 4637.436188, Change = 0.049690, Change in x = 0.049690, Change in theta = 0.016695
+It 313: C = 9769566.199061, obj(V) = 0.013000, M = 3.355867, g_hs = 1863.090151, Change = 0.046798, Change in x = 0.046798, Change in theta = 0.041810
+It 314: C = 4525053.282052, obj(V) = 0.015299, M = 3.783312, g_hs = 1037.908735, Change = 0.075434, Change in x = 0.075434, Change in theta = 0.035058
+It 315: C = 1830965.298414, obj(V) = 0.018345, M = 4.923891, g_hs = 470.208186, Change = 0.111642, Change in x = 0.111642, Change in theta = 0.039126
+It 316: C = 8085258.796640, obj(V) = 0.021546, M = 5.662196, g_hs = 13360.055875, Change = 0.065763, Change in x = 0.065763, Change in theta = 0.031393
+It 317: C = 1987838.707081, obj(V) = 0.017062, M = 4.689238, g_hs = 626.128838, Change = 0.082822, Change in x = 0.082822, Change in theta = 0.038480
+It 318: C = 329719761.006799, obj(V) = 0.019259, M = 5.282315, g_hs = 229446.865006, Change = 0.042376, Change in x = 0.042376, Change in theta = 0.021545
+It 319: C = 1990307.922257, obj(V) = 0.017910, M = 5.042968, g_hs = 2235.402011, Change = 0.054449, Change in x = 0.039729, Change in theta = 0.054449
+It 320: C = 2523600.492077, obj(V) = 0.015308, M = 4.489112, g_hs = 695.224552, Change = 0.050518, Change in x = 0.050518, Change in theta = 0.019896
+It 321: C = 3234048.218709, obj(V) = 0.018382, M = 5.127743, g_hs = 5066.686497, Change = 0.043729, Change in x = 0.043729, Change in theta = 0.027860
+It 322: C = 2418898.177567, obj(V) = 0.014821, M = 4.377991, g_hs = 526.115494, Change = 0.046732, Change in x = 0.046732, Change in theta = 0.039827
+It 323: C = 1012233.609884, obj(V) = 0.019319, M = 5.413054, g_hs = 331.155301, Change = 0.125058, Change in x = 0.084315, Change in theta = 0.125058
+It 324: C = 253383.231361, obj(V) = 0.031164, M = 7.303926, g_hs = 109.958103, Change = 0.146460, Change in x = 0.104462, Change in theta = 0.146460
+It 325: C = 84705.659265, obj(V) = 0.044555, M = 8.452930, g_hs = 85.851539, Change = 0.174145, Change in x = 0.127632, Change in theta = 0.174145
+It 326: C = 24871.227136, obj(V) = 0.066584, M = 8.417141, g_hs = 24.762183, Change = 0.180000, Change in x = 0.179783, Change in theta = 0.180000
+It 327: C = 9293.086159, obj(V) = 0.103745, M = 6.812357, g_hs = 17.248744, Change = 0.169989, Change in x = 0.169989, Change in theta = 0.135394
+It 328: C = 5712.571293, obj(V) = 0.102573, M = 6.197424, g_hs = 14.245808, Change = 0.143386, Change in x = 0.143386, Change in theta = 0.139629
+It 329: C = 4707.383163, obj(V) = 0.114929, M = 5.227812, g_hs = 8.244754, Change = 0.159021, Change in x = 0.159021, Change in theta = 0.129927
+It 330: C = 3963.178337, obj(V) = 0.117172, M = 4.844991, g_hs = 6.314568, Change = 0.142610, Change in x = 0.142610, Change in theta = 0.094417
+It 331: C = 3863.966500, obj(V) = 0.118640, M = 4.798186, g_hs = 5.284089, Change = 0.172711, Change in x = 0.172711, Change in theta = 0.080908
+It 332: C = 3761.162547, obj(V) = 0.121036, M = 4.988037, g_hs = 4.600613, Change = 0.144440, Change in x = 0.144440, Change in theta = 0.136796
+It 333: C = 3405.479459, obj(V) = 0.123968, M = 4.884549, g_hs = 4.110066, Change = 0.154462, Change in x = 0.122794, Change in theta = 0.154462
+It 334: C = 3274.313596, obj(V) = 0.125828, M = 4.748724, g_hs = 3.822279, Change = 0.129611, Change in x = 0.129611, Change in theta = 0.073488
+It 335: C = 3070.503693, obj(V) = 0.126801, M = 4.663145, g_hs = 3.554252, Change = 0.089754, Change in x = 0.083206, Change in theta = 0.089754
+It 336: C = 2739.237214, obj(V) = 0.128815, M = 4.624142, g_hs = 2.758708, Change = 0.125889, Change in x = 0.125889, Change in theta = 0.064077
+It 337: C = 2927.183961, obj(V) = 0.129662, M = 4.626092, g_hs = 3.126727, Change = 0.137242, Change in x = 0.080607, Change in theta = 0.137242
+It 338: C = 2798.791586, obj(V) = 0.129999, M = 4.605578, g_hs = 2.559079, Change = 0.138449, Change in x = 0.084205, Change in theta = 0.138449
+It 339: C = 2595.161695, obj(V) = 0.131959, M = 4.537070, g_hs = 2.343025, Change = 0.148948, Change in x = 0.093909, Change in theta = 0.148948
+It 340: C = 2695.515711, obj(V) = 0.132157, M = 4.533752, g_hs = 2.494580, Change = 0.067862, Change in x = 0.067127, Change in theta = 0.067862
+It 341: C = 2547.157840, obj(V) = 0.133358, M = 4.538728, g_hs = 2.241872, Change = 0.102144, Change in x = 0.102144, Change in theta = 0.048211
+It 342: C = 2543.993193, obj(V) = 0.134120, M = 4.661554, g_hs = 2.035016, Change = 0.090538, Change in x = 0.090538, Change in theta = 0.090297
+It 343: C = 2492.619426, obj(V) = 0.134278, M = 4.560728, g_hs = 2.020309, Change = 0.056752, Change in x = 0.056752, Change in theta = 0.053014
+It 344: C = 2464.174902, obj(V) = 0.134799, M = 4.549959, g_hs = 1.795601, Change = 0.064021, Change in x = 0.035282, Change in theta = 0.064021
+It 345: C = 2426.327703, obj(V) = 0.135502, M = 4.503596, g_hs = 1.744361, Change = 0.072328, Change in x = 0.047864, Change in theta = 0.072328
+It 346: C = 2427.674421, obj(V) = 0.135687, M = 4.457433, g_hs = 1.767299, Change = 0.056257, Change in x = 0.056257, Change in theta = 0.041046
+It 347: C = 2383.898338, obj(V) = 0.136571, M = 4.540090, g_hs = 1.617867, Change = 0.153461, Change in x = 0.153461, Change in theta = 0.051859
+It 348: C = 2315.340027, obj(V) = 0.137987, M = 4.462342, g_hs = 1.512292, Change = 0.086252, Change in x = 0.086252, Change in theta = 0.047927
+It 349: C = 2293.710979, obj(V) = 0.138320, M = 4.544656, g_hs = 1.336569, Change = 0.090391, Change in x = 0.090391, Change in theta = 0.041964
+It 350: C = 2260.493100, obj(V) = 0.139293, M = 4.482771, g_hs = 1.314666, Change = 0.047071, Change in x = 0.030177, Change in theta = 0.047071
+It 351: C = 2206.446202, obj(V) = 0.140240, M = 4.515888, g_hs = 1.174976, Change = 0.063242, Change in x = 0.063242, Change in theta = 0.055000
+It 352: C = 2201.550540, obj(V) = 0.140523, M = 4.539093, g_hs = 1.213221, Change = 0.115277, Change in x = 0.115277, Change in theta = 0.078244
+It 353: C = 2235.085501, obj(V) = 0.141399, M = 4.568400, g_hs = 4.843458, Change = 0.111361, Change in x = 0.111361, Change in theta = 0.002776
+It 354: C = 3419.399596, obj(V) = 0.120261, M = 5.157384, g_hs = 14.134163, Change = 0.094223, Change in x = 0.094223, Change in theta = 0.066519
+It 355: C = 45801.932801, obj(V) = 0.103289, M = 6.165723, g_hs = 177.678008, Change = 0.123952, Change in x = 0.123952, Change in theta = 0.011210
+It 356: C = 2005193.707712, obj(V) = 0.076518, M = 6.320450, g_hs = 2693.564353, Change = 0.114522, Change in x = 0.114522, Change in theta = 0.063026
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.540331e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.529861e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.195068e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.192238e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.192206e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.192196e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.161731e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.161217e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.160753e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.159794e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.123514e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.085899e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.583303e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  6.895441e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  6.022803e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  6.013798e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  6.013688e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  5.387334e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  5.375314e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  4.868366e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  4.770935e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  4.769962e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  4.769947e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  4.291503e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  3.935047e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  3.406139e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  3.380893e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  3.380636e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  3.380630e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  3.189689e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  3.006613e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.858796e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.853733e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.640068e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.558861e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.557905e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.557733e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.281283e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.045058e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.664162e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.072866e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.167802e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.154855e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.154963e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155000e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155033e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155095e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155140e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155173e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155227e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155268e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155242e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155242e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155254e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155263e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155269e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155274e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155282e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155284e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155284e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155287e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155288e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155288e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155288e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155291e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  9.155289e-18.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 357: C = 1861210503.821272, obj(V) = 0.059287, M = 4.348240, g_hs = 868174.427204, Change = NaN, Change in x = NaN, Change in theta = NaN
+{Error using decomposition
+Cholesky decomposition requires the input matrix to be hermitian and positive
+definite. Use option 'upper' or 'lower' to ignore part of the input matrix.
+
+Error in FE_analysis (line 59)
+    dK  = decomposition(Kff,'chol');
+
+Error in main_heaviside (line 120)
+    [U, K, KE0, dK] = FE_analysis(xphy, penal, numnode, numele, gs, edofMat, coords, conn, freedofs, F, matprop, dphix_ref, dphiy_ref); % ADDED DPHI
+
+Error in runCase (line 3)
+main_heaviside;
+
+Error in scenarioPairs (line 25)
+    r = runCase(o);
+} 

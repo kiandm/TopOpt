@@ -158,6 +158,10 @@ while ~converged && iter < maxiter
     low=low1;      upp=upp1;
     if iter == 1, lamHist = zeros(maxiter, m); end
     lamHist(iter,:) = (lam_mma(:) .* [crow; ones(nHS,1)] / fscale)';   % shadow price dV/dg_k: volume fraction saved per unit relaxation of constraint k (compliance, then the failure rows)
+    if any(~isfinite(xmma)) || max(abs(g_hs)) > 1e4
+        exitflag = 'diverged';
+        break
+    end
     xold2 = xold1; xold1 = xval; % Update old values
     xval = xmma;                 % current values of the design variables
     % %filter theta with Cartesian components

@@ -1,4 +1,4 @@
-function T = rebuildThetaSweep(agg, ndiv, folder, expected)
+function T = rebuildThetaSweep(agg, ndiv, folder, expected, P)
 % rebuildThetaSweep  Rebuild a theta-sweep table from the results files the sweep already saved, without re-running anything.
 %   T = rebuildThetaSweep('smoothmax', 200)      every Results/opt_results_*.mat with opts.agg = 'smoothmax' and opts.ndiv = 200
 %   plotThetaSweep(T, maxiter=2000)
@@ -7,6 +7,7 @@ function T = rebuildThetaSweep(agg, ndiv, folder, expected)
 % narrow the line marked FILTER if the folder holds other runs.
 if nargin < 3, folder = 'Results'; end
 if nargin < 4, expected = 5:5:175; end
+if nargin < 5, P = []; end    % [] = any p-norm exponent; a value keeps only runs with opts.p = P
 vars = {'theta_deg','theta_rad','g_ft','g_fc','g_mt','g_mc','maxFI_ft','maxFI_fc','maxFI_mt','maxFI_mc', ...
         'g_c','c','V','M','iter','dV_win','C0','runtime'};
 d = dir(fullfile(folder, 'opt_results_*.mat'));
@@ -16,6 +17,7 @@ for k = 1:numel(d)
     try
         o = load(f, 'opts');  o = o.opts;
         if ~strcmp(o.agg, agg) || o.ndiv ~= ndiv || ~strcmp(o.problem, 'Lbrac60'), continue; end   % FILTER
+        if ~isempty(P) && o.p ~= P, continue; end
         S = load(f, 'xphy', 'numele', 'FailIdx', 'g_hs', 'c', 'V', 'M', 'iter', 'history', 'runtime', 'exitflag');
         solid = S.xphy(1:S.numele) > 0.3;                          % same mask as runCase.m
         g  = nan(1,4);  g(1:numel(S.g_hs)) = S.g_hs(:)';
@@ -36,7 +38,8 @@ D = D(last,:);  flag = flag(last);  file = file(last);
 T = [array2table(D, 'VariableNames', vars), table(flag, file, 'VariableNames', {'exitflag', 'file'})];
 missing = setdiff(expected, T.theta_deg);
 if ~isempty(missing), warning('rebuildThetaSweep:missing', 'No results file for theta_0 = %s deg.', mat2str(missing(:).')); end
-out = fullfile(folder, sprintf('theta_sweep_%s_%s.csv', agg, datestr(now, 'yyyymmdd_HHMMSS')));
+ptag = '';  if ~isempty(P), ptag = sprintf('_P%g', P); end
+out = fullfile(folder, sprintf('theta_sweep_%s%s_%s.csv', agg, ptag, datestr(now, 'yyyymmdd_HHMMSS')));
 writetable(T, out);
 fprintf('%d angles rebuilt -> %s\n', height(T), out);
 end

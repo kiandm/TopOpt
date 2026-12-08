@@ -1,0 +1,840 @@
+task 5 on cn119.ham8.dur.ac.uk, 1 cpu
+Options: agg=separated  p=8  rmin_phys=4  c_max=1000  projection=heaviside  beta_max=32  maxiter=2   (opts stays in the workspace: "clear opts" returns to the defaults)
+crow = 33.760 (automatic)
+It 1: C = 153.122330, obj(V) = 1.000000, M = 0.000000, g_ft = -0.562126, g_fc = -0.561319, g_mt = 0.984827, g_mc = -0.304535, Change = 0.285659, Change in x = 0.120899, Change in theta = 0.285659
+It 2: C = 147.856359, obj(V) = 0.997162, M = 1.114828, g_ft = -0.561919, g_fc = -0.502793, g_mt = -0.041950, g_mc = -0.565254, Change = 0.235339, Change in x = 0.117898, Change in theta = 0.235339
+Exit: maxiter after 2 iterations | V = 0.9972 | c/c_max = 0.1479 | max(g) = -0.0420 | M = 1.11 %
+Elapsed time: 7.4 s
+Options: agg=separated  p=8  rmin_phys=4  c_max=4593.67  projection=heaviside  beta_max=32  maxiter=1500   (opts stays in the workspace: "clear opts" returns to the defaults)
+crow = 155.083 (automatic)
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  5.173450e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 1: C = 153.122330, obj(V) = 1.000000, M = 0.000000, g_ft = -0.562126, g_fc = -0.561319, g_mt = 0.984827, g_mc = -0.304535, Change = 0.285659, Change in x = 0.120899, Change in theta = 0.285659
+It 2: C = 147.856359, obj(V) = 0.997162, M = 1.114828, g_ft = -0.561919, g_fc = -0.502793, g_mt = -0.041950, g_mc = -0.565254, Change = 0.235339, Change in x = 0.117898, Change in theta = 0.235339
+It 3: C = 192.316390, obj(V) = 0.903662, M = 34.787026, g_ft = -0.714896, g_fc = -0.675522, g_mt = -0.145911, g_mc = -0.616528, Change = 0.084632, Change in x = 0.059180, Change in theta = 0.084632
+It 4: C = 223.441532, obj(V) = 0.858368, M = 48.583212, g_ft = -0.619405, g_fc = -0.641977, g_mt = -0.351733, g_mc = -0.522482, Change = 0.057081, Change in x = 0.057081, Change in theta = 0.056899
+It 5: C = 265.428989, obj(V) = 0.809344, M = 61.665820, g_ft = -0.564989, g_fc = -0.595360, g_mt = -0.370386, g_mc = -0.474129, Change = 0.056869, Change in x = 0.056869, Change in theta = 0.047162
+It 6: C = 320.653619, obj(V) = 0.758176, M = 73.263013, g_ft = -0.576233, g_fc = -0.534929, g_mt = -0.391278, g_mc = -0.483470, Change = 0.057686, Change in x = 0.057686, Change in theta = 0.046266
+It 7: C = 396.983808, obj(V) = 0.705113, M = 83.077094, g_ft = -0.503698, g_fc = -0.455945, g_mt = -0.406131, g_mc = -0.409344, Change = 0.056738, Change in x = 0.056738, Change in theta = 0.030242
+It 8: C = 498.119432, obj(V) = 0.652132, M = 90.617956, g_ft = -0.438237, g_fc = -0.359476, g_mt = -0.383880, g_mc = -0.345603, Change = 0.051660, Change in x = 0.051660, Change in theta = 0.030953
+It 9: C = 611.589289, obj(V) = 0.604951, M = 95.443711, g_ft = -0.348899, g_fc = -0.276150, g_mt = -0.298709, g_mc = -0.272815, Change = 0.047859, Change in x = 0.047859, Change in theta = 0.041169
+It 10: C = 740.793509, obj(V) = 0.562866, M = 98.218636, g_ft = -0.251568, g_fc = -0.191590, g_mt = -0.225869, g_mc = -0.213837, Change = 0.043231, Change in x = 0.043231, Change in theta = 0.037462
+It 11: C = 857.964565, obj(V) = 0.527285, M = 99.464684, g_ft = -0.168072, g_fc = -0.153991, g_mt = -0.150951, g_mc = -0.139123, Change = 0.038795, Change in x = 0.038795, Change in theta = 0.030893
+It 12: C = 981.053952, obj(V) = 0.498097, M = 99.662336, g_ft = -0.141075, g_fc = -0.098758, g_mt = -0.107911, g_mc = -0.127841, Change = 0.054868, Change in x = 0.037655, Change in theta = 0.054868
+It 13: C = 1104.175988, obj(V) = 0.470829, M = 99.190291, g_ft = -0.122771, g_fc = -0.045588, g_mt = -0.061210, g_mc = -0.105794, Change = 0.051126, Change in x = 0.038721, Change in theta = 0.051126
+It 14: C = 1243.739593, obj(V) = 0.447050, M = 98.183166, g_ft = -0.116032, g_fc = -0.013860, g_mt = -0.096142, g_mc = -0.098653, Change = 0.055465, Change in x = 0.038733, Change in theta = 0.055465
+It 15: C = 1349.995376, obj(V) = 0.426503, M = 96.917486, g_ft = -0.090278, g_fc = 0.023058, g_mt = -0.085852, g_mc = -0.065000, Change = 0.069723, Change in x = 0.048386, Change in theta = 0.069723
+It 16: C = 1505.846106, obj(V) = 0.405280, M = 95.152374, g_ft = -0.098848, g_fc = 0.048416, g_mt = -0.096244, g_mc = -0.073904, Change = 0.051821, Change in x = 0.048279, Change in theta = 0.051821
+It 17: C = 1565.446658, obj(V) = 0.391659, M = 93.779493, g_ft = -0.087582, g_fc = 0.030880, g_mt = -0.066289, g_mc = -0.063300, Change = 0.048881, Change in x = 0.048881, Change in theta = 0.038894
+It 18: C = 1594.858991, obj(V) = 0.381928, M = 92.547985, g_ft = -0.048782, g_fc = -0.000992, g_mt = -0.036496, g_mc = -0.035866, Change = 0.061540, Change in x = 0.041752, Change in theta = 0.061540
+It 19: C = 1680.367789, obj(V) = 0.369040, M = 90.933153, g_ft = -0.051331, g_fc = 0.003292, g_mt = -0.057033, g_mc = -0.016624, Change = 0.057853, Change in x = 0.050643, Change in theta = 0.057853
+It 20: C = 1749.776291, obj(V) = 0.357758, M = 89.255520, g_ft = -0.042563, g_fc = -0.002131, g_mt = -0.035726, g_mc = -0.005388, Change = 0.053970, Change in x = 0.043476, Change in theta = 0.053970
+It 21: C = 1815.717979, obj(V) = 0.347899, M = 87.675605, g_ft = -0.037015, g_fc = -0.010477, g_mt = -0.043028, g_mc = 0.027101, Change = 0.041684, Change in x = 0.041684, Change in theta = 0.034350
+It 22: C = 1865.906611, obj(V) = 0.339606, M = 86.100393, g_ft = -0.031329, g_fc = -0.016710, g_mt = -0.015079, g_mc = -0.012121, Change = 0.034815, Change in x = 0.034815, Change in theta = 0.026211
+It 23: C = 1944.489764, obj(V) = 0.330553, M = 84.343469, g_ft = -0.017785, g_fc = -0.019408, g_mt = -0.011234, g_mc = -0.017305, Change = 0.031910, Change in x = 0.031910, Change in theta = 0.029726
+It 24: C = 2023.336920, obj(V) = 0.321309, M = 82.523238, g_ft = -0.019221, g_fc = -0.023240, g_mt = -0.018455, g_mc = 0.048390, Change = 0.053538, Change in x = 0.031577, Change in theta = 0.053538
+It 25: C = 2104.072046, obj(V) = 0.313398, M = 80.754449, g_ft = -0.012941, g_fc = -0.022273, g_mt = -0.020602, g_mc = 0.010237, Change = 0.034761, Change in x = 0.034761, Change in theta = 0.029816
+   >>> Beta updated to: 1.500000e+00
+It 26: C = 2407.994694, obj(V) = 0.293844, M = 76.609817, g_ft = 0.095887, g_fc = 0.033214, g_mt = 0.054483, g_mc = 0.094339, Change = 0.028068, Change in x = 0.026333, Change in theta = 0.028068
+It 27: C = 2340.253293, obj(V) = 0.292989, M = 75.983544, g_ft = 0.021896, g_fc = -0.008766, g_mt = 0.044558, g_mc = 0.014238, Change = 0.039743, Change in x = 0.039743, Change in theta = 0.037459
+It 28: C = 2373.964172, obj(V) = 0.287035, M = 74.403428, g_ft = 0.004879, g_fc = -0.013063, g_mt = 0.006361, g_mc = 0.020993, Change = 0.029829, Change in x = 0.029829, Change in theta = 0.028480
+It 29: C = 2430.207940, obj(V) = 0.281473, M = 72.913825, g_ft = 0.007113, g_fc = -0.014995, g_mt = 0.033883, g_mc = -0.014762, Change = 0.027521, Change in x = 0.027521, Change in theta = 0.025707
+It 30: C = 2451.934259, obj(V) = 0.276286, M = 71.440378, g_ft = -0.003589, g_fc = -0.013674, g_mt = -0.015501, g_mc = -0.010855, Change = 0.027416, Change in x = 0.027416, Change in theta = 0.017173
+It 31: C = 2468.208306, obj(V) = 0.271345, M = 70.012593, g_ft = -0.002098, g_fc = -0.013609, g_mt = -0.014018, g_mc = -0.016210, Change = 0.026658, Change in x = 0.026658, Change in theta = 0.018162
+It 32: C = 2479.256173, obj(V) = 0.266781, M = 68.652592, g_ft = -0.007481, g_fc = -0.012555, g_mt = -0.013684, g_mc = -0.015847, Change = 0.026430, Change in x = 0.026430, Change in theta = 0.016563
+It 33: C = 2483.464893, obj(V) = 0.262472, M = 67.327405, g_ft = -0.009706, g_fc = -0.012317, g_mt = -0.013565, g_mc = -0.014648, Change = 0.026936, Change in x = 0.026936, Change in theta = 0.013973
+It 34: C = 2490.304045, obj(V) = 0.258359, M = 66.040712, g_ft = -0.011816, g_fc = -0.011664, g_mt = -0.012836, g_mc = -0.012984, Change = 0.026914, Change in x = 0.026914, Change in theta = 0.014183
+It 35: C = 2500.428220, obj(V) = 0.254533, M = 64.847412, g_ft = -0.009852, g_fc = -0.010681, g_mt = -0.011712, g_mc = -0.011238, Change = 0.047973, Change in x = 0.046620, Change in theta = 0.047973
+It 36: C = 2543.218701, obj(V) = 0.247965, M = 63.318964, g_ft = -0.018933, g_fc = 0.042378, g_mt = -0.020557, g_mc = -0.024850, Change = 0.027545, Change in x = 0.027545, Change in theta = 0.025427
+It 37: C = 2511.219359, obj(V) = 0.248141, M = 62.852689, g_ft = -0.008912, g_fc = -0.005284, g_mt = -0.011434, g_mc = -0.005997, Change = 0.026759, Change in x = 0.026759, Change in theta = 0.026183
+It 38: C = 2520.352871, obj(V) = 0.245630, M = 62.049821, g_ft = -0.005069, g_fc = -0.004727, g_mt = -0.009461, g_mc = -0.006797, Change = 0.025572, Change in x = 0.025572, Change in theta = 0.018527
+It 39: C = 2522.384536, obj(V) = 0.243604, M = 61.401136, g_ft = -0.005572, g_fc = -0.004315, g_mt = -0.006821, g_mc = -0.006263, Change = 0.021465, Change in x = 0.021465, Change in theta = 0.014558
+It 40: C = 2524.521406, obj(V) = 0.241770, M = 60.799045, g_ft = -0.005054, g_fc = -0.005819, g_mt = -0.006873, g_mc = -0.005730, Change = 0.024181, Change in x = 0.024181, Change in theta = 0.009689
+It 41: C = 2527.522605, obj(V) = 0.239931, M = 60.224805, g_ft = -0.005086, g_fc = -0.005303, g_mt = -0.006770, g_mc = -0.005537, Change = 0.022104, Change in x = 0.022104, Change in theta = 0.010242
+It 42: C = 2530.209116, obj(V) = 0.238141, M = 59.650361, g_ft = -0.004842, g_fc = -0.005604, g_mt = -0.006621, g_mc = -0.005561, Change = 0.021417, Change in x = 0.021417, Change in theta = 0.010718
+It 43: C = 2532.761730, obj(V) = 0.236363, M = 59.083371, g_ft = -0.004703, g_fc = -0.005436, g_mt = -0.006573, g_mc = -0.005508, Change = 0.020275, Change in x = 0.020275, Change in theta = 0.009983
+It 44: C = 2534.974590, obj(V) = 0.234648, M = 58.536069, g_ft = -0.004557, g_fc = -0.005289, g_mt = -0.006437, g_mc = -0.005216, Change = 0.019172, Change in x = 0.019172, Change in theta = 0.009807
+It 45: C = 2537.126056, obj(V) = 0.232976, M = 57.997170, g_ft = -0.004409, g_fc = -0.005216, g_mt = -0.006335, g_mc = -0.005018, Change = 0.018877, Change in x = 0.018877, Change in theta = 0.009255
+It 46: C = 2539.674719, obj(V) = 0.231352, M = 57.474871, g_ft = -0.004158, g_fc = -0.005063, g_mt = -0.006238, g_mc = -0.004326, Change = 0.018727, Change in x = 0.018727, Change in theta = 0.012071
+It 47: C = 2542.334392, obj(V) = 0.229773, M = 56.965328, g_ft = -0.003575, g_fc = -0.004915, g_mt = -0.006099, g_mc = -0.004272, Change = 0.019047, Change in x = 0.019047, Change in theta = 0.012279
+It 48: C = 2545.030602, obj(V) = 0.228193, M = 56.454383, g_ft = -0.001948, g_fc = -0.005050, g_mt = -0.006013, g_mc = -0.004461, Change = 0.019121, Change in x = 0.019121, Change in theta = 0.016699
+It 49: C = 2552.329439, obj(V) = 0.226550, M = 55.931479, g_ft = 0.001197, g_fc = -0.004324, g_mt = -0.006225, g_mc = -0.005526, Change = 0.018280, Change in x = 0.018280, Change in theta = 0.016933
+It 50: C = 2556.336115, obj(V) = 0.224981, M = 55.430185, g_ft = 0.001816, g_fc = -0.004057, g_mt = -0.004984, g_mc = -0.004774, Change = 0.017746, Change in x = 0.017746, Change in theta = 0.014647
+   >>> Beta updated to: 2.250000e+00
+It 51: C = 3108.343795, obj(V) = 0.208666, M = 51.486393, g_ft = 0.239663, g_fc = 0.163848, g_mt = 0.168405, g_mc = 0.284690, Change = 0.068215, Change in x = 0.068215, Change in theta = 0.058850
+It 52: C = 2683.437663, obj(V) = 0.213900, M = 52.910334, g_ft = 0.053022, g_fc = 0.123686, g_mt = 0.428632, g_mc = 0.069265, Change = 0.063901, Change in x = 0.063901, Change in theta = 0.059270
+It 53: C = 2606.045051, obj(V) = 0.216954, M = 52.970025, g_ft = 0.032247, g_fc = 0.030884, g_mt = -0.028995, g_mc = 0.016889, Change = 0.039270, Change in x = 0.025393, Change in theta = 0.039270
+It 54: C = 2553.685160, obj(V) = 0.217350, M = 52.764228, g_ft = 0.008691, g_fc = 0.002470, g_mt = 0.020989, g_mc = 0.003076, Change = 0.026841, Change in x = 0.026841, Change in theta = 0.018436
+It 55: C = 2542.676505, obj(V) = 0.216511, M = 52.427851, g_ft = 0.000750, g_fc = -0.002987, g_mt = 0.008566, g_mc = -0.004285, Change = 0.019466, Change in x = 0.015254, Change in theta = 0.019466
+It 56: C = 2539.690631, obj(V) = 0.215446, M = 52.099060, g_ft = -0.002335, g_fc = -0.003101, g_mt = 0.003007, g_mc = -0.003690, Change = 0.015103, Change in x = 0.015103, Change in theta = 0.013494
+It 57: C = 2539.968097, obj(V) = 0.214375, M = 51.747322, g_ft = -0.003089, g_fc = -0.003771, g_mt = 0.005543, g_mc = -0.003742, Change = 0.015354, Change in x = 0.015354, Change in theta = 0.007575
+It 58: C = 2538.711356, obj(V) = 0.213204, M = 51.359575, g_ft = -0.003382, g_fc = -0.003909, g_mt = 0.010044, g_mc = -0.003900, Change = 0.015259, Change in x = 0.015259, Change in theta = 0.013961
+It 59: C = 2540.725256, obj(V) = 0.212015, M = 50.987984, g_ft = -0.003535, g_fc = -0.004153, g_mt = 0.015764, g_mc = -0.003970, Change = 0.018595, Change in x = 0.018595, Change in theta = 0.007665
+It 60: C = 2540.506145, obj(V) = 0.210799, M = 50.580985, g_ft = -0.003420, g_fc = -0.003918, g_mt = 0.015834, g_mc = -0.003989, Change = 0.017375, Change in x = 0.015544, Change in theta = 0.017375
+It 61: C = 2542.828782, obj(V) = 0.209667, M = 50.231994, g_ft = -0.003375, g_fc = -0.003733, g_mt = 0.004473, g_mc = -0.004148, Change = 0.017147, Change in x = 0.017147, Change in theta = 0.007590
+It 62: C = 2543.044477, obj(V) = 0.208510, M = 49.834782, g_ft = -0.003032, g_fc = -0.003725, g_mt = 0.001690, g_mc = -0.004033, Change = 0.016138, Change in x = 0.015553, Change in theta = 0.016138
+It 63: C = 2544.325837, obj(V) = 0.207388, M = 49.482652, g_ft = -0.003133, g_fc = -0.003732, g_mt = -0.003039, g_mc = -0.004183, Change = 0.017881, Change in x = 0.017881, Change in theta = 0.008538
+It 64: C = 2544.905586, obj(V) = 0.206248, M = 49.094926, g_ft = -0.002886, g_fc = -0.003856, g_mt = -0.004362, g_mc = -0.003685, Change = 0.015873, Change in x = 0.015873, Change in theta = 0.014822
+It 65: C = 2545.650511, obj(V) = 0.205110, M = 48.732829, g_ft = -0.003064, g_fc = -0.003683, g_mt = -0.004183, g_mc = -0.001894, Change = 0.017154, Change in x = 0.017154, Change in theta = 0.016297
+It 66: C = 2545.926639, obj(V) = 0.203963, M = 48.351745, g_ft = -0.003167, g_fc = -0.003455, g_mt = -0.004686, g_mc = 0.002015, Change = 0.016121, Change in x = 0.016121, Change in theta = 0.014392
+It 67: C = 2546.460023, obj(V) = 0.202871, M = 48.001210, g_ft = -0.003218, g_fc = -0.003072, g_mt = -0.002728, g_mc = -0.002147, Change = 0.016702, Change in x = 0.016702, Change in theta = 0.010553
+It 68: C = 2545.701099, obj(V) = 0.201780, M = 47.624980, g_ft = -0.003060, g_fc = -0.002917, g_mt = -0.000430, g_mc = -0.003734, Change = 0.016262, Change in x = 0.016262, Change in theta = 0.013774
+It 69: C = 2546.696723, obj(V) = 0.200707, M = 47.283322, g_ft = -0.002126, g_fc = -0.002820, g_mt = 0.001878, g_mc = -0.003899, Change = 0.017638, Change in x = 0.017638, Change in theta = 0.016551
+It 70: C = 2550.066595, obj(V) = 0.199621, M = 46.910857, g_ft = 0.000824, g_fc = -0.003411, g_mt = 0.006061, g_mc = -0.004339, Change = 0.016184, Change in x = 0.016184, Change in theta = 0.016144
+It 71: C = 2551.527858, obj(V) = 0.198586, M = 46.577777, g_ft = 0.001617, g_fc = -0.003754, g_mt = 0.001214, g_mc = -0.004364, Change = 0.017723, Change in x = 0.017723, Change in theta = 0.010076
+It 72: C = 2548.338030, obj(V) = 0.197651, M = 46.239481, g_ft = -0.000612, g_fc = -0.003570, g_mt = 0.001531, g_mc = -0.003990, Change = 0.016143, Change in x = 0.016143, Change in theta = 0.012088
+It 73: C = 2545.644593, obj(V) = 0.196715, M = 45.928124, g_ft = -0.001671, g_fc = -0.003444, g_mt = -0.002865, g_mc = -0.003738, Change = 0.016317, Change in x = 0.016317, Change in theta = 0.006571
+It 74: C = 2543.755535, obj(V) = 0.195782, M = 45.599566, g_ft = -0.002217, g_fc = -0.003321, g_mt = -0.003084, g_mc = -0.003856, Change = 0.016108, Change in x = 0.016108, Change in theta = 0.008844
+It 75: C = 2542.808578, obj(V) = 0.194872, M = 45.297576, g_ft = -0.002721, g_fc = -0.003168, g_mt = -0.002965, g_mc = -0.003563, Change = 0.016031, Change in x = 0.016031, Change in theta = 0.005959
+   >>> Beta updated to: 3.375000e+00
+It 76: C = 3400.692112, obj(V) = 0.176021, M = 40.024033, g_ft = 0.455286, g_fc = 0.121587, g_mt = 0.300832, g_mc = 0.539766, Change = 0.093338, Change in x = 0.093338, Change in theta = 0.091996
+It 77: C = 2703.872824, obj(V) = 0.186067, M = 42.246934, g_ft = 0.225933, g_fc = 0.023588, g_mt = 0.431452, g_mc = 0.113909, Change = 0.086797, Change in x = 0.060068, Change in theta = 0.086797
+It 78: C = 2992.330809, obj(V) = 0.181241, M = 41.325153, g_ft = 0.245269, g_fc = -0.004830, g_mt = 0.224898, g_mc = 0.196512, Change = 0.074397, Change in x = 0.074397, Change in theta = 0.058904
+It 79: C = 2497.637180, obj(V) = 0.188759, M = 42.213003, g_ft = 0.042687, g_fc = -0.028016, g_mt = -0.028868, g_mc = -0.034697, Change = 0.047463, Change in x = 0.028429, Change in theta = 0.047463
+It 80: C = 2535.283573, obj(V) = 0.186604, M = 41.984731, g_ft = 0.024188, g_fc = -0.009114, g_mt = -0.013105, g_mc = -0.011173, Change = 0.026179, Change in x = 0.015603, Change in theta = 0.026179
+It 81: C = 2502.585330, obj(V) = 0.186261, M = 41.903277, g_ft = 0.001329, g_fc = -0.003862, g_mt = -0.005280, g_mc = -0.003538, Change = 0.014241, Change in x = 0.014241, Change in theta = 0.010527
+It 82: C = 2504.580389, obj(V) = 0.185581, M = 41.737285, g_ft = -0.001134, g_fc = -0.002551, g_mt = -0.001244, g_mc = -0.002301, Change = 0.014360, Change in x = 0.014360, Change in theta = 0.009969
+It 83: C = 2505.767077, obj(V) = 0.184963, M = 41.562630, g_ft = -0.001907, g_fc = -0.002136, g_mt = -0.001689, g_mc = -0.002323, Change = 0.013768, Change in x = 0.013768, Change in theta = 0.010109
+It 84: C = 2506.956256, obj(V) = 0.184352, M = 41.377691, g_ft = -0.001987, g_fc = -0.002099, g_mt = -0.002136, g_mc = -0.002329, Change = 0.013892, Change in x = 0.013892, Change in theta = 0.009577
+It 85: C = 2507.270048, obj(V) = 0.183736, M = 41.182963, g_ft = -0.002059, g_fc = -0.002083, g_mt = -0.002325, g_mc = -0.002406, Change = 0.012969, Change in x = 0.012969, Change in theta = 0.010811
+It 86: C = 2507.406045, obj(V) = 0.183109, M = 40.982067, g_ft = -0.002140, g_fc = -0.001938, g_mt = -0.002785, g_mc = -0.002437, Change = 0.012647, Change in x = 0.012647, Change in theta = 0.011488
+It 87: C = 2506.981450, obj(V) = 0.182473, M = 40.775753, g_ft = -0.002202, g_fc = -0.002015, g_mt = -0.002849, g_mc = -0.002562, Change = 0.012674, Change in x = 0.012674, Change in theta = 0.008834
+It 88: C = 2506.644164, obj(V) = 0.181811, M = 40.560563, g_ft = -0.002269, g_fc = -0.001728, g_mt = -0.003375, g_mc = -0.002643, Change = 0.012408, Change in x = 0.012408, Change in theta = 0.007276
+It 89: C = 2505.374497, obj(V) = 0.181146, M = 40.339884, g_ft = -0.002226, g_fc = -0.002359, g_mt = -0.002974, g_mc = -0.002814, Change = 0.012777, Change in x = 0.012777, Change in theta = 0.006679
+It 90: C = 2504.782014, obj(V) = 0.180457, M = 40.112925, g_ft = -0.001991, g_fc = -0.002419, g_mt = -0.003206, g_mc = -0.002799, Change = 0.017099, Change in x = 0.012734, Change in theta = 0.017099
+It 91: C = 2504.851803, obj(V) = 0.179760, M = 39.891301, g_ft = -0.001159, g_fc = -0.002399, g_mt = -0.001815, g_mc = -0.002851, Change = 0.015369, Change in x = 0.014337, Change in theta = 0.015369
+It 92: C = 2504.887946, obj(V) = 0.179057, M = 39.659597, g_ft = -0.000435, g_fc = -0.002159, g_mt = 0.003000, g_mc = -0.002617, Change = 0.013963, Change in x = 0.012875, Change in theta = 0.013963
+It 93: C = 2504.793771, obj(V) = 0.178371, M = 39.452100, g_ft = -0.000348, g_fc = -0.001560, g_mt = 0.012741, g_mc = -0.001724, Change = 0.018452, Change in x = 0.018452, Change in theta = 0.010616
+It 94: C = 2503.567938, obj(V) = 0.177675, M = 39.223186, g_ft = -0.000028, g_fc = -0.000982, g_mt = 0.023367, g_mc = -0.001632, Change = 0.014678, Change in x = 0.012915, Change in theta = 0.014678
+It 95: C = 2502.297826, obj(V) = 0.177069, M = 39.036332, g_ft = -0.000720, g_fc = -0.000990, g_mt = 0.011903, g_mc = -0.002214, Change = 0.019060, Change in x = 0.019060, Change in theta = 0.010309
+It 96: C = 2498.244544, obj(V) = 0.176486, M = 38.816598, g_ft = -0.001447, g_fc = -0.001504, g_mt = 0.005651, g_mc = -0.002841, Change = 0.013182, Change in x = 0.013182, Change in theta = 0.008909
+It 97: C = 2496.836012, obj(V) = 0.175912, M = 38.627419, g_ft = -0.001737, g_fc = -0.001854, g_mt = -0.001252, g_mc = -0.002666, Change = 0.013038, Change in x = 0.013038, Change in theta = 0.009700
+It 98: C = 2494.282323, obj(V) = 0.175326, M = 38.423135, g_ft = -0.001855, g_fc = -0.001982, g_mt = -0.002796, g_mc = -0.002559, Change = 0.012743, Change in x = 0.012743, Change in theta = 0.009339
+It 99: C = 2492.745823, obj(V) = 0.174743, M = 38.231539, g_ft = -0.002079, g_fc = -0.001958, g_mt = -0.002938, g_mc = -0.002410, Change = 0.012614, Change in x = 0.012614, Change in theta = 0.010277
+It 100: C = 2491.284981, obj(V) = 0.174160, M = 38.038148, g_ft = -0.002185, g_fc = -0.001780, g_mt = -0.002805, g_mc = -0.002410, Change = 0.012819, Change in x = 0.012819, Change in theta = 0.009550
+   >>> Beta updated to: 5.062500e+00
+It 101: C = 3510.094828, obj(V) = 0.155045, M = 31.728566, g_ft = 0.755585, g_fc = 0.200585, g_mt = 0.427657, g_mc = 0.883781, Change = 0.088904, Change in x = 0.088174, Change in theta = 0.088904
+It 102: C = 4195.012506, obj(V) = 0.144891, M = 32.233468, g_ft = 0.987885, g_fc = 0.385956, g_mt = 0.704160, g_mc = 0.522979, Change = 0.089653, Change in x = 0.079426, Change in theta = 0.089653
+It 103: C = 4036.699590, obj(V) = 0.142297, M = 32.243942, g_ft = 0.905407, g_fc = 0.451590, g_mt = 0.507204, g_mc = 0.733534, Change = 0.102789, Change in x = 0.079369, Change in theta = 0.102789
+It 104: C = 4493.736752, obj(V) = 0.139353, M = 31.789124, g_ft = 0.972634, g_fc = 0.424671, g_mt = 0.597065, g_mc = 0.399395, Change = 0.108567, Change in x = 0.108567, Change in theta = 0.095456
+It 105: C = 3552.077930, obj(V) = 0.148292, M = 32.562545, g_ft = 0.524585, g_fc = 0.206049, g_mt = 0.493410, g_mc = 0.342972, Change = 0.111155, Change in x = 0.111155, Change in theta = 0.072403
+It 106: C = 2590.925435, obj(V) = 0.164195, M = 33.566378, g_ft = 0.165803, g_fc = -0.032426, g_mt = -0.030818, g_mc = 0.007478, Change = 0.064334, Change in x = 0.037384, Change in theta = 0.064334
+It 107: C = 2549.510998, obj(V) = 0.163065, M = 33.801940, g_ft = 0.087525, g_fc = -0.004232, g_mt = 0.165758, g_mc = -0.016102, Change = 0.038084, Change in x = 0.038084, Change in theta = 0.036340
+It 108: C = 2404.977594, obj(V) = 0.164204, M = 33.861910, g_ft = 0.006288, g_fc = -0.007090, g_mt = 0.027958, g_mc = -0.003869, Change = 0.045805, Change in x = 0.019333, Change in theta = 0.045805
+It 109: C = 2423.912998, obj(V) = 0.163347, M = 33.769328, g_ft = 0.004266, g_fc = -0.003008, g_mt = -0.015618, g_mc = -0.003690, Change = 0.029097, Change in x = 0.016721, Change in theta = 0.029097
+It 110: C = 2424.199940, obj(V) = 0.162836, M = 33.676863, g_ft = -0.000065, g_fc = -0.002206, g_mt = -0.002963, g_mc = -0.001873, Change = 0.016117, Change in x = 0.016117, Change in theta = 0.010009
+It 111: C = 2424.315628, obj(V) = 0.162382, M = 33.573921, g_ft = -0.001510, g_fc = -0.001738, g_mt = -0.001821, g_mc = -0.001949, Change = 0.014531, Change in x = 0.014531, Change in theta = 0.009525
+It 112: C = 2424.964502, obj(V) = 0.161915, M = 33.457492, g_ft = -0.001729, g_fc = -0.001706, g_mt = -0.001752, g_mc = -0.002029, Change = 0.013140, Change in x = 0.013140, Change in theta = 0.008685
+It 113: C = 2425.265532, obj(V) = 0.161437, M = 33.329739, g_ft = -0.001885, g_fc = -0.001754, g_mt = -0.001367, g_mc = -0.002104, Change = 0.012955, Change in x = 0.012955, Change in theta = 0.008091
+It 114: C = 2424.725516, obj(V) = 0.160940, M = 33.191007, g_ft = -0.002073, g_fc = -0.001791, g_mt = -0.001538, g_mc = -0.002165, Change = 0.014679, Change in x = 0.014679, Change in theta = 0.008356
+It 115: C = 2424.726825, obj(V) = 0.160425, M = 33.043537, g_ft = -0.002207, g_fc = -0.001724, g_mt = -0.001548, g_mc = -0.002360, Change = 0.013833, Change in x = 0.013833, Change in theta = 0.008232
+It 116: C = 2424.022681, obj(V) = 0.159882, M = 32.887925, g_ft = -0.001264, g_fc = -0.001444, g_mt = -0.000421, g_mc = -0.002515, Change = 0.013374, Change in x = 0.013374, Change in theta = 0.010353
+It 117: C = 2423.185149, obj(V) = 0.159344, M = 32.722918, g_ft = -0.002974, g_fc = -0.000923, g_mt = 0.000043, g_mc = -0.002900, Change = 0.016858, Change in x = 0.013362, Change in theta = 0.016858
+It 118: C = 2424.591866, obj(V) = 0.158699, M = 32.545960, g_ft = -0.002079, g_fc = 0.001264, g_mt = 0.001149, g_mc = -0.003262, Change = 0.021806, Change in x = 0.013275, Change in theta = 0.021806
+It 119: C = 2428.309873, obj(V) = 0.158010, M = 32.359436, g_ft = 0.000461, g_fc = 0.004979, g_mt = 0.001154, g_mc = -0.004010, Change = 0.028411, Change in x = 0.016383, Change in theta = 0.028411
+It 120: C = 2437.887736, obj(V) = 0.157178, M = 32.146007, g_ft = 0.011177, g_fc = 0.008970, g_mt = 0.006886, g_mc = -0.005464, Change = 0.046565, Change in x = 0.018702, Change in theta = 0.046565
+It 121: C = 2467.760862, obj(V) = 0.156169, M = 31.942913, g_ft = 0.025796, g_fc = 0.019308, g_mt = 0.002207, g_mc = -0.007703, Change = 0.038475, Change in x = 0.023011, Change in theta = 0.038475
+It 122: C = 2460.856545, obj(V) = 0.155377, M = 31.755824, g_ft = 0.016973, g_fc = 0.026809, g_mt = -0.004725, g_mc = -0.008241, Change = 0.037043, Change in x = 0.014067, Change in theta = 0.037043
+It 123: C = 2436.695219, obj(V) = 0.155507, M = 31.625529, g_ft = 0.007602, g_fc = 0.005905, g_mt = -0.003096, g_mc = -0.003998, Change = 0.019371, Change in x = 0.019371, Change in theta = 0.014273
+It 124: C = 2420.447534, obj(V) = 0.155266, M = 31.449740, g_ft = 0.002604, g_fc = -0.000405, g_mt = 0.005412, g_mc = -0.002246, Change = 0.014458, Change in x = 0.014458, Change in theta = 0.011611
+It 125: C = 2415.494177, obj(V) = 0.154838, M = 31.305144, g_ft = 0.000409, g_fc = -0.001154, g_mt = 0.003544, g_mc = -0.001078, Change = 0.018754, Change in x = 0.018754, Change in theta = 0.008155
+   >>> Beta updated to: 7.593750e+00
+It 126: C = 3148.850906, obj(V) = 0.139758, M = 25.111113, g_ft = 0.858104, g_fc = 0.383911, g_mt = 0.419569, g_mc = 1.166138, Change = 0.108678, Change in x = 0.099531, Change in theta = 0.108678
+It 127: C = 3660.883101, obj(V) = 0.131508, M = 26.031175, g_ft = 1.215713, g_fc = 0.287694, g_mt = 0.955590, g_mc = 0.564725, Change = 0.089262, Change in x = 0.082532, Change in theta = 0.089262
+It 128: C = 4187.755238, obj(V) = 0.127827, M = 25.162284, g_ft = 1.185166, g_fc = 0.145299, g_mt = 1.123101, g_mc = 0.848548, Change = 0.088914, Change in x = 0.088914, Change in theta = 0.079799
+It 129: C = 3297.060818, obj(V) = 0.136648, M = 25.960321, g_ft = 0.704369, g_fc = 0.059208, g_mt = 0.361386, g_mc = 0.339425, Change = 0.117275, Change in x = 0.117275, Change in theta = 0.052528
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.605789e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.605789e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.605789e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 130: C = 3075.183228, obj(V) = 0.136473, M = 26.156333, g_ft = 0.485091, g_fc = 0.059965, g_mt = 0.223543, g_mc = 0.441196, Change = 0.070308, Change in x = 0.070308, Change in theta = 0.064890
+It 131: C = 2363.931189, obj(V) = 0.149201, M = 27.022156, g_ft = 0.188892, g_fc = -0.064948, g_mt = -0.075132, g_mc = 0.057218, Change = 0.054350, Change in x = 0.054350, Change in theta = 0.052162
+It 132: C = 2416.760044, obj(V) = 0.145616, M = 26.946674, g_ft = 0.098636, g_fc = -0.023895, g_mt = -0.037935, g_mc = 0.055967, Change = 0.032384, Change in x = 0.032384, Change in theta = 0.031553
+It 133: C = 2267.126711, obj(V) = 0.147232, M = 27.164104, g_ft = 0.009525, g_fc = -0.008976, g_mt = 0.036529, g_mc = -0.013961, Change = 0.027404, Change in x = 0.016824, Change in theta = 0.027404
+It 134: C = 2284.354098, obj(V) = 0.146421, M = 27.103494, g_ft = 0.001790, g_fc = -0.002906, g_mt = 0.010482, g_mc = -0.004497, Change = 0.014924, Change in x = 0.014924, Change in theta = 0.012466
+It 135: C = 2288.180444, obj(V) = 0.145982, M = 27.044165, g_ft = -0.001498, g_fc = -0.001646, g_mt = -0.001933, g_mc = -0.001826, Change = 0.013309, Change in x = 0.013309, Change in theta = 0.011374
+It 136: C = 2295.569432, obj(V) = 0.145562, M = 26.981275, g_ft = -0.001703, g_fc = -0.001530, g_mt = -0.002194, g_mc = -0.001736, Change = 0.013410, Change in x = 0.012546, Change in theta = 0.013410
+It 137: C = 2301.795147, obj(V) = 0.145154, M = 26.911798, g_ft = -0.001778, g_fc = -0.000178, g_mt = 0.000261, g_mc = -0.001847, Change = 0.012678, Change in x = 0.012033, Change in theta = 0.012678
+It 138: C = 2306.121864, obj(V) = 0.144796, M = 26.831119, g_ft = -0.001684, g_fc = -0.001458, g_mt = -0.001870, g_mc = -0.001492, Change = 0.013253, Change in x = 0.012627, Change in theta = 0.013253
+It 139: C = 2311.795185, obj(V) = 0.144381, M = 26.746899, g_ft = -0.001326, g_fc = -0.001431, g_mt = -0.001993, g_mc = -0.002085, Change = 0.012961, Change in x = 0.012922, Change in theta = 0.012961
+It 140: C = 2316.601732, obj(V) = 0.143944, M = 26.655747, g_ft = -0.000917, g_fc = -0.000715, g_mt = -0.002690, g_mc = -0.002447, Change = 0.017353, Change in x = 0.011383, Change in theta = 0.017353
+It 141: C = 2322.762290, obj(V) = 0.143478, M = 26.558924, g_ft = -0.000019, g_fc = 0.000236, g_mt = -0.002023, g_mc = -0.002606, Change = 0.017120, Change in x = 0.014441, Change in theta = 0.017120
+It 142: C = 2327.183631, obj(V) = 0.142989, M = 26.454711, g_ft = 0.002061, g_fc = 0.000956, g_mt = -0.000895, g_mc = -0.002831, Change = 0.035288, Change in x = 0.012072, Change in theta = 0.035288
+It 143: C = 2343.364872, obj(V) = 0.142354, M = 26.337509, g_ft = 0.006738, g_fc = 0.012201, g_mt = 0.004453, g_mc = -0.001655, Change = 0.059551, Change in x = 0.022723, Change in theta = 0.059551
+It 144: C = 2360.263510, obj(V) = 0.141267, M = 26.260820, g_ft = 0.011369, g_fc = 0.036831, g_mt = 0.005669, g_mc = -0.003730, Change = 0.035176, Change in x = 0.015227, Change in theta = 0.035176
+It 145: C = 2376.988330, obj(V) = 0.141096, M = 26.100424, g_ft = 0.025073, g_fc = 0.021081, g_mt = 0.011748, g_mc = -0.004913, Change = 0.051012, Change in x = 0.023182, Change in theta = 0.051012
+It 146: C = 2375.136396, obj(V) = 0.140453, M = 26.013220, g_ft = 0.015183, g_fc = 0.037779, g_mt = 0.030467, g_mc = -0.002599, Change = 0.048909, Change in x = 0.020467, Change in theta = 0.048909
+It 147: C = 2365.135985, obj(V) = 0.140209, M = 25.934695, g_ft = 0.009545, g_fc = 0.026476, g_mt = 0.006876, g_mc = 0.000930, Change = 0.021505, Change in x = 0.016779, Change in theta = 0.021505
+It 148: C = 2344.702849, obj(V) = 0.140542, M = 25.818896, g_ft = 0.003332, g_fc = 0.003163, g_mt = 0.004498, g_mc = 0.001769, Change = 0.014957, Change in x = 0.011728, Change in theta = 0.014957
+It 149: C = 2337.333274, obj(V) = 0.140357, M = 25.746463, g_ft = -0.000118, g_fc = 0.000249, g_mt = -0.001018, g_mc = 0.000278, Change = 0.015216, Change in x = 0.015216, Change in theta = 0.012583
+It 150: C = 2335.710004, obj(V) = 0.140086, M = 25.647214, g_ft = -0.000885, g_fc = -0.001022, g_mt = -0.001361, g_mc = -0.001603, Change = 0.015877, Change in x = 0.013499, Change in theta = 0.015877
+   >>> Beta updated to: 1.139062e+01
+It 151: C = 2806.890258, obj(V) = 0.129814, M = 20.489224, g_ft = 0.917512, g_fc = 0.288846, g_mt = 0.440874, g_mc = 1.263698, Change = 0.091653, Change in x = 0.091653, Change in theta = 0.091241
+It 152: C = 3420.413922, obj(V) = 0.121612, M = 21.065910, g_ft = 1.332832, g_fc = 0.308706, g_mt = 0.794460, g_mc = 0.835401, Change = 0.108061, Change in x = 0.106528, Change in theta = 0.108061
+It 153: C = 4397.183858, obj(V) = 0.113767, M = 20.001373, g_ft = 1.812968, g_fc = 0.859793, g_mt = 2.155223, g_mc = 2.523898, Change = 0.126276, Change in x = 0.126276, Change in theta = 0.098208
+It 154: C = 4489.167067, obj(V) = 0.109290, M = 20.592480, g_ft = 1.542338, g_fc = 0.720966, g_mt = 1.246536, g_mc = 0.873056, Change = 0.137471, Change in x = 0.129942, Change in theta = 0.137471
+It 155: C = 3057.128354, obj(V) = 0.123171, M = 21.190418, g_ft = 0.743236, g_fc = 0.241691, g_mt = 0.503747, g_mc = 0.371944, Change = 0.104082, Change in x = 0.100144, Change in theta = 0.104082
+It 156: C = 2239.555276, obj(V) = 0.136947, M = 21.757158, g_ft = 0.320807, g_fc = -0.017529, g_mt = 0.028841, g_mc = 0.051630, Change = 0.079170, Change in x = 0.079170, Change in theta = 0.054405
+It 157: C = 2333.892415, obj(V) = 0.133027, M = 21.599427, g_ft = 0.272128, g_fc = -0.019998, g_mt = 0.033578, g_mc = 0.197837, Change = 0.049634, Change in x = 0.049634, Change in theta = 0.040596
+It 158: C = 2568.469764, obj(V) = 0.130241, M = 21.417776, g_ft = 0.335874, g_fc = -0.012658, g_mt = -0.001329, g_mc = 0.149992, Change = 0.086385, Change in x = 0.057760, Change in theta = 0.086385
+It 159: C = 2486.060930, obj(V) = 0.130362, M = 21.599591, g_ft = 0.236563, g_fc = -0.005948, g_mt = 0.031399, g_mc = 0.081148, Change = 0.067931, Change in x = 0.067931, Change in theta = 0.034512
+It 160: C = 2071.559595, obj(V) = 0.137349, M = 21.956747, g_ft = 0.008584, g_fc = -0.028730, g_mt = 0.001991, g_mc = -0.058874, Change = 0.027260, Change in x = 0.027260, Change in theta = 0.021499
+It 161: C = 2164.492623, obj(V) = 0.134640, M = 21.863779, g_ft = 0.010322, g_fc = -0.004728, g_mt = 0.000401, g_mc = -0.003368, Change = 0.012464, Change in x = 0.012460, Change in theta = 0.012464
+It 162: C = 2166.043011, obj(V) = 0.134239, M = 21.847703, g_ft = 0.006417, g_fc = -0.001019, g_mt = -0.001835, g_mc = -0.003325, Change = 0.010704, Change in x = 0.010704, Change in theta = 0.008498
+It 163: C = 2165.341743, obj(V) = 0.134033, M = 21.822875, g_ft = -0.000642, g_fc = -0.001416, g_mt = -0.000979, g_mc = -0.002431, Change = 0.012926, Change in x = 0.012926, Change in theta = 0.009286
+It 164: C = 2175.445566, obj(V) = 0.133696, M = 21.783288, g_ft = -0.001057, g_fc = -0.001377, g_mt = -0.001167, g_mc = -0.002337, Change = 0.012234, Change in x = 0.012234, Change in theta = 0.010144
+It 165: C = 2183.152432, obj(V) = 0.133369, M = 21.746074, g_ft = -0.001173, g_fc = -0.001293, g_mt = -0.001189, g_mc = -0.001929, Change = 0.012342, Change in x = 0.012342, Change in theta = 0.009773
+It 166: C = 2191.044302, obj(V) = 0.133054, M = 21.700245, g_ft = -0.001334, g_fc = -0.001290, g_mt = -0.001322, g_mc = -0.001686, Change = 0.011380, Change in x = 0.011380, Change in theta = 0.008733
+It 167: C = 2197.785235, obj(V) = 0.132739, M = 21.657614, g_ft = -0.001377, g_fc = -0.001291, g_mt = -0.001514, g_mc = -0.001688, Change = 0.011607, Change in x = 0.011607, Change in theta = 0.008894
+It 168: C = 2204.917805, obj(V) = 0.132413, M = 21.601309, g_ft = -0.001409, g_fc = -0.001056, g_mt = -0.001483, g_mc = -0.001830, Change = 0.019972, Change in x = 0.012211, Change in theta = 0.019972
+It 169: C = 2211.653191, obj(V) = 0.132046, M = 21.551492, g_ft = -0.001272, g_fc = 0.003062, g_mt = -0.000412, g_mc = -0.000588, Change = 0.041626, Change in x = 0.016042, Change in theta = 0.041626
+It 170: C = 2229.663850, obj(V) = 0.131411, M = 21.487752, g_ft = -0.000749, g_fc = 0.021110, g_mt = 0.003565, g_mc = 0.002581, Change = 0.051082, Change in x = 0.012726, Change in theta = 0.051082
+It 171: C = 2238.394621, obj(V) = 0.130940, M = 21.430203, g_ft = 0.003297, g_fc = 0.022038, g_mt = -0.000097, g_mc = -0.000231, Change = 0.027705, Change in x = 0.019144, Change in theta = 0.027705
+It 172: C = 2253.763416, obj(V) = 0.130628, M = 21.312295, g_ft = 0.015004, g_fc = 0.015234, g_mt = 0.003790, g_mc = -0.002347, Change = 0.027453, Change in x = 0.016256, Change in theta = 0.027453
+It 173: C = 2272.640441, obj(V) = 0.129989, M = 21.263081, g_ft = 0.026081, g_fc = 0.026672, g_mt = 0.004382, g_mc = -0.000393, Change = 0.038406, Change in x = 0.021754, Change in theta = 0.038406
+It 174: C = 2298.890364, obj(V) = 0.129408, M = 21.126086, g_ft = 0.033233, g_fc = 0.023384, g_mt = 0.008218, g_mc = 0.002968, Change = 0.035198, Change in x = 0.015232, Change in theta = 0.035198
+It 175: C = 2259.082401, obj(V) = 0.129838, M = 21.125641, g_ft = 0.009913, g_fc = 0.010454, g_mt = -0.001187, g_mc = -0.000876, Change = 0.020594, Change in x = 0.016107, Change in theta = 0.020594
+   >>> Beta updated to: 1.708594e+01
+It 176: C = 2550.515632, obj(V) = 0.123032, M = 16.796857, g_ft = 0.831062, g_fc = 0.124481, g_mt = 0.270902, g_mc = 1.090172, Change = 0.096118, Change in x = 0.078425, Change in theta = 0.096118
+It 177: C = 3852.177648, obj(V) = 0.113420, M = 16.768982, g_ft = 2.281624, g_fc = 0.255359, g_mt = 1.636514, g_mc = 1.571477, Change = 0.081807, Change in x = 0.081807, Change in theta = 0.081136
+It 178: C = 4149.563662, obj(V) = 0.106604, M = 16.418269, g_ft = 1.653629, g_fc = 0.550796, g_mt = 0.930724, g_mc = 2.025401, Change = 0.115706, Change in x = 0.099326, Change in theta = 0.115706
+It 179: C = 3272.269026, obj(V) = 0.111555, M = 17.172437, g_ft = 1.700642, g_fc = 0.328229, g_mt = 1.623676, g_mc = 0.606243, Change = 0.096510, Change in x = 0.088506, Change in theta = 0.096510
+It 180: C = 3963.412099, obj(V) = 0.108290, M = 16.791603, g_ft = 1.362670, g_fc = 0.186307, g_mt = 0.783254, g_mc = 0.505621, Change = 0.098897, Change in x = 0.084536, Change in theta = 0.098897
+It 181: C = 2657.112307, obj(V) = 0.120771, M = 17.239399, g_ft = 0.689837, g_fc = 0.073257, g_mt = 0.193127, g_mc = 0.436617, Change = 0.114941, Change in x = 0.114941, Change in theta = 0.051857
+It 182: C = 2365.408144, obj(V) = 0.124527, M = 17.305908, g_ft = 0.428368, g_fc = -0.019678, g_mt = 0.047589, g_mc = 0.077249, Change = 0.083649, Change in x = 0.083649, Change in theta = 0.050203
+It 183: C = 2418.134413, obj(V) = 0.123204, M = 17.300262, g_ft = 0.312275, g_fc = -0.015538, g_mt = 0.030840, g_mc = -0.015654, Change = 0.047755, Change in x = 0.033557, Change in theta = 0.047755
+It 184: C = 1919.229004, obj(V) = 0.131344, M = 17.698540, g_ft = 0.000579, g_fc = -0.049425, g_mt = -0.038255, g_mc = -0.088957, Change = 0.027504, Change in x = 0.027504, Change in theta = 0.018209
+It 185: C = 2051.756088, obj(V) = 0.127195, M = 17.585669, g_ft = 0.010050, g_fc = -0.010344, g_mt = -0.049463, g_mc = -0.008445, Change = 0.014674, Change in x = 0.013566, Change in theta = 0.014674
+It 186: C = 2073.108702, obj(V) = 0.126354, M = 17.581478, g_ft = 0.001369, g_fc = -0.003221, g_mt = -0.022753, g_mc = -0.000265, Change = 0.011648, Change in x = 0.011648, Change in theta = 0.011014
+It 187: C = 2086.899596, obj(V) = 0.125858, M = 17.580477, g_ft = -0.001602, g_fc = -0.001825, g_mt = -0.016212, g_mc = -0.003309, Change = 0.011493, Change in x = 0.011493, Change in theta = 0.010438
+It 188: C = 2100.569499, obj(V) = 0.125406, M = 17.558587, g_ft = -0.002128, g_fc = -0.001573, g_mt = 0.001227, g_mc = -0.002506, Change = 0.012215, Change in x = 0.011154, Change in theta = 0.012215
+It 189: C = 2112.732931, obj(V) = 0.124996, M = 17.530586, g_ft = -0.001938, g_fc = -0.001012, g_mt = -0.001882, g_mc = -0.002876, Change = 0.012977, Change in x = 0.010150, Change in theta = 0.012977
+It 190: C = 2124.454056, obj(V) = 0.124607, M = 17.493489, g_ft = -0.001917, g_fc = -0.000554, g_mt = -0.002494, g_mc = -0.003901, Change = 0.014602, Change in x = 0.010042, Change in theta = 0.014602
+It 191: C = 2135.486573, obj(V) = 0.124200, M = 17.462467, g_ft = -0.002077, g_fc = -0.000319, g_mt = 0.011498, g_mc = -0.000068, Change = 0.020407, Change in x = 0.011554, Change in theta = 0.020407
+It 192: C = 2145.155596, obj(V) = 0.123837, M = 17.406106, g_ft = -0.001866, g_fc = 0.001889, g_mt = 0.003494, g_mc = -0.004626, Change = 0.036400, Change in x = 0.017135, Change in theta = 0.036400
+It 193: C = 2158.726246, obj(V) = 0.123304, M = 17.364364, g_ft = -0.002350, g_fc = 0.010142, g_mt = -0.001088, g_mc = -0.001795, Change = 0.028827, Change in x = 0.010480, Change in theta = 0.028827
+It 194: C = 2166.296652, obj(V) = 0.122951, M = 17.296249, g_ft = 0.000202, g_fc = 0.006350, g_mt = -0.001786, g_mc = -0.002574, Change = 0.041266, Change in x = 0.016254, Change in theta = 0.041266
+It 195: C = 2185.643379, obj(V) = 0.122458, M = 17.209944, g_ft = 0.009500, g_fc = 0.013695, g_mt = 0.000064, g_mc = -0.002602, Change = 0.061110, Change in x = 0.025421, Change in theta = 0.061110
+It 196: C = 2230.937282, obj(V) = 0.121107, M = 17.134042, g_ft = 0.038809, g_fc = 0.032880, g_mt = 0.014695, g_mc = 0.002769, Change = 0.038348, Change in x = 0.028190, Change in theta = 0.038348
+It 197: C = 2292.264671, obj(V) = 0.120385, M = 16.986216, g_ft = 0.088085, g_fc = 0.017514, g_mt = 0.013918, g_mc = 0.003074, Change = 0.037247, Change in x = 0.036698, Change in theta = 0.037247
+It 198: C = 2373.742331, obj(V) = 0.119257, M = 16.787323, g_ft = 0.160019, g_fc = 0.007647, g_mt = 0.059640, g_mc = 0.049373, Change = 0.037345, Change in x = 0.034175, Change in theta = 0.037345
+It 199: C = 2435.343020, obj(V) = 0.118088, M = 16.729848, g_ft = 0.187205, g_fc = 0.012142, g_mt = 0.032270, g_mc = 0.123284, Change = 0.035383, Change in x = 0.035383, Change in theta = 0.028421
+It 200: C = 2400.812154, obj(V) = 0.118547, M = 16.686347, g_ft = 0.179188, g_fc = -0.001709, g_mt = 0.026263, g_mc = 0.072366, Change = 0.023405, Change in x = 0.023405, Change in theta = 0.019523
+   >>> Beta updated to: 2.562891e+01
+It 201: C = 2615.814659, obj(V) = 0.113748, M = 13.045596, g_ft = 1.050994, g_fc = -0.019008, g_mt = 0.667513, g_mc = 0.707324, Change = 0.093119, Change in x = 0.093119, Change in theta = 0.070022
+It 202: C = 3153.927032, obj(V) = 0.106643, M = 13.606489, g_ft = 1.552528, g_fc = 0.109329, g_mt = 0.948470, g_mc = 1.205775, Change = 0.071660, Change in x = 0.071660, Change in theta = 0.060207
+It 203: C = 5104.578596, obj(V) = 0.098751, M = 13.051827, g_ft = 6.370693, g_fc = 0.418844, g_mt = 4.365344, g_mc = 2.403303, Change = 0.053602, Change in x = 0.053602, Change in theta = 0.053264
+It 204: C = 6358.337196, obj(V) = 0.090339, M = 12.716922, g_ft = 4.261492, g_fc = 1.096230, g_mt = 4.221024, g_mc = 1.629170, Change = 0.053752, Change in x = 0.053752, Change in theta = 0.030968
+It 205: C = 5206.415721, obj(V) = 0.088040, M = 12.974218, g_ft = 2.331507, g_fc = 1.475842, g_mt = 1.835047, g_mc = 1.326131, Change = 0.061950, Change in x = 0.061487, Change in theta = 0.061950
+It 206: C = 4500.617598, obj(V) = 0.090682, M = 13.547854, g_ft = 1.675712, g_fc = 1.483967, g_mt = 0.917249, g_mc = 0.854250, Change = 0.086853, Change in x = 0.067075, Change in theta = 0.086853
+It 207: C = 4170.180861, obj(V) = 0.092542, M = 13.497131, g_ft = 1.454170, g_fc = 1.036126, g_mt = 1.394134, g_mc = 0.619645, Change = 0.065690, Change in x = 0.065690, Change in theta = 0.063117
+It 208: C = 2980.147937, obj(V) = 0.101810, M = 13.731536, g_ft = 0.995516, g_fc = 0.596477, g_mt = 0.473875, g_mc = 0.396846, Change = 0.083850, Change in x = 0.083850, Change in theta = 0.051350
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.930380e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.930380e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 209: C = 2674.842972, obj(V) = 0.106871, M = 13.300710, g_ft = 0.525104, g_fc = 0.181120, g_mt = 0.277057, g_mc = 0.291238, Change = 0.091316, Change in x = 0.054910, Change in theta = 0.091316
+It 210: C = 1929.356456, obj(V) = 0.119386, M = 13.133300, g_ft = 0.063488, g_fc = 0.068971, g_mt = 0.010312, g_mc = -0.045926, Change = 0.039827, Change in x = 0.039827, Change in theta = 0.025753
+It 211: C = 1994.731090, obj(V) = 0.117583, M = 13.035981, g_ft = 0.045148, g_fc = 0.032718, g_mt = -0.007600, g_mc = -0.021309, Change = 0.030133, Change in x = 0.029507, Change in theta = 0.030133
+It 212: C = 2009.851023, obj(V) = 0.116576, M = 12.888478, g_ft = 0.014729, g_fc = 0.013504, g_mt = -0.009185, g_mc = -0.011426, Change = 0.038975, Change in x = 0.038975, Change in theta = 0.012564
+It 213: C = 2029.991623, obj(V) = 0.115824, M = 12.876155, g_ft = 0.003266, g_fc = 0.008937, g_mt = -0.009054, g_mc = -0.007442, Change = 0.014675, Change in x = 0.014675, Change in theta = 0.011818
+It 214: C = 2036.849613, obj(V) = 0.115484, M = 12.798191, g_ft = -0.001386, g_fc = -0.001086, g_mt = -0.000091, g_mc = -0.004989, Change = 0.016688, Change in x = 0.016688, Change in theta = 0.009761
+It 215: C = 2058.369257, obj(V) = 0.114749, M = 12.770963, g_ft = -0.002244, g_fc = 0.002410, g_mt = -0.002587, g_mc = -0.001283, Change = 0.018714, Change in x = 0.018714, Change in theta = 0.009693
+It 216: C = 2073.111690, obj(V) = 0.114265, M = 12.741506, g_ft = -0.002037, g_fc = 0.000327, g_mt = -0.002307, g_mc = -0.004088, Change = 0.016519, Change in x = 0.016519, Change in theta = 0.011358
+It 217: C = 2086.331304, obj(V) = 0.113762, M = 12.695146, g_ft = -0.001593, g_fc = -0.000841, g_mt = -0.003040, g_mc = -0.002423, Change = 0.016290, Change in x = 0.016290, Change in theta = 0.008329
+It 218: C = 2101.849734, obj(V) = 0.113220, M = 12.659288, g_ft = -0.000992, g_fc = -0.000721, g_mt = -0.001560, g_mc = -0.002751, Change = 0.019770, Change in x = 0.019770, Change in theta = 0.015481
+It 219: C = 2113.747893, obj(V) = 0.112709, M = 12.611905, g_ft = -0.000151, g_fc = -0.005033, g_mt = -0.001808, g_mc = -0.003383, Change = 0.018724, Change in x = 0.018724, Change in theta = 0.014898
+It 220: C = 2136.728770, obj(V) = 0.111865, M = 12.574055, g_ft = 0.001106, g_fc = -0.000534, g_mt = -0.008293, g_mc = -0.004371, Change = 0.020030, Change in x = 0.020030, Change in theta = 0.019357
+It 221: C = 2154.205101, obj(V) = 0.111212, M = 12.532564, g_ft = 0.006628, g_fc = 0.001393, g_mt = -0.000176, g_mc = -0.005021, Change = 0.023258, Change in x = 0.018681, Change in theta = 0.023258
+It 222: C = 2196.854262, obj(V) = 0.110343, M = 12.435153, g_ft = 0.036217, g_fc = 0.000033, g_mt = 0.007683, g_mc = -0.003318, Change = 0.023726, Change in x = 0.022064, Change in theta = 0.023726
+It 223: C = 2220.230631, obj(V) = 0.109717, M = 12.402894, g_ft = 0.043213, g_fc = -0.000067, g_mt = 0.013513, g_mc = -0.007300, Change = 0.064205, Change in x = 0.064205, Change in theta = 0.028583
+It 224: C = 2272.700858, obj(V) = 0.108544, M = 12.276716, g_ft = 0.063152, g_fc = -0.001165, g_mt = 0.020065, g_mc = 0.001959, Change = 0.052666, Change in x = 0.052666, Change in theta = 0.023485
+It 225: C = 2235.646169, obj(V) = 0.108592, M = 12.221245, g_ft = 0.033410, g_fc = -0.000516, g_mt = 0.013594, g_mc = -0.004715, Change = 0.031483, Change in x = 0.031483, Change in theta = 0.025747
+   >>> Beta updated to: 32
+It 226: C = 2155.535809, obj(V) = 0.107750, M = 10.676238, g_ft = 0.154883, g_fc = -0.019745, g_mt = 0.045809, g_mc = 0.046338, Change = 0.063100, Change in x = 0.046564, Change in theta = 0.063100
+It 227: C = 2524.427210, obj(V) = 0.103191, M = 11.105808, g_ft = 0.349264, g_fc = 0.021372, g_mt = 0.172037, g_mc = -0.002943, Change = 0.053282, Change in x = 0.053282, Change in theta = 0.033115
+It 228: C = 2921.868885, obj(V) = 0.098308, M = 11.013507, g_ft = 0.482990, g_fc = 0.106637, g_mt = 0.285593, g_mc = 0.000684, Change = 0.059213, Change in x = 0.059213, Change in theta = 0.058475
+It 229: C = 2632.414594, obj(V) = 0.099954, M = 11.255136, g_ft = 0.349429, g_fc = 0.176145, g_mt = 0.384179, g_mc = 0.007178, Change = 0.072283, Change in x = 0.063295, Change in theta = 0.072283
+It 230: C = 3355.660006, obj(V) = 0.093279, M = 11.053500, g_ft = 0.774544, g_fc = 0.425896, g_mt = 0.422540, g_mc = 0.081718, Change = 0.080222, Change in x = 0.059494, Change in theta = 0.080222
+It 231: C = 3129.603351, obj(V) = 0.093751, M = 11.186733, g_ft = 0.445146, g_fc = 0.430052, g_mt = 0.246034, g_mc = 0.246516, Change = 0.077184, Change in x = 0.077184, Change in theta = 0.050189
+It 232: C = 2479.815754, obj(V) = 0.100362, M = 11.128222, g_ft = 0.112343, g_fc = 0.203911, g_mt = 0.037142, g_mc = -0.074725, Change = 0.089738, Change in x = 0.089738, Change in theta = 0.054136
+It 233: C = 2313.207948, obj(V) = 0.102694, M = 10.902657, g_ft = 0.025187, g_fc = 0.174953, g_mt = -0.009255, g_mc = 0.007546, Change = 0.071390, Change in x = 0.065543, Change in theta = 0.071390
+It 234: C = 2327.717074, obj(V) = 0.102023, M = 10.894802, g_ft = -0.000684, g_fc = 0.256297, g_mt = 0.005247, g_mc = -0.007657, Change = 0.086631, Change in x = 0.085951, Change in theta = 0.086631
+It 235: C = 2398.772765, obj(V) = 0.100095, M = 10.894408, g_ft = -0.007170, g_fc = 0.294940, g_mt = -0.029698, g_mc = 0.025511, Change = 0.110380, Change in x = 0.110380, Change in theta = 0.071020
+It 236: C = 2375.098973, obj(V) = 0.100419, M = 10.875913, g_ft = -0.008319, g_fc = 0.198416, g_mt = -0.011013, g_mc = -0.006703, Change = 0.080503, Change in x = 0.080503, Change in theta = 0.071933
+It 237: C = 2133.111935, obj(V) = 0.106258, M = 10.698021, g_ft = -0.034222, g_fc = 0.090844, g_mt = -0.106609, g_mc = -0.056229, Change = 0.080267, Change in x = 0.036094, Change in theta = 0.080267
+It 238: C = 2194.386468, obj(V) = 0.105229, M = 10.647340, g_ft = -0.002220, g_fc = 0.047026, g_mt = -0.065070, g_mc = -0.010738, Change = 0.065097, Change in x = 0.027680, Change in theta = 0.065097
+It 239: C = 2176.264291, obj(V) = 0.105750, M = 10.544895, g_ft = -0.000905, g_fc = 0.025742, g_mt = -0.079092, g_mc = -0.007046, Change = 0.044581, Change in x = 0.026112, Change in theta = 0.044581
+It 240: C = 2140.603477, obj(V) = 0.106855, M = 10.497672, g_ft = -0.004006, g_fc = 0.006129, g_mt = -0.050284, g_mc = -0.008381, Change = 0.016798, Change in x = 0.016798, Change in theta = 0.016417
+It 241: C = 2151.378084, obj(V) = 0.106491, M = 10.480106, g_ft = -0.000459, g_fc = 0.000173, g_mt = -0.051467, g_mc = -0.002316, Change = 0.047924, Change in x = 0.047924, Change in theta = 0.017742
+It 242: C = 2224.117428, obj(V) = 0.103689, M = 10.572249, g_ft = -0.010339, g_fc = 0.072600, g_mt = -0.053407, g_mc = -0.015928, Change = 0.051045, Change in x = 0.051045, Change in theta = 0.014905
+It 243: C = 2275.708961, obj(V) = 0.102314, M = 10.581924, g_ft = -0.006068, g_fc = 0.097029, g_mt = -0.044063, g_mc = 0.000308, Change = 0.066016, Change in x = 0.054954, Change in theta = 0.066016
+It 244: C = 2213.290220, obj(V) = 0.103981, M = 10.511669, g_ft = -0.006854, g_fc = 0.042579, g_mt = -0.045258, g_mc = 0.000681, Change = 0.040905, Change in x = 0.021893, Change in theta = 0.040905
+It 245: C = 2161.624407, obj(V) = 0.105748, M = 10.419475, g_ft = 0.000267, g_fc = 0.000394, g_mt = -0.016191, g_mc = -0.006265, Change = 0.026120, Change in x = 0.015116, Change in theta = 0.026120
+It 246: C = 2200.040123, obj(V) = 0.104859, M = 10.396582, g_ft = 0.010577, g_fc = 0.004874, g_mt = -0.027744, g_mc = 0.002350, Change = 0.020394, Change in x = 0.011932, Change in theta = 0.020394
+It 247: C = 2188.718286, obj(V) = 0.104930, M = 10.397789, g_ft = 0.002840, g_fc = -0.000201, g_mt = -0.016547, g_mc = -0.002366, Change = 0.015562, Change in x = 0.011264, Change in theta = 0.015562
+It 248: C = 2190.400958, obj(V) = 0.104747, M = 10.368007, g_ft = 0.001061, g_fc = -0.000354, g_mt = -0.006511, g_mc = -0.001295, Change = 0.027366, Change in x = 0.027366, Change in theta = 0.012133
+It 249: C = 2201.261393, obj(V) = 0.104215, M = 10.351346, g_ft = -0.001243, g_fc = 0.012664, g_mt = -0.003258, g_mc = -0.002493, Change = 0.060417, Change in x = 0.013798, Change in theta = 0.060417
+It 250: C = 2199.235419, obj(V) = 0.104174, M = 10.330360, g_ft = -0.001959, g_fc = 0.011613, g_mt = -0.002378, g_mc = -0.003362, Change = 0.036142, Change in x = 0.010522, Change in theta = 0.036142
+It 251: C = 2193.922566, obj(V) = 0.104273, M = 10.294223, g_ft = -0.001213, g_fc = 0.001151, g_mt = -0.003028, g_mc = -0.002331, Change = 0.010710, Change in x = 0.010710, Change in theta = 0.010678
+It 252: C = 2195.754600, obj(V) = 0.104120, M = 10.263211, g_ft = 0.000410, g_fc = -0.000306, g_mt = -0.001530, g_mc = -0.001202, Change = 0.010395, Change in x = 0.010242, Change in theta = 0.010395
+It 253: C = 2200.116595, obj(V) = 0.103920, M = 10.228175, g_ft = 0.001418, g_fc = -0.000091, g_mt = -0.000604, g_mc = -0.001432, Change = 0.016266, Change in x = 0.009696, Change in theta = 0.016266
+It 254: C = 2201.713886, obj(V) = 0.103737, M = 10.193798, g_ft = 0.002018, g_fc = -0.000303, g_mt = -0.000404, g_mc = -0.001576, Change = 0.016036, Change in x = 0.008930, Change in theta = 0.016036
+It 255: C = 2204.946932, obj(V) = 0.103520, M = 10.157131, g_ft = 0.004747, g_fc = -0.000074, g_mt = 0.000078, g_mc = -0.001870, Change = 0.035093, Change in x = 0.012161, Change in theta = 0.035093
+It 256: C = 2220.963670, obj(V) = 0.103213, M = 10.110386, g_ft = 0.016422, g_fc = -0.000827, g_mt = 0.005565, g_mc = -0.002423, Change = 0.020635, Change in x = 0.011984, Change in theta = 0.020635
+It 257: C = 2224.148556, obj(V) = 0.102988, M = 10.097454, g_ft = 0.019656, g_fc = 0.000250, g_mt = 0.003912, g_mc = -0.003122, Change = 0.037744, Change in x = 0.024710, Change in theta = 0.037744
+It 258: C = 2275.290558, obj(V) = 0.102345, M = 10.031705, g_ft = 0.072308, g_fc = 0.000653, g_mt = 0.009955, g_mc = -0.004709, Change = 0.032532, Change in x = 0.029960, Change in theta = 0.032532
+It 259: C = 2419.918261, obj(V) = 0.100781, M = 10.041928, g_ft = 0.156825, g_fc = 0.000723, g_mt = 0.025545, g_mc = -0.006706, Change = 0.036357, Change in x = 0.022206, Change in theta = 0.036357
+It 260: C = 2426.629599, obj(V) = 0.100526, M = 10.049336, g_ft = 0.145553, g_fc = 0.006584, g_mt = 0.035174, g_mc = -0.003295, Change = 0.032844, Change in x = 0.021423, Change in theta = 0.032844
+It 261: C = 2307.356070, obj(V) = 0.101558, M = 10.019772, g_ft = 0.069090, g_fc = 0.003601, g_mt = 0.034169, g_mc = -0.011379, Change = 0.031558, Change in x = 0.031558, Change in theta = 0.022169
+It 262: C = 2288.715345, obj(V) = 0.101723, M = 9.951343, g_ft = 0.050294, g_fc = -0.000337, g_mt = 0.020084, g_mc = 0.007427, Change = 0.030628, Change in x = 0.016690, Change in theta = 0.030628
+It 263: C = 2230.292703, obj(V) = 0.102265, M = 9.923995, g_ft = 0.012139, g_fc = -0.000449, g_mt = 0.002414, g_mc = -0.003390, Change = 0.021032, Change in x = 0.015183, Change in theta = 0.021032
+It 264: C = 2218.927488, obj(V) = 0.102269, M = 9.871439, g_ft = 0.003014, g_fc = 0.000157, g_mt = -0.002333, g_mc = -0.001661, Change = 0.017383, Change in x = 0.017383, Change in theta = 0.007732
+It 265: C = 2216.477544, obj(V) = 0.102202, M = 9.849605, g_ft = 0.001100, g_fc = 0.000173, g_mt = -0.000720, g_mc = -0.001796, Change = 0.014268, Change in x = 0.014268, Change in theta = 0.009002
+It 266: C = 2216.296361, obj(V) = 0.102115, M = 9.821779, g_ft = 0.000585, g_fc = 0.000095, g_mt = 0.000078, g_mc = -0.001361, Change = 0.015157, Change in x = 0.015157, Change in theta = 0.007835
+It 267: C = 2215.522025, obj(V) = 0.102024, M = 9.797917, g_ft = -0.000104, g_fc = 0.000115, g_mt = -0.000758, g_mc = -0.001794, Change = 0.013342, Change in x = 0.013342, Change in theta = 0.010737
+It 268: C = 2215.465108, obj(V) = 0.101923, M = 9.766709, g_ft = -0.000379, g_fc = 0.000152, g_mt = -0.001011, g_mc = -0.001749, Change = 0.013041, Change in x = 0.013041, Change in theta = 0.012011
+It 269: C = 2216.047977, obj(V) = 0.101801, M = 9.744548, g_ft = -0.000528, g_fc = 0.000498, g_mt = 0.000188, g_mc = -0.002223, Change = 0.014336, Change in x = 0.012061, Change in theta = 0.014336
+It 270: C = 2216.348451, obj(V) = 0.101662, M = 9.705891, g_ft = -0.000390, g_fc = 0.001170, g_mt = -0.001039, g_mc = -0.002025, Change = 0.018815, Change in x = 0.011699, Change in theta = 0.018815
+It 271: C = 2219.218216, obj(V) = 0.101488, M = 9.691146, g_ft = 0.000678, g_fc = 0.002173, g_mt = -0.000824, g_mc = 0.003306, Change = 0.015128, Change in x = 0.010670, Change in theta = 0.015128
+It 272: C = 2223.723943, obj(V) = 0.101316, M = 9.643502, g_ft = 0.005754, g_fc = 0.002446, g_mt = 0.010698, g_mc = 0.020594, Change = 0.015252, Change in x = 0.014581, Change in theta = 0.015252
+It 273: C = 2250.604788, obj(V) = 0.100865, M = 9.630277, g_ft = 0.029291, g_fc = 0.004411, g_mt = 0.002295, g_mc = 0.031697, Change = 0.066861, Change in x = 0.066861, Change in theta = 0.017648
+It 274: C = 2369.920225, obj(V) = 0.098322, M = 9.710813, g_ft = 0.081567, g_fc = 0.078571, g_mt = 0.009695, g_mc = 0.054173, Change = 0.081139, Change in x = 0.054623, Change in theta = 0.081139
+It 275: C = 2689.028107, obj(V) = 0.095710, M = 9.765176, g_ft = 0.306291, g_fc = 0.064385, g_mt = 0.050791, g_mc = 0.103366, Change = 0.048447, Change in x = 0.048447, Change in theta = 0.038238
+It 276: C = 2583.153431, obj(V) = 0.096661, M = 9.610673, g_ft = 0.248484, g_fc = 0.037662, g_mt = 0.159677, g_mc = 0.041547, Change = 0.047504, Change in x = 0.047504, Change in theta = 0.036905
+It 277: C = 2614.064805, obj(V) = 0.096528, M = 9.724531, g_ft = 0.239405, g_fc = 0.052553, g_mt = 0.061015, g_mc = 0.058740, Change = 0.047653, Change in x = 0.034313, Change in theta = 0.047653
+It 278: C = 2439.211404, obj(V) = 0.096791, M = 9.521915, g_ft = 0.127370, g_fc = 0.082113, g_mt = 0.054059, g_mc = 0.063143, Change = 0.048273, Change in x = 0.048273, Change in theta = 0.035187
+It 279: C = 2736.102770, obj(V) = 0.095535, M = 9.454889, g_ft = 0.347812, g_fc = 0.024202, g_mt = 0.250497, g_mc = 0.001666, Change = 0.055765, Change in x = 0.043099, Change in theta = 0.055765
+It 280: C = 2490.475125, obj(V) = 0.098040, M = 9.592596, g_ft = 0.164215, g_fc = 0.015508, g_mt = 0.061071, g_mc = -0.015591, Change = 0.037690, Change in x = 0.025111, Change in theta = 0.037690
+It 281: C = 2231.114141, obj(V) = 0.100533, M = 9.426181, g_ft = 0.013479, g_fc = 0.006669, g_mt = -0.000620, g_mc = -0.000885, Change = 0.041097, Change in x = 0.011568, Change in theta = 0.041097
+It 282: C = 2253.333235, obj(V) = 0.100212, M = 9.368826, g_ft = 0.018612, g_fc = 0.002210, g_mt = -0.000129, g_mc = -0.007050, Change = 0.007250, Change in x = 0.007250, Change in theta = 0.007076
+It 283: C = 2227.908156, obj(V) = 0.100441, M = 9.360680, g_ft = 0.000266, g_fc = 0.000787, g_mt = 0.000405, g_mc = -0.004203, Change = 0.007628, Change in x = 0.007628, Change in theta = 0.005277
+It 284: C = 2226.775763, obj(V) = 0.100348, M = 9.325716, g_ft = -0.000220, g_fc = 0.000917, g_mt = -0.000105, g_mc = -0.000510, Change = 0.008063, Change in x = 0.007546, Change in theta = 0.008063
+It 285: C = 2227.632474, obj(V) = 0.100279, M = 9.317036, g_ft = -0.000164, g_fc = 0.000431, g_mt = 0.000197, g_mc = -0.001452, Change = 0.010874, Change in x = 0.010874, Change in theta = 0.007402
+It 286: C = 2227.223431, obj(V) = 0.100194, M = 9.295422, g_ft = -0.000367, g_fc = 0.000912, g_mt = -0.000836, g_mc = -0.000397, Change = 0.011824, Change in x = 0.008942, Change in theta = 0.011824
+It 287: C = 2227.709581, obj(V) = 0.100126, M = 9.282673, g_ft = -0.000227, g_fc = 0.000797, g_mt = -0.000086, g_mc = -0.001201, Change = 0.012634, Change in x = 0.010331, Change in theta = 0.012634
+It 288: C = 2227.592814, obj(V) = 0.100057, M = 9.262205, g_ft = -0.000198, g_fc = 0.000620, g_mt = -0.000772, g_mc = -0.000735, Change = 0.010831, Change in x = 0.010831, Change in theta = 0.009905
+It 289: C = 2228.910419, obj(V) = 0.099954, M = 9.246670, g_ft = 0.000408, g_fc = 0.000845, g_mt = 0.004700, g_mc = -0.000855, Change = 0.026836, Change in x = 0.014809, Change in theta = 0.026836
+It 290: C = 2233.877812, obj(V) = 0.099831, M = 9.229188, g_ft = 0.004077, g_fc = 0.001428, g_mt = 0.000877, g_mc = 0.000004, Change = 0.051220, Change in x = 0.051220, Change in theta = 0.021712
+It 291: C = 2314.125159, obj(V) = 0.097445, M = 9.364821, g_ft = 0.014084, g_fc = 0.132918, g_mt = -0.022767, g_mc = -0.010920, Change = 0.069681, Change in x = 0.044909, Change in theta = 0.069681
+It 292: C = 2499.533834, obj(V) = 0.094736, M = 9.460269, g_ft = 0.090155, g_fc = 0.303392, g_mt = 0.000169, g_mc = 0.001939, Change = 0.050367, Change in x = 0.050367, Change in theta = 0.044459
+It 293: C = 2580.292908, obj(V) = 0.092898, M = 9.537089, g_ft = 0.072451, g_fc = 0.436375, g_mt = -0.002836, g_mc = 0.071853, Change = 0.046790, Change in x = 0.046790, Change in theta = 0.027592
+It 294: C = 2573.699105, obj(V) = 0.092606, M = 9.581635, g_ft = 0.019506, g_fc = 0.444138, g_mt = -0.010398, g_mc = 0.074651, Change = 0.095109, Change in x = 0.095109, Change in theta = 0.079573
+It 295: C = 2544.795956, obj(V) = 0.092580, M = 9.532887, g_ft = 0.003179, g_fc = 0.358732, g_mt = 0.009058, g_mc = -0.020119, Change = 0.084478, Change in x = 0.077984, Change in theta = 0.084478
+It 296: C = 2309.655388, obj(V) = 0.097030, M = 9.268075, g_ft = -0.030395, g_fc = 0.194366, g_mt = 0.025838, g_mc = -0.029110, Change = 0.043445, Change in x = 0.036188, Change in theta = 0.043445
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.604044e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 297: C = 2379.101229, obj(V) = 0.095465, M = 9.275910, g_ft = -0.009750, g_fc = 0.162258, g_mt = 0.013056, g_mc = -0.008471, Change = 0.065136, Change in x = 0.065136, Change in theta = 0.061690
+It 298: C = 2166.887819, obj(V) = 0.100261, M = 9.099613, g_ft = -0.020182, g_fc = 0.071259, g_mt = -0.008745, g_mc = -0.029684, Change = 0.042298, Change in x = 0.027730, Change in theta = 0.042298
+It 299: C = 2273.782036, obj(V) = 0.098834, M = 9.111102, g_ft = 0.021894, g_fc = 0.040502, g_mt = -0.047856, g_mc = -0.039612, Change = 0.075081, Change in x = 0.023121, Change in theta = 0.075081
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.648381e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 300: C = 2287.751874, obj(V) = 0.097609, M = 9.109018, g_ft = -0.000902, g_fc = 0.050788, g_mt = -0.056278, g_mc = 0.020440, Change = 0.033228, Change in x = 0.033228, Change in theta = 0.014915
+It 301: C = 2154.513994, obj(V) = 0.100732, M = 8.964475, g_ft = -0.028425, g_fc = 0.006584, g_mt = -0.019640, g_mc = -0.020004, Change = 0.010974, Change in x = 0.009269, Change in theta = 0.010974
+It 302: C = 2223.751705, obj(V) = 0.099510, M = 8.958403, g_ft = 0.001006, g_fc = 0.007968, g_mt = -0.039532, g_mc = -0.013196, Change = 0.006787, Change in x = 0.005579, Change in theta = 0.006787
+It 303: C = 2222.802320, obj(V) = 0.099544, M = 8.955625, g_ft = -0.000721, g_fc = 0.002205, g_mt = -0.025027, g_mc = -0.006552, Change = 0.009842, Change in x = 0.007437, Change in theta = 0.009842
+It 304: C = 2223.838543, obj(V) = 0.099467, M = 8.937995, g_ft = -0.000829, g_fc = 0.000882, g_mt = -0.025439, g_mc = -0.001003, Change = 0.008880, Change in x = 0.008880, Change in theta = 0.007766
+It 305: C = 2228.148061, obj(V) = 0.099332, M = 8.933138, g_ft = -0.000631, g_fc = 0.000705, g_mt = -0.014217, g_mc = -0.001510, Change = 0.009794, Change in x = 0.009794, Change in theta = 0.007591
+It 306: C = 2230.414420, obj(V) = 0.099216, M = 8.919846, g_ft = -0.000670, g_fc = 0.000800, g_mt = -0.013186, g_mc = -0.000975, Change = 0.009605, Change in x = 0.009605, Change in theta = 0.008865
+It 307: C = 2233.086980, obj(V) = 0.099113, M = 8.910295, g_ft = -0.000590, g_fc = 0.000786, g_mt = -0.002347, g_mc = -0.001288, Change = 0.008662, Change in x = 0.008662, Change in theta = 0.007825
+It 308: C = 2234.522484, obj(V) = 0.099025, M = 8.895769, g_ft = -0.000552, g_fc = 0.000846, g_mt = -0.002102, g_mc = -0.000802, Change = 0.007989, Change in x = 0.007989, Change in theta = 0.007877
+It 309: C = 2235.710761, obj(V) = 0.098936, M = 8.880263, g_ft = -0.000311, g_fc = 0.000924, g_mt = 0.000820, g_mc = -0.001126, Change = 0.008271, Change in x = 0.008271, Change in theta = 0.007261
+It 310: C = 2238.532546, obj(V) = 0.098851, M = 8.868031, g_ft = 0.000312, g_fc = 0.000877, g_mt = 0.002448, g_mc = -0.000405, Change = 0.010400, Change in x = 0.008265, Change in theta = 0.010400
+It 311: C = 2239.214707, obj(V) = 0.098751, M = 8.844035, g_ft = 0.001663, g_fc = 0.001524, g_mt = 0.005517, g_mc = -0.001086, Change = 0.008544, Change in x = 0.008544, Change in theta = 0.006926
+It 312: C = 2244.622877, obj(V) = 0.098669, M = 8.835350, g_ft = 0.003565, g_fc = 0.001206, g_mt = 0.003877, g_mc = -0.000637, Change = 0.010511, Change in x = 0.006888, Change in theta = 0.010511
+It 313: C = 2244.938468, obj(V) = 0.098582, M = 8.808849, g_ft = 0.006130, g_fc = 0.000721, g_mt = 0.002976, g_mc = -0.001344, Change = 0.012451, Change in x = 0.010388, Change in theta = 0.012451
+It 314: C = 2255.872463, obj(V) = 0.098429, M = 8.804122, g_ft = 0.014836, g_fc = 0.000523, g_mt = 0.023090, g_mc = -0.000320, Change = 0.026966, Change in x = 0.009850, Change in theta = 0.026966
+It 315: C = 2267.426268, obj(V) = 0.098262, M = 8.780583, g_ft = 0.023377, g_fc = -0.000326, g_mt = 0.005838, g_mc = -0.001262, Change = 0.026222, Change in x = 0.007958, Change in theta = 0.026222
+It 316: C = 2256.191362, obj(V) = 0.098317, M = 8.777440, g_ft = 0.011215, g_fc = 0.000346, g_mt = -0.000052, g_mc = -0.001579, Change = 0.008959, Change in x = 0.008959, Change in theta = 0.007590
+It 317: C = 2246.169510, obj(V) = 0.098347, M = 8.739802, g_ft = 0.003108, g_fc = 0.001053, g_mt = 0.006518, g_mc = -0.001635, Change = 0.010111, Change in x = 0.009141, Change in theta = 0.010111
+It 318: C = 2246.011910, obj(V) = 0.098273, M = 8.748245, g_ft = 0.002992, g_fc = 0.001920, g_mt = 0.002672, g_mc = -0.001300, Change = 0.013232, Change in x = 0.013232, Change in theta = 0.012277
+It 319: C = 2250.849917, obj(V) = 0.098149, M = 8.704901, g_ft = 0.005630, g_fc = 0.002275, g_mt = 0.001672, g_mc = -0.001126, Change = 0.037769, Change in x = 0.037769, Change in theta = 0.019887
+It 320: C = 2302.632493, obj(V) = 0.096465, M = 8.830656, g_ft = -0.001002, g_fc = 0.085152, g_mt = -0.002888, g_mc = -0.005293, Change = 0.074634, Change in x = 0.074634, Change in theta = 0.022365
+It 321: C = 2419.976058, obj(V) = 0.093883, M = 8.880295, g_ft = -0.006540, g_fc = 0.825132, g_mt = -0.008778, g_mc = 0.118655, Change = 0.054816, Change in x = 0.054816, Change in theta = 0.014387
+It 322: C = 2742.910366, obj(V) = 0.089804, M = 9.036285, g_ft = 0.156161, g_fc = 1.568172, g_mt = 0.105500, g_mc = 0.434429, Change = 0.087520, Change in x = 0.087520, Change in theta = 0.041308
+It 323: C = 5465.980329, obj(V) = 0.077513, M = 9.211457, g_ft = 0.932184, g_fc = 9.775461, g_mt = 2.152817, g_mc = 1.860938, Change = 0.081538, Change in x = 0.081538, Change in theta = 0.053547
+It 324: C = 8234.338127, obj(V) = 0.071829, M = 9.788804, g_ft = 0.911219, g_fc = 14.950789, g_mt = 3.396233, g_mc = 3.995055, Change = 0.081658, Change in x = 0.081658, Change in theta = 0.023316
+It 325: C = 47525.800270, obj(V) = 0.063682, M = 9.715923, g_ft = 4.023474, g_fc = 193.539625, g_mt = 18.251073, g_mc = 49.240946, Change = 0.108975, Change in x = 0.108975, Change in theta = 0.043415
+It 326: C = 9695225.442659, obj(V) = 0.043276, M = 8.412224, g_ft = 467.699768, g_fc = 8009.177931, g_mt = 478.935840, g_mc = 1768.202172, Change = 0.092374, Change in x = 0.092374, Change in theta = 0.077549
+It 327: C = 3466561.381934, obj(V) = 0.041856, M = 8.333122, g_ft = 183.672572, g_fc = 4787.389536, g_mt = 196.147399, g_mc = 1167.308690, Change = 0.069873, Change in x = 0.069873, Change in theta = 0.033338
+It 328: C = 22482116.652734, obj(V) = 0.035034, M = 7.443223, g_ft = 397.215655, g_fc = 14724.416490, g_mt = 642.954028, g_mc = 3148.843983, Change = 0.101591, Change in x = 0.101591, Change in theta = 0.028386
+It 329: C = 6829238.344485, obj(V) = 0.033485, M = 7.347681, g_ft = 318.495923, g_fc = 6236.452150, g_mt = 339.408067, g_mc = 1729.700255, Change = 0.075681, Change in x = 0.075681, Change in theta = 0.022287
+It 330: C = 8321633.721448, obj(V) = 0.029569, M = 6.863370, g_ft = 294.348579, g_fc = 5088.742154, g_mt = 383.843552, g_mc = 1154.043249, Change = 0.075277, Change in x = 0.075277, Change in theta = 0.021427
+It 331: C = 3199301.615126, obj(V) = 0.026098, M = 6.171275, g_ft = 411.756732, g_fc = 1925.836459, g_mt = 504.252402, g_mc = 611.476076, Change = 0.065229, Change in x = 0.065229, Change in theta = 0.016652
+It 332: C = 3743186.028848, obj(V) = 0.020544, M = 5.127935, g_ft = 519.282466, g_fc = 1405.377028, g_mt = 458.585770, g_mc = 500.125715, Change = 0.074166, Change in x = 0.074166, Change in theta = 0.014480
+It 333: C = 2862841.296062, obj(V) = 0.018301, M = 4.538521, g_ft = 455.383659, g_fc = 706.515945, g_mt = 391.444133, g_mc = 294.692855, Change = 0.075224, Change in x = 0.075224, Change in theta = 0.018728
+It 334: C = 2191205.940541, obj(V) = 0.017246, M = 4.542781, g_ft = 249.897281, g_fc = 676.609368, g_mt = 298.876820, g_mc = 432.180601, Change = 0.057733, Change in x = 0.057733, Change in theta = 0.006326
+It 335: C = 2010187.386429, obj(V) = 0.015857, M = 4.394536, g_ft = 340.850537, g_fc = 610.381637, g_mt = 286.476968, g_mc = 296.096844, Change = 0.057502, Change in x = 0.057502, Change in theta = 0.032123
+It 336: C = 1150887.411727, obj(V) = 0.017012, M = 4.730187, g_ft = 438.706302, g_fc = 439.972866, g_mt = 376.922303, g_mc = 235.693458, Change = 0.047890, Change in x = 0.047890, Change in theta = 0.007937
+It 337: C = 473352.326264, obj(V) = 0.019891, M = 5.607219, g_ft = 117.569623, g_fc = 172.615458, g_mt = 98.750775, g_mc = 129.880117, Change = 0.049253, Change in x = 0.049253, Change in theta = 0.041528
+It 338: C = 158515.667584, obj(V) = 0.026389, M = 7.116730, g_ft = 46.792705, g_fc = 52.968596, g_mt = 39.740642, g_mc = 31.591004, Change = 0.075515, Change in x = 0.075515, Change in theta = 0.039916
+It 339: C = 54174.810823, obj(V) = 0.036118, M = 8.920012, g_ft = 11.536901, g_fc = 22.976004, g_mt = 11.918123, g_mc = 12.078516, Change = 0.056623, Change in x = 0.056623, Change in theta = 0.047323
+It 340: C = 20549.749522, obj(V) = 0.047203, M = 10.415982, g_ft = 7.685201, g_fc = 10.629892, g_mt = 5.097462, g_mc = 5.851149, Change = 0.065969, Change in x = 0.065969, Change in theta = 0.020872
+It 341: C = 9607.861179, obj(V) = 0.058873, M = 10.932669, g_ft = 2.061540, g_fc = 3.648537, g_mt = 2.346091, g_mc = 2.151000, Change = 0.052199, Change in x = 0.051375, Change in theta = 0.052199
+It 342: C = 6101.216533, obj(V) = 0.069395, M = 11.166879, g_ft = 1.103589, g_fc = 2.435509, g_mt = 1.635431, g_mc = 0.638918, Change = 0.071374, Change in x = 0.071374, Change in theta = 0.049560
+It 343: C = 5299.856375, obj(V) = 0.070789, M = 10.527688, g_ft = 1.104050, g_fc = 1.632855, g_mt = 1.464121, g_mc = 1.329225, Change = 0.061543, Change in x = 0.051878, Change in theta = 0.061543
+It 344: C = 4901.208403, obj(V) = 0.073005, M = 10.570779, g_ft = 1.023004, g_fc = 1.120413, g_mt = 0.726326, g_mc = 0.578605, Change = 0.081771, Change in x = 0.069954, Change in theta = 0.081771
+It 345: C = 5203.515197, obj(V) = 0.076888, M = 9.668231, g_ft = 2.836862, g_fc = 0.811187, g_mt = 1.687692, g_mc = 1.747609, Change = 0.088279, Change in x = 0.063774, Change in theta = 0.088279
+It 346: C = 5058.269822, obj(V) = 0.072352, M = 10.022418, g_ft = 1.276870, g_fc = 1.211791, g_mt = 0.994795, g_mc = 0.957682, Change = 0.063794, Change in x = 0.063794, Change in theta = 0.029877
+It 347: C = 4780.045542, obj(V) = 0.073834, M = 10.234407, g_ft = 1.157807, g_fc = 1.685800, g_mt = 0.651171, g_mc = 0.531331, Change = 0.048303, Change in x = 0.048303, Change in theta = 0.036185
+It 348: C = 4651.555639, obj(V) = 0.073095, M = 10.324490, g_ft = 0.740028, g_fc = 1.238538, g_mt = 0.503242, g_mc = 0.423002, Change = 0.082793, Change in x = 0.082793, Change in theta = 0.045867
+It 349: C = 3372.512509, obj(V) = 0.083962, M = 10.114510, g_ft = 0.180476, g_fc = 1.169377, g_mt = 0.197338, g_mc = 0.242621, Change = 0.117777, Change in x = 0.117777, Change in theta = 0.067334
+It 350: C = 3187.530453, obj(V) = 0.084112, M = 9.566806, g_ft = 0.834199, g_fc = 0.748548, g_mt = 0.191245, g_mc = 0.575574, Change = 0.129123, Change in x = 0.129123, Change in theta = 0.067705
+It 351: C = 2474.800726, obj(V) = 0.093131, M = 8.815493, g_ft = 0.096631, g_fc = 0.307606, g_mt = -0.012214, g_mc = 0.235886, Change = 0.070802, Change in x = 0.070802, Change in theta = 0.053100
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  2.604020e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 352: C = 2166.644622, obj(V) = 0.099475, M = 8.610766, g_ft = 0.005430, g_fc = 0.264991, g_mt = 0.009728, g_mc = 0.209072, Change = 0.070874, Change in x = 0.070874, Change in theta = 0.067288
+It 353: C = 2065.293549, obj(V) = 0.102321, M = 8.431727, g_ft = 0.024129, g_fc = 0.151570, g_mt = -0.013071, g_mc = 0.175141, Change = 0.128833, Change in x = 0.128833, Change in theta = 0.062798
+It 354: C = 2016.379269, obj(V) = 0.102860, M = 8.262802, g_ft = 0.029599, g_fc = 0.135626, g_mt = -0.103623, g_mc = 0.198314, Change = 0.061123, Change in x = 0.061123, Change in theta = 0.040127
+It 355: C = 1938.829719, obj(V) = 0.105793, M = 8.077036, g_ft = 0.029030, g_fc = 0.065704, g_mt = -0.010537, g_mc = 0.161407, Change = 0.040500, Change in x = 0.040500, Change in theta = 0.014297
+It 356: C = 1867.256972, obj(V) = 0.108202, M = 8.041818, g_ft = -0.034534, g_fc = 0.044666, g_mt = -0.067040, g_mc = 0.072984, Change = 0.050652, Change in x = 0.050652, Change in theta = 0.030663
+It 357: C = 1830.876742, obj(V) = 0.110045, M = 7.978343, g_ft = -0.000232, g_fc = 0.068105, g_mt = -0.018847, g_mc = 0.069132, Change = 0.075291, Change in x = 0.075291, Change in theta = 0.028125
+It 358: C = 1800.147976, obj(V) = 0.111267, M = 7.965406, g_ft = -0.044516, g_fc = 0.014063, g_mt = -0.049904, g_mc = 0.135257, Change = 0.068173, Change in x = 0.068173, Change in theta = 0.019331
+It 359: C = 1745.378072, obj(V) = 0.113652, M = 7.949851, g_ft = -0.043405, g_fc = 0.018398, g_mt = 0.042219, g_mc = 0.074383, Change = 0.041025, Change in x = 0.041025, Change in theta = 0.026874
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.796791e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.796524e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.796470e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.796484e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 360: C = 1705.158746, obj(V) = 0.115828, M = 7.988545, g_ft = -0.052005, g_fc = -0.002684, g_mt = -0.011973, g_mc = 0.032721, Change = 0.053898, Change in x = 0.053898, Change in theta = 0.039725
+It 361: C = 1751.384743, obj(V) = 0.114401, M = 7.949323, g_ft = -0.027501, g_fc = -0.000153, g_mt = -0.008848, g_mc = -0.027937, Change = 0.034782, Change in x = 0.026030, Change in theta = 0.034782
+It 362: C = 1952.797978, obj(V) = 0.109000, M = 8.165614, g_ft = 0.041092, g_fc = -0.004641, g_mt = -0.018245, g_mc = -0.008946, Change = 0.028231, Change in x = 0.028231, Change in theta = 0.023700
+It 363: C = 2065.130191, obj(V) = 0.105455, M = 8.335636, g_ft = 0.068385, g_fc = -0.004816, g_mt = 0.037589, g_mc = -0.010269, Change = 0.024815, Change in x = 0.020829, Change in theta = 0.024815
+It 364: C = 2114.868012, obj(V) = 0.103757, M = 8.306656, g_ft = 0.065702, g_fc = -0.000291, g_mt = 0.003554, g_mc = -0.005669, Change = 0.042023, Change in x = 0.037336, Change in theta = 0.042023
+It 365: C = 2129.528972, obj(V) = 0.101699, M = 8.222837, g_ft = 0.042161, g_fc = 0.033363, g_mt = 0.008340, g_mc = -0.008582, Change = 0.035553, Change in x = 0.035438, Change in theta = 0.035553
+It 366: C = 2252.213823, obj(V) = 0.099191, M = 8.347216, g_ft = 0.069371, g_fc = 0.056600, g_mt = 0.015914, g_mc = -0.008464, Change = 0.029043, Change in x = 0.029043, Change in theta = 0.027191
+It 367: C = 2215.595942, obj(V) = 0.099071, M = 8.260482, g_ft = 0.054982, g_fc = 0.052787, g_mt = 0.206954, g_mc = -0.001432, Change = 0.035539, Change in x = 0.035539, Change in theta = 0.026894
+It 368: C = 2369.525919, obj(V) = 0.096374, M = 8.430891, g_ft = 0.096346, g_fc = 0.101229, g_mt = 0.017414, g_mc = -0.007469, Change = 0.042957, Change in x = 0.042957, Change in theta = 0.027600
+It 369: C = 2288.473748, obj(V) = 0.096567, M = 8.409512, g_ft = 0.043793, g_fc = 0.108851, g_mt = 0.029554, g_mc = -0.007123, Change = 0.046179, Change in x = 0.046179, Change in theta = 0.025443
+It 370: C = 2324.846066, obj(V) = 0.096627, M = 8.366266, g_ft = 0.152583, g_fc = 0.070226, g_mt = 0.031454, g_mc = -0.004193, Change = 0.059508, Change in x = 0.050746, Change in theta = 0.059508
+It 371: C = 2518.374108, obj(V) = 0.096947, M = 8.138862, g_ft = 0.258320, g_fc = 0.018868, g_mt = 0.464743, g_mc = 0.062964, Change = 0.059688, Change in x = 0.026512, Change in theta = 0.059688
+It 372: C = 2186.653039, obj(V) = 0.101310, M = 8.180555, g_ft = 0.056063, g_fc = 0.004274, g_mt = -0.004912, g_mc = -0.008669, Change = 0.058396, Change in x = 0.058396, Change in theta = 0.022619
+It 373: C = 2162.022652, obj(V) = 0.098981, M = 8.280647, g_ft = -0.001187, g_fc = 0.044052, g_mt = -0.039877, g_mc = -0.010966, Change = 0.038191, Change in x = 0.038191, Change in theta = 0.021673
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.388120e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.387872e-16.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+[Warning: Matrix is close to singular or badly scaled. Results may be
+inaccurate. RCOND =  1.388001e-17.] 
+[> In subsolv (line 103)
+In mmasub (line 176)
+In main_heaviside (line 156)
+In runCase (line 3)
+In scenarioPairs (line 25)
+] 
+It 374: C = 2264.269095, obj(V) = 0.098924, M = 8.172564, g_ft = 0.076935, g_fc = 0.013957, g_mt = 0.089153, g_mc = -0.001167, Change = 0.027138, Change in x = 0.026034, Change in theta = 0.027138
+It 375: C = 2090.706188, obj(V) = 0.102345, M = 8.084032, g_ft = 0.003401, g_fc = -0.002731, g_mt = -0.021480, g_mc = -0.010144, Change = 0.025273, Change in x = 0.016455, Change in theta = 0.025273
+It 376: C = 2119.288846, obj(V) = 0.101145, M = 8.109005, g_ft = -0.000708, g_fc = 0.001808, g_mt = -0.016577, g_mc = -0.002832, Change = 0.031230, Change in x = 0.007415, Change in theta = 0.031230
+It 377: C = 2128.631377, obj(V) = 0.100804, M = 8.126020, g_ft = -0.000249, g_fc = 0.002914, g_mt = -0.005991, g_mc = -0.001337, Change = 0.026708, Change in x = 0.008144, Change in theta = 0.026708
+It 378: C = 2135.808735, obj(V) = 0.100631, M = 8.130498, g_ft = 0.001050, g_fc = 0.001685, g_mt = 0.006179, g_mc = -0.001458, Change = 0.012978, Change in x = 0.011884, Change in theta = 0.012978
+It 379: C = 2137.882368, obj(V) = 0.100552, M = 8.142627, g_ft = 0.000499, g_fc = 0.000300, g_mt = -0.002252, g_mc = -0.000543, Change = 0.016034, Change in x = 0.016034, Change in theta = 0.013541
+It 380: C = 2143.229453, obj(V) = 0.100367, M = 8.154043, g_ft = 0.000363, g_fc = -0.000178, g_mt = -0.002159, g_mc = -0.000243, Change = 0.020013, Change in x = 0.020013, Change in theta = 0.007387
+It 381: C = 2148.720074, obj(V) = 0.100130, M = 8.175315, g_ft = -0.000287, g_fc = 0.000639, g_mt = 0.000553, g_mc = -0.000702, Change = 0.009879, Change in x = 0.007973, Change in theta = 0.009879
+It 382: C = 2150.956871, obj(V) = 0.100027, M = 8.170746, g_ft = -0.000485, g_fc = 0.000122, g_mt = 0.005350, g_mc = -0.000587, Change = 0.013286, Change in x = 0.007860, Change in theta = 0.013286
+It 383: C = 2154.936170, obj(V) = 0.099889, M = 8.164669, g_ft = -0.000421, g_fc = 0.000336, g_mt = 0.002010, g_mc = 0.000892, Change = 0.009743, Change in x = 0.006990, Change in theta = 0.009743
+It 384: C = 2157.978565, obj(V) = 0.099751, M = 8.155206, g_ft = -0.000080, g_fc = 0.000352, g_mt = 0.020102, g_mc = -0.001420, Change = 0.008202, Change in x = 0.007478, Change in theta = 0.008202
+It 385: C = 2164.930121, obj(V) = 0.099584, M = 8.149791, g_ft = 0.001356, g_fc = 0.001108, g_mt = 0.040806, g_mc = 0.001717, Change = 0.015087, Change in x = 0.008139, Change in theta = 0.015087
+It 386: C = 2167.402621, obj(V) = 0.099507, M = 8.127254, g_ft = 0.004828, g_fc = -0.000610, g_mt = 0.030683, g_mc = -0.000269, Change = 0.011074, Change in x = 0.007363, Change in theta = 0.011074
+It 387: C = 2181.551612, obj(V) = 0.099261, M = 8.127718, g_ft = 0.011135, g_fc = 0.000070, g_mt = 0.045817, g_mc = -0.000606, Change = 0.044329, Change in x = 0.044329, Change in theta = 0.015884
+It 388: C = 2211.658076, obj(V) = 0.098355, M = 8.145030, g_ft = 0.020570, g_fc = 0.014406, g_mt = 0.008015, g_mc = -0.003087, Change = 0.045477, Change in x = 0.045477, Change in theta = 0.024160
+It 389: C = 2216.887841, obj(V) = 0.098489, M = 8.109279, g_ft = 0.027834, g_fc = 0.006322, g_mt = 0.022204, g_mc = -0.003702, Change = 0.029743, Change in x = 0.029005, Change in theta = 0.029743
+It 390: C = 2232.026911, obj(V) = 0.097793, M = 8.130113, g_ft = 0.023950, g_fc = 0.019587, g_mt = 0.007735, g_mc = 0.002079, Change = 0.027575, Change in x = 0.022585, Change in theta = 0.027575
+It 391: C = 2197.635138, obj(V) = 0.098691, M = 8.047295, g_ft = 0.013151, g_fc = 0.005368, g_mt = 0.006464, g_mc = -0.000889, Change = 0.025415, Change in x = 0.009980, Change in theta = 0.025415
+It 392: C = 2176.269323, obj(V) = 0.099014, M = 8.021808, g_ft = 0.003479, g_fc = 0.002858, g_mt = -0.000918, g_mc = -0.000587, Change = 0.026696, Change in x = 0.019072, Change in theta = 0.026696
+It 393: C = 2184.265764, obj(V) = 0.098731, M = 8.032139, g_ft = 0.003592, g_fc = 0.005304, g_mt = 0.014429, g_mc = -0.003128, Change = 0.025492, Change in x = 0.010212, Change in theta = 0.025492
+It 394: C = 2178.180230, obj(V) = 0.098887, M = 8.007640, g_ft = 0.002355, g_fc = 0.000541, g_mt = 0.008134, g_mc = -0.000615, Change = 0.009724, Change in x = 0.008041, Change in theta = 0.009724
+It 395: C = 2174.948398, obj(V) = 0.098875, M = 8.002220, g_ft = -0.000067, g_fc = 0.000154, g_mt = 0.001689, g_mc = -0.000420, Change = 0.007033, Change in x = 0.007033, Change in theta = 0.005333
+It 396: C = 2174.553274, obj(V) = 0.098833, M = 7.987368, g_ft = -0.000164, g_fc = -0.000121, g_mt = 0.000040, g_mc = -0.000227, Change = 0.006882, Change in x = 0.006882, Change in theta = 0.003298
+It 397: C = 2175.324722, obj(V) = 0.098773, M = 7.980854, g_ft = -0.000225, g_fc = -0.000104, g_mt = 0.002556, g_mc = -0.000226, Change = 0.040364, Change in x = 0.040364, Change in theta = 0.007901
+It 398: C = 2213.826579, obj(V) = 0.097305, M = 8.031329, g_ft = -0.001547, g_fc = 0.036508, g_mt = 0.018776, g_mc = -0.001218, Change = 0.056020, Change in x = 0.056020, Change in theta = 0.026004
+It 399: C = 2230.842793, obj(V) = 0.097199, M = 8.030863, g_ft = 0.007511, g_fc = 0.029496, g_mt = 0.010358, g_mc = 0.001629, Change = 0.035830, Change in x = 0.035830, Change in theta = 0.016858
+It 400: C = 2188.576848, obj(V) = 0.098286, M = 7.948178, g_ft = 0.002604, g_fc = 0.005796, g_mt = 0.009781, g_mc = -0.002392, Change = 0.007969, Change in x = 0.007211, Change in theta = 0.007969
+It 401: C = 2179.051377, obj(V) = 0.098578, M = 7.920819, g_ft = 0.001443, g_fc = -0.000013, g_mt = 0.002905, g_mc = -0.000093, Change = 0.008530, Change in x = 0.006758, Change in theta = 0.008530
+It 402: C = 2177.862210, obj(V) = 0.098518, M = 7.915239, g_ft = 0.000304, g_fc = -0.000076, g_mt = 0.001395, g_mc = -0.000277, Change = 0.007321, Change in x = 0.007321, Change in theta = 0.004080
+It 403: C = 2178.630237, obj(V) = 0.098458, M = 7.912652, g_ft = -0.000138, g_fc = -0.000151, g_mt = 0.010522, g_mc = -0.000230, Change = 0.007138, Change in x = 0.007138, Change in theta = 0.005659
+It 404: C = 2178.365144, obj(V) = 0.098407, M = 7.907018, g_ft = -0.000149, g_fc = -0.000177, g_mt = 0.000193, g_mc = -0.000208, Change = 0.007123, Change in x = 0.007123, Change in theta = 0.005142
+It 405: C = 2179.528114, obj(V) = 0.098338, M = 7.899754, g_ft = -0.000230, g_fc = -0.000193, g_mt = 0.000707, g_mc = -0.000170, Change = 0.007233, Change in x = 0.007233, Change in theta = 0.006880
+It 406: C = 2180.048306, obj(V) = 0.098265, M = 7.891417, g_ft = -0.000232, g_fc = 0.000067, g_mt = 0.000399, g_mc = -0.000247, Change = 0.026481, Change in x = 0.026481, Change in theta = 0.011152
+It 407: C = 2184.280003, obj(V) = 0.098100, M = 7.882169, g_ft = -0.000426, g_fc = 0.001950, g_mt = 0.000084, g_mc = -0.000467, Change = 0.012755, Change in x = 0.010847, Change in theta = 0.012755
+It 408: C = 2182.072857, obj(V) = 0.098108, M = 7.867496, g_ft = -0.000134, g_fc = 0.000065, g_mt = 0.000839, g_mc = -0.000859, Change = 0.019060, Change in x = 0.007170, Change in theta = 0.019060
+It 409: C = 2184.858568, obj(V) = 0.097983, M = 7.851447, g_ft = -0.000024, g_fc = 0.001594, g_mt = 0.000660, g_mc = 0.001769, Change = 0.035551, Change in x = 0.008653, Change in theta = 0.035551
+It 410: C = 2188.955898, obj(V) = 0.097708, M = 7.854432, g_ft = 0.000262, g_fc = 0.009168, g_mt = -0.001381, g_mc = 0.001683, Change = 0.033029, Change in x = 0.023734, Change in theta = 0.033029
+It 411: C = 2201.764440, obj(V) = 0.097290, M = 7.837194, g_ft = 0.004536, g_fc = 0.015143, g_mt = -0.006604, g_mc = 0.003459, Change = 0.029642, Change in x = 0.022775, Change in theta = 0.029642
+It 412: C = 2216.517549, obj(V) = 0.097507, M = 7.766223, g_ft = 0.033161, g_fc = 0.002369, g_mt = 0.023209, g_mc = -0.000220, Change = 0.024993, Change in x = 0.024993, Change in theta = 0.022597
+It 413: C = 2290.172361, obj(V) = 0.096800, M = 7.812382, g_ft = 0.081947, g_fc = -0.001546, g_mt = 0.032229, g_mc = 0.000277, Change = 0.024268, Change in x = 0.024268, Change in theta = 0.021794
+It 414: C = 2281.423391, obj(V) = 0.096808, M = 7.759455, g_ft = 0.083879, g_fc = -0.001735, g_mt = -0.000695, g_mc = -0.000063, Change = 0.018284, Change in x = 0.018284, Change in theta = 0.010699
+It 415: C = 2298.327772, obj(V) = 0.096549, M = 7.817562, g_ft = 0.075218, g_fc = -0.001859, g_mt = 0.008763, g_mc = 0.004476, Change = 0.014534, Change in x = 0.014534, Change in theta = 0.012255
+It 416: C = 2211.149917, obj(V) = 0.097373, M = 7.739970, g_ft = 0.021825, g_fc = -0.001374, g_mt = -0.000044, g_mc = -0.000479, Change = 0.009056, Change in x = 0.009056, Change in theta = 0.004449
+It 417: C = 2187.171774, obj(V) = 0.097571, M = 7.746855, g_ft = 0.003983, g_fc = 0.000278, g_mt = -0.001667, g_mc = 0.000039, Change = 0.006403, Change in x = 0.006403, Change in theta = 0.003855
+It 418: C = 2180.451505, obj(V) = 0.097616, M = 7.723849, g_ft = 0.000282, g_fc = -0.000122, g_mt = -0.000411, g_mc = 0.000118, Change = 0.008011, Change in x = 0.008011, Change in theta = 0.002588
+It 419: C = 2180.280634, obj(V) = 0.097582, M = 7.717438, g_ft = -0.000121, g_fc = 0.000843, g_mt = -0.000237, g_mc = -0.000109, Change = 0.008408, Change in x = 0.008408, Change in theta = 0.006860
+It 420: C = 2178.524670, obj(V) = 0.097593, M = 7.701661, g_ft = -0.000209, g_fc = -0.000893, g_mt = -0.000025, g_mc = 0.000064, Change = 0.008631, Change in x = 0.008631, Change in theta = 0.003341
+It 421: C = 2180.176976, obj(V) = 0.097496, M = 7.697865, g_ft = -0.000235, g_fc = -0.000132, g_mt = 0.000034, g_mc = -0.000240, Change = 0.008340, Change in x = 0.008340, Change in theta = 0.003196
+It 422: C = 2180.190269, obj(V) = 0.097437, M = 7.689904, g_ft = -0.000268, g_fc = 0.000478, g_mt = -0.000226, g_mc = -0.000172, Change = 0.010178, Change in x = 0.010178, Change in theta = 0.007543
+It 423: C = 2179.313687, obj(V) = 0.097329, M = 7.694867, g_ft = -0.000475, g_fc = -0.004316, g_mt = 0.000777, g_mc = -0.000114, Change = 0.018242, Change in x = 0.016765, Change in theta = 0.018242
+It 424: C = 2195.002252, obj(V) = 0.096631, M = 7.732020, g_ft = -0.001379, g_fc = 0.007329, g_mt = -0.005541, g_mc = -0.000815, Change = 0.017896, Change in x = 0.015777, Change in theta = 0.017896
+It 425: C = 2200.896706, obj(V) = 0.096451, M = 7.715229, g_ft = -0.003290, g_fc = 0.009985, g_mt = 0.001217, g_mc = -0.000864, Change = 0.021355, Change in x = 0.021355, Change in theta = 0.010811
+It 426: C = 2216.283322, obj(V) = 0.096038, M = 7.714620, g_ft = 0.001455, g_fc = 0.022943, g_mt = -0.006784, g_mc = -0.000879, Change = 0.032842, Change in x = 0.032842, Change in theta = 0.019306
+It 427: C = 2226.640317, obj(V) = 0.095815, M = 7.727713, g_ft = 0.007778, g_fc = 0.022607, g_mt = -0.009212, g_mc = -0.001742, Change = 0.025421, Change in x = 0.025421, Change in theta = 0.019193
+It 428: C = 2237.991993, obj(V) = 0.095609, M = 7.691428, g_ft = 0.016260, g_fc = 0.018441, g_mt = -0.000791, g_mc = -0.002326, Change = 0.030729, Change in x = 0.016102, Change in theta = 0.030729
+It 429: C = 2237.828750, obj(V) = 0.095813, M = 7.705423, g_ft = 0.025984, g_fc = 0.004904, g_mt = 0.002860, g_mc = -0.002616, Change = 0.032007, Change in x = 0.032007, Change in theta = 0.024670
+It 430: C = 2246.568477, obj(V) = 0.095618, M = 7.677368, g_ft = 0.030073, g_fc = 0.005458, g_mt = -0.000216, g_mc = -0.001438, Change = 0.028177, Change in x = 0.028177, Change in theta = 0.014871
+It 431: C = 2225.505892, obj(V) = 0.095864, M = 7.675550, g_ft = 0.016210, g_fc = 0.001953, g_mt = -0.002296, g_mc = -0.001508, Change = 0.018291, Change in x = 0.011523, Change in theta = 0.018291
+It 432: C = 2216.159319, obj(V) = 0.095919, M = 7.646624, g_ft = 0.010000, g_fc = 0.000344, g_mt = 0.001628, g_mc = -0.000452, Change = 0.010134, Change in x = 0.009659, Change in theta = 0.010134
+It 433: C = 2205.811050, obj(V) = 0.096016, M = 7.641854, g_ft = 0.001829, g_fc = 0.000006, g_mt = -0.000513, g_mc = -0.000434, Change = 0.009490, Change in x = 0.009490, Change in theta = 0.007730
+It 434: C = 2202.826164, obj(V) = 0.096001, M = 7.628047, g_ft = 0.000214, g_fc = -0.000053, g_mt = 0.000012, g_mc = -0.000078, Change = 0.008881, Change in x = 0.008881, Change in theta = 0.007317
+It 435: C = 2203.059679, obj(V) = 0.095963, M = 7.621842, g_ft = 0.000013, g_fc = -0.000091, g_mt = -0.000302, g_mc = -0.000118, Change = 0.011895, Change in x = 0.011895, Change in theta = 0.006663
+It 436: C = 2203.482119, obj(V) = 0.095918, M = 7.613097, g_ft = 0.000073, g_fc = -0.000089, g_mt = -0.000211, g_mc = 0.000047, Change = 0.009947, Change in x = 0.009947, Change in theta = 0.008222
+It 437: C = 2204.030234, obj(V) = 0.095872, M = 7.605711, g_ft = 0.000071, g_fc = -0.000026, g_mt = 0.000173, g_mc = -0.000022, Change = 0.008850, Change in x = 0.008443, Change in theta = 0.008850
+It 438: C = 2204.023811, obj(V) = 0.095824, M = 7.596836, g_ft = -0.000061, g_fc = 0.000248, g_mt = 0.000359, g_mc = -0.000055, Change = 0.013722, Change in x = 0.008309, Change in theta = 0.013722
+It 439: C = 2205.638081, obj(V) = 0.095765, M = 7.588561, g_ft = -0.000084, g_fc = 0.000921, g_mt = 0.000306, g_mc = -0.000373, Change = 0.012225, Change in x = 0.008159, Change in theta = 0.012225
+It 440: C = 2205.364313, obj(V) = 0.095709, M = 7.577003, g_ft = 0.000633, g_fc = 0.000720, g_mt = 0.001415, g_mc = -0.000318, Change = 0.011830, Change in x = 0.010399, Change in theta = 0.011830
+It 441: C = 2211.747668, obj(V) = 0.095626, M = 7.572873, g_ft = 0.004498, g_fc = 0.000557, g_mt = 0.001964, g_mc = -0.000359, Change = 0.025990, Change in x = 0.018579, Change in theta = 0.025990
+It 442: C = 2217.402274, obj(V) = 0.095506, M = 7.555501, g_ft = 0.011982, g_fc = 0.000208, g_mt = 0.004461, g_mc = -0.000486, Change = 0.019872, Change in x = 0.015184, Change in theta = 0.019872
+It 443: C = 2234.713221, obj(V) = 0.095319, M = 7.558303, g_ft = 0.020286, g_fc = 0.000384, g_mt = 0.001544, g_mc = -0.001116, Change = 0.018786, Change in x = 0.018786, Change in theta = 0.013525
+It 444: C = 2237.699879, obj(V) = 0.095220, M = 7.544287, g_ft = 0.021743, g_fc = 0.001466, g_mt = 0.004055, g_mc = -0.000498, Change = 0.027425, Change in x = 0.017900, Change in theta = 0.027425
+It 445: C = 2231.055181, obj(V) = 0.095213, M = 7.535397, g_ft = 0.012837, g_fc = 0.004470, g_mt = 0.000577, g_mc = 0.001313, Change = 0.018475, Change in x = 0.018475, Change in theta = 0.013693
+It 446: C = 2210.288198, obj(V) = 0.095410, M = 7.528050, g_ft = 0.003300, g_fc = 0.001188, g_mt = 0.001206, g_mc = 0.001049, Change = 0.007351, Change in x = 0.007351, Change in theta = 0.005624
+It 447: C = 2208.039273, obj(V) = 0.095441, M = 7.505518, g_ft = 0.002021, g_fc = 0.000189, g_mt = -0.000891, g_mc = 0.000635, Change = 0.006797, Change in x = 0.006797, Change in theta = 0.004577
+It 448: C = 2208.095167, obj(V) = 0.095415, M = 7.507815, g_ft = 0.002178, g_fc = -0.000012, g_mt = 0.001133, g_mc = 0.000455, Change = 0.006616, Change in x = 0.006389, Change in theta = 0.006616
+It 449: C = 2206.890277, obj(V) = 0.095405, M = 7.495649, g_ft = 0.001145, g_fc = -0.000022, g_mt = 0.000505, g_mc = 0.000033, Change = 0.005204, Change in x = 0.005204, Change in theta = 0.004796
+It 450: C = 2205.740822, obj(V) = 0.095389, M = 7.490324, g_ft = 0.000466, g_fc = -0.000046, g_mt = -0.000908, g_mc = -0.000062, Change = 0.005734, Change in x = 0.005734, Change in theta = 0.004877
+It 451: C = 2206.044667, obj(V) = 0.095354, M = 7.480478, g_ft = 0.000058, g_fc = 0.000002, g_mt = 0.018576, g_mc = -0.000253, Change = 0.006699, Change in x = 0.006631, Change in theta = 0.006699
+It 452: C = 2206.472521, obj(V) = 0.095328, M = 7.478279, g_ft = 0.000410, g_fc = 0.000066, g_mt = 0.001641, g_mc = -0.000278, Change = 0.005599, Change in x = 0.005217, Change in theta = 0.005599
+It 453: C = 2206.218832, obj(V) = 0.095303, M = 7.469879, g_ft = -0.000022, g_fc = 0.000119, g_mt = 0.000028, g_mc = -0.000270, Change = 0.008720, Change in x = 0.006365, Change in theta = 0.008720
+It 454: C = 2206.359099, obj(V) = 0.095269, M = 7.462444, g_ft = -0.000200, g_fc = 0.000284, g_mt = 0.000192, g_mc = -0.000189, Change = 0.007821, Change in x = 0.007785, Change in theta = 0.007821
+It 455: C = 2207.447527, obj(V) = 0.095225, M = 7.457230, g_ft = -0.000084, g_fc = 0.000588, g_mt = 0.000316, g_mc = 0.000694, Change = 0.011445, Change in x = 0.007614, Change in theta = 0.011445
+It 456: C = 2208.090958, obj(V) = 0.095182, M = 7.446931, g_ft = 0.000364, g_fc = 0.000758, g_mt = 0.000561, g_mc = 0.000998, Change = 0.015660, Change in x = 0.008682, Change in theta = 0.015660
+It 457: C = 2210.533775, obj(V) = 0.095121, M = 7.446390, g_ft = 0.000669, g_fc = 0.001430, g_mt = 0.001320, g_mc = 0.001997, Change = 0.010840, Change in x = 0.008636, Change in theta = 0.010840
+It 458: C = 2209.235379, obj(V) = 0.095098, M = 7.431038, g_ft = 0.000401, g_fc = 0.000920, g_mt = 0.000268, g_mc = 0.001922, Change = 0.012923, Change in x = 0.008473, Change in theta = 0.012923
+It 459: C = 2212.575861, obj(V) = 0.095048, M = 7.428643, g_ft = -0.001654, g_fc = 0.000796, g_mt = 0.016885, g_mc = 0.000045, Change = 0.022154, Change in x = 0.022154, Change in theta = 0.009472
+It 460: C = 2232.808106, obj(V) = 0.094681, M = 7.443727, g_ft = 0.010013, g_fc = 0.007151, g_mt = 0.003432, g_mc = 0.000409, Change = 0.033838, Change in x = 0.033838, Change in theta = 0.016329
+It 461: C = 2302.697125, obj(V) = 0.094118, M = 7.466255, g_ft = 0.051458, g_fc = 0.002393, g_mt = -0.000673, g_mc = -0.001785, Change = 0.021909, Change in x = 0.021909, Change in theta = 0.014196
+It 462: C = 2257.686036, obj(V) = 0.094538, M = 7.438959, g_ft = 0.027226, g_fc = -0.000732, g_mt = 0.001926, g_mc = -0.001422, Change = 0.014851, Change in x = 0.014851, Change in theta = 0.009599
+It 463: C = 2242.274888, obj(V) = 0.094680, M = 7.435323, g_ft = 0.017105, g_fc = -0.000594, g_mt = 0.000537, g_mc = -0.000860, Change = 0.023034, Change in x = 0.023034, Change in theta = 0.019880
+It 464: C = 2273.761772, obj(V) = 0.094338, M = 7.433001, g_ft = 0.033366, g_fc = -0.000842, g_mt = 0.001759, g_mc = -0.000970, Change = 0.011501, Change in x = 0.011501, Change in theta = 0.010343
+It 465: C = 2231.571927, obj(V) = 0.094747, M = 7.427759, g_ft = 0.006632, g_fc = -0.000336, g_mt = 0.001222, g_mc = -0.000113, Change = 0.007858, Change in x = 0.006557, Change in theta = 0.007858
+It 466: C = 2222.626306, obj(V) = 0.094800, M = 7.419476, g_ft = 0.000663, g_fc = -0.000088, g_mt = 0.006569, g_mc = -0.000215, Change = 0.007354, Change in x = 0.007354, Change in theta = 0.003908
+It 467: C = 2221.388314, obj(V) = 0.094793, M = 7.413238, g_ft = 0.000024, g_fc = -0.000030, g_mt = 0.000050, g_mc = -0.000150, Change = 0.006435, Change in x = 0.006435, Change in theta = 0.003481
+It 468: C = 2221.092490, obj(V) = 0.094773, M = 7.405181, g_ft = -0.000079, g_fc = 0.000025, g_mt = -0.000028, g_mc = -0.000116, Change = 0.006698, Change in x = 0.006698, Change in theta = 0.004297
+It 469: C = 2221.420210, obj(V) = 0.094750, M = 7.402000, g_ft = -0.000106, g_fc = 0.000464, g_mt = 0.000083, g_mc = -0.000148, Change = 0.017302, Change in x = 0.017302, Change in theta = 0.012153
+It 470: C = 2223.609843, obj(V) = 0.094660, M = 7.394357, g_ft = -0.000176, g_fc = 0.002879, g_mt = 0.000969, g_mc = -0.000375, Change = 0.011161, Change in x = 0.011161, Change in theta = 0.008138
+It 471: C = 2223.354124, obj(V) = 0.094689, M = 7.395248, g_ft = 0.000307, g_fc = 0.000779, g_mt = 0.002020, g_mc = -0.000398, Change = 0.010004, Change in x = 0.006432, Change in theta = 0.010004
+It 472: C = 2221.766022, obj(V) = 0.094680, M = 7.379616, g_ft = 0.000068, g_fc = 0.000508, g_mt = 0.000956, g_mc = -0.000302, Change = 0.010565, Change in x = 0.005867, Change in theta = 0.010565
+It 473: C = 2223.710107, obj(V) = 0.094642, M = 7.379787, g_ft = -0.000055, g_fc = 0.000792, g_mt = 0.010328, g_mc = -0.000250, Change = 0.008073, Change in x = 0.006275, Change in theta = 0.008073
+It 474: C = 2222.190900, obj(V) = 0.094634, M = 7.367955, g_ft = 0.000136, g_fc = 0.000525, g_mt = 0.000831, g_mc = -0.000120, Change = 0.005752, Change in x = 0.005752, Change in theta = 0.005022
+It 475: C = 2223.126127, obj(V) = 0.094617, M = 7.364794, g_ft = 0.000271, g_fc = 0.000336, g_mt = 0.000528, g_mc = -0.000053, Change = 0.005909, Change in x = 0.005909, Change in theta = 0.005455
+It 476: C = 2223.123053, obj(V) = 0.094601, M = 7.357367, g_ft = 0.000524, g_fc = 0.000046, g_mt = 0.000349, g_mc = -0.000038, Change = 0.005652, Change in x = 0.005652, Change in theta = 0.005016
+It 477: C = 2224.259624, obj(V) = 0.094571, M = 7.348270, g_ft = 0.001257, g_fc = -0.000005, g_mt = 0.000551, g_mc = -0.000102, Change = 0.008819, Change in x = 0.008819, Change in theta = 0.004229
+It 478: C = 2227.791515, obj(V) = 0.094524, M = 7.351583, g_ft = 0.004069, g_fc = -0.000053, g_mt = 0.000363, g_mc = -0.000001, Change = 0.010337, Change in x = 0.010337, Change in theta = 0.006812
+It 479: C = 2238.217681, obj(V) = 0.094409, M = 7.331304, g_ft = 0.013573, g_fc = -0.000060, g_mt = 0.001140, g_mc = -0.000676, Change = 0.027010, Change in x = 0.021207, Change in theta = 0.027010
+It 480: C = 2276.676034, obj(V) = 0.094067, M = 7.364332, g_ft = 0.039583, g_fc = -0.000789, g_mt = 0.001882, g_mc = -0.000467, Change = 0.034543, Change in x = 0.034543, Change in theta = 0.023974
+It 481: C = 2292.071444, obj(V) = 0.093876, M = 7.354180, g_ft = 0.042454, g_fc = -0.001063, g_mt = 0.049410, g_mc = -0.002027, Change = 0.022704, Change in x = 0.022704, Change in theta = 0.020953
+It 482: C = 2260.935779, obj(V) = 0.094123, M = 7.324433, g_ft = 0.027458, g_fc = -0.000844, g_mt = 0.007781, g_mc = 0.000366, Change = 0.021076, Change in x = 0.014246, Change in theta = 0.021076
+It 483: C = 2241.431921, obj(V) = 0.094327, M = 7.345065, g_ft = 0.012127, g_fc = -0.000640, g_mt = 0.001386, g_mc = 0.000859, Change = 0.013978, Change in x = 0.006216, Change in theta = 0.013978
+It 484: C = 2227.725730, obj(V) = 0.094428, M = 7.318613, g_ft = 0.003408, g_fc = -0.000207, g_mt = 0.001229, g_mc = -0.000318, Change = 0.003985, Change in x = 0.003545, Change in theta = 0.003985
+It 485: C = 2224.611305, obj(V) = 0.094454, M = 7.324546, g_ft = 0.000410, g_fc = 0.000109, g_mt = 0.000575, g_mc = -0.000138, Change = 0.003671, Change in x = 0.003143, Change in theta = 0.003671
+It 486: C = 2223.601280, obj(V) = 0.094447, M = 7.314294, g_ft = -0.000007, g_fc = 0.000113, g_mt = 0.001107, g_mc = -0.000104, Change = 0.005564, Change in x = 0.003687, Change in theta = 0.005564
+It 487: C = 2223.966362, obj(V) = 0.094435, M = 7.315532, g_ft = -0.000062, g_fc = 0.000200, g_mt = 0.000490, g_mc = -0.000103, Change = 0.008000, Change in x = 0.002882, Change in theta = 0.008000
+It 488: C = 2224.008210, obj(V) = 0.094420, M = 7.309601, g_ft = -0.000123, g_fc = 0.000435, g_mt = 0.000298, g_mc = -0.000137, Change = 0.014931, Change in x = 0.003266, Change in theta = 0.014931
+It 489: C = 2224.398580, obj(V) = 0.094397, M = 7.310174, g_ft = -0.000221, g_fc = 0.000848, g_mt = 0.000335, g_mc = -0.000207, Change = 0.013080, Change in x = 0.003058, Change in theta = 0.013080
+It 490: C = 2224.326246, obj(V) = 0.094383, M = 7.303677, g_ft = -0.000253, g_fc = 0.000677, g_mt = 0.000200, g_mc = -0.000246, Change = 0.006268, Change in x = 0.003544, Change in theta = 0.006268
+It 491: C = 2224.442763, obj(V) = 0.094379, M = 7.302010, g_ft = -0.000137, g_fc = 0.000219, g_mt = 0.000381, g_mc = -0.000139, Change = 0.003315, Change in x = 0.003315, Change in theta = 0.002345
+It 492: C = 2224.081679, obj(V) = 0.094366, M = 7.294510, g_ft = -0.000056, g_fc = 0.000104, g_mt = 0.000348, g_mc = -0.000097, Change = 0.028649, Change in x = 0.028649, Change in theta = 0.007843
+It 493: C = 2252.319770, obj(V) = 0.093805, M = 7.369314, g_ft = 0.004249, g_fc = 0.025367, g_mt = 0.001074, g_mc = 0.002516, Change = 0.021161, Change in x = 0.021161, Change in theta = 0.020258
+It 494: C = 2281.286750, obj(V) = 0.093416, M = 7.378642, g_ft = 0.027894, g_fc = 0.023134, g_mt = 0.005718, g_mc = 0.005869, Change = 0.033131, Change in x = 0.033131, Change in theta = 0.023821
+It 495: C = 2330.934226, obj(V) = 0.093215, M = 7.297479, g_ft = 0.073242, g_fc = 0.009491, g_mt = 0.000039, g_mc = -0.000837, Change = 0.021426, Change in x = 0.021426, Change in theta = 0.014272
+It 496: C = 2311.730653, obj(V) = 0.093479, M = 7.375863, g_ft = 0.053806, g_fc = 0.003508, g_mt = 0.000996, g_mc = 0.003420, Change = 0.016438, Change in x = 0.010262, Change in theta = 0.016438
+It 497: C = 2260.635244, obj(V) = 0.093971, M = 7.279476, g_ft = 0.025530, g_fc = 0.000148, g_mt = 0.000001, g_mc = -0.000876, Change = 0.009104, Change in x = 0.007212, Change in theta = 0.009104
+It 498: C = 2240.120176, obj(V) = 0.094195, M = 7.309086, g_ft = 0.009082, g_fc = -0.000127, g_mt = -0.001068, g_mc = -0.000780, Change = 0.006078, Change in x = 0.006078, Change in theta = 0.005024
+It 499: C = 2226.627922, obj(V) = 0.094287, M = 7.277094, g_ft = 0.001672, g_fc = 0.000248, g_mt = -0.000500, g_mc = -0.000223, Change = 0.006400, Change in x = 0.006400, Change in theta = 0.004318
+It 500: C = 2224.743250, obj(V) = 0.094305, M = 7.279430, g_ft = 0.000102, g_fc = 0.000180, g_mt = -0.000467, g_mc = -0.000097, Change = 0.003529, Change in x = 0.003529, Change in theta = 0.003151
+It 501: C = 2224.315136, obj(V) = 0.094300, M = 7.276005, g_ft = -0.000043, g_fc = 0.000063, g_mt = -0.000118, g_mc = -0.000057, Change = 0.004226, Change in x = 0.004226, Change in theta = 0.003065
+It 502: C = 2224.304940, obj(V) = 0.094292, M = 7.274110, g_ft = -0.000059, g_fc = -0.000001, g_mt = -0.000057, g_mc = -0.000043, Change = 0.004016, Change in x = 0.004016, Change in theta = 0.002946
+It 503: C = 2224.415639, obj(V) = 0.094281, M = 7.272902, g_ft = -0.000065, g_fc = -0.000006, g_mt = 0.000026, g_mc = -0.000046, Change = 0.004160, Change in x = 0.004160, Change in theta = 0.002839
+It 504: C = 2224.409649, obj(V) = 0.094269, M = 7.269979, g_ft = -0.000071, g_fc = 0.000018, g_mt = 0.000098, g_mc = -0.000051, Change = 0.004370, Change in x = 0.004370, Change in theta = 0.002766
+It 505: C = 2224.786117, obj(V) = 0.094254, M = 7.270100, g_ft = -0.000072, g_fc = 0.000088, g_mt = 0.000284, g_mc = -0.000067, Change = 0.004429, Change in x = 0.004429, Change in theta = 0.003172
+It 506: C = 2224.557274, obj(V) = 0.094238, M = 7.263502, g_ft = -0.000015, g_fc = 0.000130, g_mt = 0.000549, g_mc = -0.000084, Change = 0.006175, Change in x = 0.004777, Change in theta = 0.006175
+It 507: C = 2225.843250, obj(V) = 0.094214, M = 7.266495, g_ft = 0.000307, g_fc = 0.000357, g_mt = 0.001384, g_mc = -0.000092, Change = 0.014142, Change in x = 0.004723, Change in theta = 0.014142
+It 508: C = 2227.211612, obj(V) = 0.094171, M = 7.257553, g_ft = 0.001421, g_fc = 0.000572, g_mt = 0.010549, g_mc = -0.000105, Change = 0.015218, Change in x = 0.005463, Change in theta = 0.015218
+It 509: C = 2228.952812, obj(V) = 0.094148, M = 7.259963, g_ft = 0.001948, g_fc = 0.000848, g_mt = 0.001210, g_mc = -0.000117, Change = 0.009152, Change in x = 0.005857, Change in theta = 0.009152
+It 510: C = 2229.021308, obj(V) = 0.094124, M = 7.254498, g_ft = 0.003080, g_fc = 0.003053, g_mt = 0.001678, g_mc = 0.000069, Change = 0.009295, Change in x = 0.009295, Change in theta = 0.005146
+It 511: C = 2227.156045, obj(V) = 0.094180, M = 7.230294, g_ft = 0.004116, g_fc = 0.000352, g_mt = 0.000176, g_mc = -0.000230, Change = 0.009379, Change in x = 0.005558, Change in theta = 0.009379
+It 512: C = 2226.106726, obj(V) = 0.094174, M = 7.239091, g_ft = 0.002981, g_fc = 0.000219, g_mt = 0.031868, g_mc = -0.000038, Change = 0.007285, Change in x = 0.007285, Change in theta = 0.006279
+It 513: C = 2219.966780, obj(V) = 0.094230, M = 7.210435, g_ft = 0.002053, g_fc = 0.000718, g_mt = 0.003942, g_mc = -0.000501, Change = 0.007904, Change in x = 0.007904, Change in theta = 0.005184
+It 514: C = 2221.764463, obj(V) = 0.094226, M = 7.230183, g_ft = 0.001496, g_fc = 0.000467, g_mt = 0.002213, g_mc = 0.000023, Change = 0.008061, Change in x = 0.008061, Change in theta = 0.002898
+It 515: C = 2219.043651, obj(V) = 0.094220, M = 7.211239, g_ft = 0.001051, g_fc = 0.000369, g_mt = 0.001716, g_mc = 0.000172, Change = 0.005711, Change in x = 0.005711, Change in theta = 0.003062
+It 516: C = 2219.101432, obj(V) = 0.094229, M = 7.216674, g_ft = 0.000246, g_fc = 0.000207, g_mt = 0.000430, g_mc = -0.000023, Change = 0.006199, Change in x = 0.006199, Change in theta = 0.002060
+It 517: C = 2217.771729, obj(V) = 0.094228, M = 7.208152, g_ft = -0.000036, g_fc = 0.000057, g_mt = -0.000044, g_mc = -0.000067, Change = 0.006302, Change in x = 0.006302, Change in theta = 0.002611
+It 518: C = 2218.051712, obj(V) = 0.094219, M = 7.206644, g_ft = -0.000064, g_fc = 0.000004, g_mt = -0.000048, g_mc = -0.000211, Change = 0.006345, Change in x = 0.006345, Change in theta = 0.002256
+It 519: C = 2217.715725, obj(V) = 0.094206, M = 7.200289, g_ft = -0.000063, g_fc = -0.000006, g_mt = -0.000032, g_mc = -0.000051, Change = 0.006502, Change in x = 0.006502, Change in theta = 0.002621
+It 520: C = 2218.381168, obj(V) = 0.094193, M = 7.200030, g_ft = -0.000041, g_fc = -0.000000, g_mt = 0.000066, g_mc = -0.000056, Change = 0.006473, Change in x = 0.006473, Change in theta = 0.002792
+It 521: C = 2217.541204, obj(V) = 0.094175, M = 7.187638, g_ft = 0.000108, g_fc = 0.000056, g_mt = 0.000606, g_mc = 0.000045, Change = 0.006690, Change in x = 0.006690, Change in theta = 0.003825
+It 522: C = 2220.435839, obj(V) = 0.094150, M = 7.197592, g_ft = 0.000634, g_fc = 0.000224, g_mt = 0.001115, g_mc = -0.000114, Change = 0.007305, Change in x = 0.007305, Change in theta = 0.004339
+It 523: C = 2218.539985, obj(V) = 0.094127, M = 7.173663, g_ft = 0.001183, g_fc = 0.000367, g_mt = 0.000586, g_mc = -0.000207, Change = 0.006769, Change in x = 0.006769, Change in theta = 0.006166
+It 524: C = 2223.805505, obj(V) = 0.094079, M = 7.193478, g_ft = 0.003296, g_fc = 0.000804, g_mt = 0.002259, g_mc = -0.000208, Change = 0.013758, Change in x = 0.007005, Change in theta = 0.013758
+It 525: C = 2230.062873, obj(V) = 0.093994, M = 7.162371, g_ft = 0.012725, g_fc = 0.001279, g_mt = 0.002789, g_mc = 0.000898, Change = 0.026234, Change in x = 0.026234, Change in theta = 0.014479
+It 526: C = 2281.727256, obj(V) = 0.093506, M = 7.229238, g_ft = 0.048411, g_fc = 0.002603, g_mt = 0.003596, g_mc = 0.007936, Change = 0.026951, Change in x = 0.026951, Change in theta = 0.024388
+It 527: C = 2311.800786, obj(V) = 0.093187, M = 7.186009, g_ft = 0.064443, g_fc = 0.004297, g_mt = -0.002302, g_mc = 0.004821, Change = 0.023718, Change in x = 0.018492, Change in theta = 0.023718
+It 528: C = 2267.594929, obj(V) = 0.093653, M = 7.240366, g_ft = 0.030653, g_fc = 0.001326, g_mt = -0.001988, g_mc = 0.003302, Change = 0.012396, Change in x = 0.012396, Change in theta = 0.009383
+It 529: C = 2238.035961, obj(V) = 0.093876, M = 7.160957, g_ft = 0.013502, g_fc = 0.000555, g_mt = 0.000189, g_mc = -0.000757, Change = 0.010005, Change in x = 0.010005, Change in theta = 0.004678
+It 530: C = 2225.675332, obj(V) = 0.094020, M = 7.174178, g_ft = 0.004700, g_fc = 0.000042, g_mt = -0.001361, g_mc = -0.000301, Change = 0.007569, Change in x = 0.007569, Change in theta = 0.002879
+It 531: C = 2219.389462, obj(V) = 0.094056, M = 7.151562, g_ft = 0.001356, g_fc = -0.000055, g_mt = -0.000217, g_mc = 0.000001, Change = 0.003835, Change in x = 0.003835, Change in theta = 0.001858
+It 532: C = 2218.199495, obj(V) = 0.094062, M = 7.150938, g_ft = 0.000290, g_fc = -0.000015, g_mt = -0.000074, g_mc = -0.000234, Change = 0.002664, Change in x = 0.002664, Change in theta = 0.001307
+It 533: C = 2217.366692, obj(V) = 0.094058, M = 7.143580, g_ft = 0.000011, g_fc = -0.000006, g_mt = -0.000038, g_mc = 0.000141, Change = 0.001835, Change in x = 0.001835, Change in theta = 0.001412
+It 534: C = 2217.280469, obj(V) = 0.094052, M = 7.140393, g_ft = -0.000038, g_fc = -0.000008, g_mt = -0.000020, g_mc = -0.000032, Change = 0.002063, Change in x = 0.002063, Change in theta = 0.001650
+It 535: C = 2217.098459, obj(V) = 0.094043, M = 7.136059, g_ft = -0.000049, g_fc = -0.000007, g_mt = -0.000035, g_mc = -0.000162, Change = 0.002064, Change in x = 0.002064, Change in theta = 0.001712
+It 536: C = 2217.142867, obj(V) = 0.094034, M = 7.132558, g_ft = -0.000049, g_fc = -0.000003, g_mt = 0.000035, g_mc = 0.000150, Change = 0.002853, Change in x = 0.002853, Change in theta = 0.002241
+It 537: C = 2217.016641, obj(V) = 0.094024, M = 7.127751, g_ft = -0.000047, g_fc = 0.000006, g_mt = -0.000040, g_mc = -0.000023, Change = 0.002990, Change in x = 0.002990, Change in theta = 0.001791
+It 538: C = 2217.406326, obj(V) = 0.094011, M = 7.126133, g_ft = 0.000028, g_fc = 0.000029, g_mt = 0.000030, g_mc = -0.000032, Change = 0.005007, Change in x = 0.005007, Change in theta = 0.002585
+It 539: C = 2216.988500, obj(V) = 0.093995, M = 7.113632, g_ft = 0.000429, g_fc = 0.000063, g_mt = -0.000042, g_mc = -0.000025, Change = 0.003373, Change in x = 0.003373, Change in theta = 0.002767
+It 540: C = 2220.773160, obj(V) = 0.093963, M = 7.128192, g_ft = 0.001997, g_fc = 0.000155, g_mt = 0.000204, g_mc = 0.000048, Change = 0.008076, Change in x = 0.008076, Change in theta = 0.005256
+It 541: C = 2220.762915, obj(V) = 0.093924, M = 7.095357, g_ft = 0.004335, g_fc = 0.000224, g_mt = -0.000228, g_mc = 0.000100, Change = 0.007249, Change in x = 0.005485, Change in theta = 0.007249
+It 542: C = 2228.446929, obj(V) = 0.093862, M = 7.128245, g_ft = 0.006753, g_fc = 0.000847, g_mt = 0.003199, g_mc = -0.000086, Change = 0.019007, Change in x = 0.009983, Change in theta = 0.019007
+It 543: C = 2227.813198, obj(V) = 0.093802, M = 7.102126, g_ft = 0.006356, g_fc = 0.009564, g_mt = 0.023374, g_mc = -0.000358, Change = 0.063689, Change in x = 0.063689, Change in theta = 0.024361
+It 544: C = 2283.822608, obj(V) = 0.092373, M = 7.204407, g_ft = 0.010006, g_fc = 0.071830, g_mt = 0.014162, g_mc = -0.002708, Change = 0.051586, Change in x = 0.051586, Change in theta = 0.028984
+It 545: C = 2319.084510, obj(V) = 0.091977, M = 7.206326, g_ft = 0.030965, g_fc = 0.065022, g_mt = 0.019003, g_mc = -0.003565, Change = 0.039815, Change in x = 0.039815, Change in theta = 0.029610
+It 546: C = 2285.555552, obj(V) = 0.092319, M = 7.148899, g_ft = 0.013968, g_fc = 0.042616, g_mt = 0.016159, g_mc = -0.005274, Change = 0.038819, Change in x = 0.038819, Change in theta = 0.015640
+It 547: C = 2238.060220, obj(V) = 0.093375, M = 7.109958, g_ft = 0.001366, g_fc = 0.013594, g_mt = 0.002851, g_mc = -0.002272, Change = 0.026131, Change in x = 0.010379, Change in theta = 0.026131
+It 548: C = 2223.930644, obj(V) = 0.093630, M = 7.070397, g_ft = -0.000480, g_fc = 0.003932, g_mt = 0.001898, g_mc = -0.001170, Change = 0.016694, Change in x = 0.005256, Change in theta = 0.016694
+It 549: C = 2224.436550, obj(V) = 0.093652, M = 7.076201, g_ft = -0.000305, g_fc = 0.001435, g_mt = 0.000381, g_mc = -0.000627, Change = 0.011467, Change in x = 0.003350, Change in theta = 0.011467
+It 550: C = 2223.214176, obj(V) = 0.093661, M = 7.070157, g_ft = -0.000133, g_fc = 0.000352, g_mt = 0.000488, g_mc = -0.000206, Change = 0.003435, Change in x = 0.001816, Change in theta = 0.003435
+It 551: C = 2223.567622, obj(V) = 0.093656, M = 7.071236, g_ft = -0.000075, g_fc = 0.000129, g_mt = 0.000283, g_mc = -0.000095, Change = 0.002945, Change in x = 0.001792, Change in theta = 0.002945
+It 552: C = 2223.616975, obj(V) = 0.093642, M = 7.068636, g_ft = -0.000087, g_fc = 0.000111, g_mt = 0.002997, g_mc = -0.000091, Change = 0.003187, Change in x = 0.001472, Change in theta = 0.003187
+It 553: C = 2223.648123, obj(V) = 0.093637, M = 7.066830, g_ft = -0.000068, g_fc = 0.000093, g_mt = 0.000056, g_mc = -0.000076, Change = 0.003898, Change in x = 0.001796, Change in theta = 0.003898
+It 554: C = 2223.444998, obj(V) = 0.093626, M = 7.063625, g_ft = -0.000074, g_fc = 0.000105, g_mt = 0.000032, g_mc = -0.000062, Change = 0.003589, Change in x = 0.002237, Change in theta = 0.003589
+It 555: C = 2223.772491, obj(V) = 0.093614, M = 7.061772, g_ft = -0.000082, g_fc = 0.000167, g_mt = 0.000057, g_mc = -0.000077, Change = 0.005314, Change in x = 0.002463, Change in theta = 0.005314
+It 556: C = 2223.515677, obj(V) = 0.093599, M = 7.057956, g_ft = -0.000075, g_fc = 0.000237, g_mt = 0.000629, g_mc = -0.000096, Change = 0.003079, Change in x = 0.002898, Change in theta = 0.003079
+It 557: C = 2224.083628, obj(V) = 0.093585, M = 7.053516, g_ft = 0.000051, g_fc = 0.000228, g_mt = 0.000054, g_mc = -0.000479, Change = 0.004451, Change in x = 0.002826, Change in theta = 0.004451
+It 558: C = 2224.092584, obj(V) = 0.093567, M = 7.052565, g_ft = 0.000384, g_fc = 0.000203, g_mt = 0.000392, g_mc = -0.000052, Change = 0.003853, Change in x = 0.003853, Change in theta = 0.003016
+It 559: C = 2225.299534, obj(V) = 0.093542, M = 7.039340, g_ft = 0.001388, g_fc = 0.000247, g_mt = 0.000888, g_mc = -0.000086, Change = 0.007144, Change in x = 0.005260, Change in theta = 0.007144
+It 560: C = 2229.027680, obj(V) = 0.093491, M = 7.053100, g_ft = 0.003597, g_fc = 0.000339, g_mt = 0.008559, g_mc = -0.000198, Change = 0.014749, Change in x = 0.007943, Change in theta = 0.014749
+It 561: C = 2232.724586, obj(V) = 0.093428, M = 7.025071, g_ft = 0.012868, g_fc = 0.000632, g_mt = -0.000170, g_mc = -0.000285, Change = 0.025641, Change in x = 0.021551, Change in theta = 0.025641
+It 562: C = 2283.354062, obj(V) = 0.092986, M = 7.078124, g_ft = 0.041035, g_fc = 0.000776, g_mt = 0.039301, g_mc = -0.000059, Change = 0.025586, Change in x = 0.017493, Change in theta = 0.025586
+It 563: C = 2261.173179, obj(V) = 0.093146, M = 7.082845, g_ft = 0.025115, g_fc = 0.001386, g_mt = 0.026531, g_mc = -0.000892, Change = 0.025431, Change in x = 0.025431, Change in theta = 0.019258
+It 564: C = 2277.994872, obj(V) = 0.092980, M = 7.050280, g_ft = 0.036993, g_fc = 0.000973, g_mt = 0.014765, g_mc = -0.001113, Change = 0.011065, Change in x = 0.009652, Change in theta = 0.011065
+It 565: C = 2248.179196, obj(V) = 0.093291, M = 7.071578, g_ft = 0.013375, g_fc = 0.000807, g_mt = -0.000793, g_mc = -0.000164, Change = 0.007663, Change in x = 0.006456, Change in theta = 0.007663
+It 566: C = 2229.632045, obj(V) = 0.093429, M = 7.029477, g_ft = 0.002359, g_fc = 0.000388, g_mt = 0.005343, g_mc = -0.000274, Change = 0.004357, Change in x = 0.003952, Change in theta = 0.004357
+It 567: C = 2226.081937, obj(V) = 0.093464, M = 7.027068, g_ft = 0.000442, g_fc = 0.000262, g_mt = 0.001151, g_mc = -0.000075, Change = 0.003023, Change in x = 0.002466, Change in theta = 0.003023
+It 568: C = 2224.662457, obj(V) = 0.093467, M = 7.018862, g_ft = 0.000011, g_fc = 0.000142, g_mt = 0.001200, g_mc = -0.000081, Change = 0.003337, Change in x = 0.003337, Change in theta = 0.002210
+It 569: C = 2224.863000, obj(V) = 0.093462, M = 7.018235, g_ft = -0.000037, g_fc = 0.000183, g_mt = 0.000697, g_mc = -0.000072, Change = 0.003246, Change in x = 0.003023, Change in theta = 0.003246
+It 570: C = 2224.313810, obj(V) = 0.093456, M = 7.012476, g_ft = -0.000064, g_fc = 0.000162, g_mt = 0.000874, g_mc = -0.000083, Change = 0.003203, Change in x = 0.003203, Change in theta = 0.002436
+It 571: C = 2224.702188, obj(V) = 0.093447, M = 7.011115, g_ft = -0.000080, g_fc = 0.000251, g_mt = 0.000602, g_mc = -0.000090, Change = 0.003412, Change in x = 0.002915, Change in theta = 0.003412
+It 572: C = 2224.183474, obj(V) = 0.093439, M = 7.005221, g_ft = -0.000092, g_fc = 0.000239, g_mt = 0.000896, g_mc = -0.000112, Change = 0.003168, Change in x = 0.003168, Change in theta = 0.002640
+It 573: C = 2224.660231, obj(V) = 0.093427, M = 7.002699, g_ft = -0.000099, g_fc = 0.000344, g_mt = 0.000664, g_mc = -0.000114, Change = 0.003450, Change in x = 0.003048, Change in theta = 0.003450
+It 574: C = 2224.253202, obj(V) = 0.093416, M = 6.996141, g_ft = -0.000076, g_fc = 0.000313, g_mt = 0.001104, g_mc = -0.000251, Change = 0.005626, Change in x = 0.005626, Change in theta = 0.003891
+It 575: C = 2224.551822, obj(V) = 0.093397, M = 6.989869, g_ft = 0.000050, g_fc = 0.000669, g_mt = 0.000699, g_mc = -0.000157, Change = 0.014794, Change in x = 0.014794, Change in theta = 0.007688
+It 576: C = 2226.932824, obj(V) = 0.093358, M = 6.990050, g_ft = 0.001050, g_fc = 0.002095, g_mt = 0.004369, g_mc = -0.000254, Change = 0.024057, Change in x = 0.024057, Change in theta = 0.015247
+It 577: C = 2234.742128, obj(V) = 0.093117, M = 6.983018, g_ft = 0.006314, g_fc = 0.007878, g_mt = 0.010403, g_mc = -0.000698, Change = 0.022799, Change in x = 0.014065, Change in theta = 0.022799
+It 578: C = 2270.155987, obj(V) = 0.092954, M = 7.016938, g_ft = 0.031791, g_fc = 0.001342, g_mt = 0.018522, g_mc = -0.000027, Change = 0.021512, Change in x = 0.015505, Change in theta = 0.021512
+It 579: C = 2270.191610, obj(V) = 0.092957, M = 7.010283, g_ft = 0.031746, g_fc = 0.001608, g_mt = 0.001462, g_mc = 0.006130, Change = 0.017330, Change in x = 0.017330, Change in theta = 0.016603
+It 580: C = 2259.941286, obj(V) = 0.092988, M = 6.945199, g_ft = 0.031926, g_fc = 0.000551, g_mt = 0.000213, g_mc = 0.007144, Change = 0.012816, Change in x = 0.012816, Change in theta = 0.006117
+It 581: C = 2303.619007, obj(V) = 0.092620, M = 7.019871, g_ft = 0.050667, g_fc = 0.000069, g_mt = 0.001300, g_mc = 0.003208, Change = 0.013679, Change in x = 0.013679, Change in theta = 0.009623
+It 582: C = 2253.648911, obj(V) = 0.093051, M = 6.960006, g_ft = 0.020547, g_fc = -0.000111, g_mt = -0.000479, g_mc = 0.000585, Change = 0.006008, Change in x = 0.006008, Change in theta = 0.005635
+It 583: C = 2232.948266, obj(V) = 0.093258, M = 6.971672, g_ft = 0.005180, g_fc = 0.000136, g_mt = 0.002054, g_mc = 0.000082, Change = 0.004928, Change in x = 0.004928, Change in theta = 0.003202
+It 584: C = 2225.620335, obj(V) = 0.093305, M = 6.945531, g_ft = 0.001429, g_fc = 0.000210, g_mt = 0.000309, g_mc = -0.000229, Change = 0.005245, Change in x = 0.005245, Change in theta = 0.002482
+It 585: C = 2224.246763, obj(V) = 0.093313, M = 6.944713, g_ft = 0.000117, g_fc = 0.000295, g_mt = 0.000427, g_mc = -0.000147, Change = 0.004881, Change in x = 0.004881, Change in theta = 0.003324
+It 586: C = 2223.202543, obj(V) = 0.093305, M = 6.934018, g_ft = -0.000089, g_fc = 0.000554, g_mt = 0.000566, g_mc = -0.000139, Change = 0.006163, Change in x = 0.006163, Change in theta = 0.003364
+It 587: C = 2223.087936, obj(V) = 0.093306, M = 6.928225, g_ft = -0.000103, g_fc = 0.000250, g_mt = 0.000519, g_mc = -0.000122, Change = 0.007229, Change in x = 0.007229, Change in theta = 0.003775
+It 588: C = 2222.545689, obj(V) = 0.093292, M = 6.917259, g_ft = -0.000122, g_fc = 0.000204, g_mt = 0.000688, g_mc = -0.000144, Change = 0.008946, Change in x = 0.008946, Change in theta = 0.003415
+It 589: C = 2222.994832, obj(V) = 0.093272, M = 6.909896, g_ft = -0.000138, g_fc = 0.000303, g_mt = 0.000674, g_mc = -0.000149, Change = 0.008737, Change in x = 0.008737, Change in theta = 0.003837
+It 590: C = 2222.709299, obj(V) = 0.093248, M = 6.897226, g_ft = -0.000123, g_fc = 0.000310, g_mt = 0.002373, g_mc = -0.000191, Change = 0.008426, Change in x = 0.008426, Change in theta = 0.003527
+It 591: C = 2223.067902, obj(V) = 0.093222, M = 6.887196, g_ft = -0.000021, g_fc = 0.000519, g_mt = 0.000774, g_mc = -0.000194, Change = 0.006493, Change in x = 0.006493, Change in theta = 0.006483
+It 592: C = 2223.708420, obj(V) = 0.093195, M = 6.877290, g_ft = 0.000508, g_fc = 0.000429, g_mt = 0.002030, g_mc = -0.000236, Change = 0.012475, Change in x = 0.012475, Change in theta = 0.007564
+It 593: C = 2224.529056, obj(V) = 0.093153, M = 6.863198, g_ft = 0.002617, g_fc = 0.000562, g_mt = 0.005277, g_mc = -0.000295, Change = 0.012778, Change in x = 0.012590, Change in theta = 0.012778
+It 594: C = 2236.329354, obj(V) = 0.093043, M = 6.875245, g_ft = 0.008498, g_fc = 0.000444, g_mt = 0.018458, g_mc = -0.000603, Change = 0.016415, Change in x = 0.016415, Change in theta = 0.015339
+It 595: C = 2229.944605, obj(V) = 0.093033, M = 6.849257, g_ft = 0.003785, g_fc = 0.002996, g_mt = 0.007355, g_mc = -0.000850, Change = 0.016564, Change in x = 0.007112, Change in theta = 0.016564
+It 596: C = 2227.003453, obj(V) = 0.093029, M = 6.846866, g_ft = 0.001425, g_fc = 0.003616, g_mt = 0.002741, g_mc = -0.000807, Change = 0.018605, Change in x = 0.008516, Change in theta = 0.018605
+It 597: C = 2227.481577, obj(V) = 0.092996, M = 6.836730, g_ft = 0.001657, g_fc = 0.003538, g_mt = 0.002846, g_mc = -0.000558, Change = 0.010691, Change in x = 0.007539, Change in theta = 0.010691
+It 598: C = 2223.787334, obj(V) = 0.093068, M = 6.827236, g_ft = 0.001163, g_fc = 0.000975, g_mt = -0.000049, g_mc = -0.000196, Change = 0.008628, Change in x = 0.008628, Change in theta = 0.004804
+It 599: C = 2226.585967, obj(V) = 0.093041, M = 6.812905, g_ft = 0.006848, g_fc = 0.000737, g_mt = 0.001562, g_mc = 0.000886, Change = 0.017937, Change in x = 0.015976, Change in theta = 0.017937
+It 600: C = 2261.497142, obj(V) = 0.092695, M = 6.834056, g_ft = 0.029548, g_fc = 0.000705, g_mt = -0.000329, g_mc = 0.003156, Change = 0.017962, Change in x = 0.017962, Change in theta = 0.004863
+It 601: C = 2245.080913, obj(V) = 0.092852, M = 6.822067, g_ft = 0.018547, g_fc = 0.000866, g_mt = 0.000541, g_mc = 0.002599, Change = 0.010518, Change in x = 0.010518, Change in theta = 0.008117
+It 602: C = 2251.079992, obj(V) = 0.092758, M = 6.822190, g_ft = 0.018518, g_fc = 0.000412, g_mt = 0.000672, g_mc = 0.001019, Change = 0.008404, Change in x = 0.008404, Change in theta = 0.006318
+It 603: C = 2227.495976, obj(V) = 0.092978, M = 6.813880, g_ft = 0.002066, g_fc = 0.001532, g_mt = 0.000751, g_mc = -0.000009, Change = 0.009563, Change in x = 0.009563, Change in theta = 0.002343
+It 604: C = 2222.185177, obj(V) = 0.093031, M = 6.797158, g_ft = 0.000085, g_fc = 0.000489, g_mt = 0.001213, g_mc = -0.000206, Change = 0.009169, Change in x = 0.009169, Change in theta = 0.005331
+It 605: C = 2222.425646, obj(V) = 0.093019, M = 6.794280, g_ft = -0.000178, g_fc = 0.000631, g_mt = 0.000442, g_mc = -0.000195, Change = 0.009028, Change in x = 0.009028, Change in theta = 0.003014
+It 606: C = 2221.820455, obj(V) = 0.093009, M = 6.786336, g_ft = -0.000164, g_fc = 0.000476, g_mt = 0.001005, g_mc = -0.000198, Change = 0.009062, Change in x = 0.009062, Change in theta = 0.005249
+It 607: C = 2222.372806, obj(V) = 0.092994, M = 6.783450, g_ft = -0.000174, g_fc = 0.000609, g_mt = 0.001030, g_mc = -0.000192, Change = 0.009443, Change in x = 0.009443, Change in theta = 0.004838
+It 608: C = 2222.112020, obj(V) = 0.092976, M = 6.775547, g_ft = -0.000174, g_fc = 0.000478, g_mt = 0.005072, g_mc = -0.000230, Change = 0.008772, Change in x = 0.008772, Change in theta = 0.004978
+It 609: C = 2222.541111, obj(V) = 0.092963, M = 6.771739, g_ft = -0.000139, g_fc = 0.000673, g_mt = 0.000751, g_mc = -0.000217, Change = 0.008866, Change in x = 0.008866, Change in theta = 0.006854
+It 610: C = 2221.923465, obj(V) = 0.092948, M = 6.761526, g_ft = -0.000073, g_fc = 0.000537, g_mt = 0.001008, g_mc = -0.000228, Change = 0.008984, Change in x = 0.008984, Change in theta = 0.005295
+It 611: C = 2223.024660, obj(V) = 0.092926, M = 6.759404, g_ft = 0.000119, g_fc = 0.000684, g_mt = 0.001040, g_mc = -0.000229, Change = 0.009474, Change in x = 0.009474, Change in theta = 0.006473
+It 612: C = 2223.039319, obj(V) = 0.092902, M = 6.747942, g_ft = 0.000230, g_fc = 0.000520, g_mt = 0.005224, g_mc = -0.000271, Change = 0.010997, Change in x = 0.010997, Change in theta = 0.003955
+It 613: C = 2222.898731, obj(V) = 0.092889, M = 6.745619, g_ft = 0.000232, g_fc = 0.000646, g_mt = 0.000615, g_mc = -0.000363, Change = 0.009458, Change in x = 0.009458, Change in theta = 0.007626
+It 614: C = 2224.021272, obj(V) = 0.092869, M = 6.734050, g_ft = 0.000709, g_fc = 0.000501, g_mt = 0.000835, g_mc = -0.000219, Change = 0.010404, Change in x = 0.010404, Change in theta = 0.002578
+It 615: C = 2224.376586, obj(V) = 0.092839, M = 6.732232, g_ft = 0.001741, g_fc = 0.000614, g_mt = 0.001530, g_mc = 0.000053, Change = 0.015191, Change in x = 0.007707, Change in theta = 0.015191
+It 616: C = 2228.971217, obj(V) = 0.092797, M = 6.729979, g_ft = 0.003779, g_fc = 0.000421, g_mt = 0.002988, g_mc = -0.000278, Change = 0.009811, Change in x = 0.009811, Change in theta = 0.005600
+It 617: C = 2225.484877, obj(V) = 0.092809, M = 6.720950, g_ft = 0.001460, g_fc = 0.000586, g_mt = 0.001297, g_mc = -0.000435, Change = 0.007189, Change in x = 0.007189, Change in theta = 0.003168
+It 618: C = 2224.126538, obj(V) = 0.092814, M = 6.717862, g_ft = 0.000482, g_fc = 0.000486, g_mt = 0.001243, g_mc = -0.000207, Change = 0.007394, Change in x = 0.007394, Change in theta = 0.002374
+It 619: C = 2224.082706, obj(V) = 0.092805, M = 6.712499, g_ft = 0.000408, g_fc = 0.000605, g_mt = 0.000957, g_mc = -0.000191, Change = 0.006826, Change in x = 0.006826, Change in theta = 0.002223
+It 620: C = 2224.381883, obj(V) = 0.092794, M = 6.711059, g_ft = 0.000365, g_fc = 0.000501, g_mt = 0.004405, g_mc = -0.000191, Change = 0.006474, Change in x = 0.006474, Change in theta = 0.002386
+It 621: C = 2223.757499, obj(V) = 0.092791, M = 6.704763, g_ft = 0.000144, g_fc = 0.000572, g_mt = 0.000672, g_mc = -0.000171, Change = 0.006080, Change in x = 0.006080, Change in theta = 0.002309
+It 622: C = 2223.454507, obj(V) = 0.092776, M = 6.700217, g_ft = -0.000054, g_fc = 0.000758, g_mt = 0.000811, g_mc = -0.000160, Change = 0.005752, Change in x = 0.005752, Change in theta = 0.002319
+It 623: C = 2223.818428, obj(V) = 0.092772, M = 6.699845, g_ft = -0.000074, g_fc = 0.000626, g_mt = 0.000921, g_mc = -0.000177, Change = 0.005402, Change in x = 0.005402, Change in theta = 0.002476
+It 624: C = 2223.609573, obj(V) = 0.092760, M = 6.693502, g_ft = -0.000153, g_fc = 0.000530, g_mt = 0.004517, g_mc = -0.000214, Change = 0.007880, Change in x = 0.007880, Change in theta = 0.002370
+It 625: C = 2223.767827, obj(V) = 0.092753, M = 6.691594, g_ft = -0.000154, g_fc = 0.000648, g_mt = 0.000939, g_mc = -0.000197, Change = 0.008303, Change in x = 0.008303, Change in theta = 0.003530
+It 626: C = 2223.376626, obj(V) = 0.092744, M = 6.683747, g_ft = -0.000148, g_fc = 0.000497, g_mt = 0.001030, g_mc = -0.000199, Change = 0.010685, Change in x = 0.010685, Change in theta = 0.002668
+It 627: C = 2223.704579, obj(V) = 0.092730, M = 6.682598, g_ft = -0.000110, g_fc = 0.000618, g_mt = 0.001114, g_mc = -0.000192, Change = 0.008594, Change in x = 0.008594, Change in theta = 0.004659
+It 628: C = 2224.293070, obj(V) = 0.092713, M = 6.675175, g_ft = 0.000131, g_fc = 0.000518, g_mt = 0.004918, g_mc = -0.000229, Change = 0.012160, Change in x = 0.012160, Change in theta = 0.004807
+It 629: C = 2224.522637, obj(V) = 0.092690, M = 6.671856, g_ft = 0.001147, g_fc = 0.000824, g_mt = 0.004316, g_mc = -0.000138, Change = 0.011301, Change in x = 0.008419, Change in theta = 0.011301
+It 630: C = 2231.309712, obj(V) = 0.092642, M = 6.673479, g_ft = 0.005558, g_fc = 0.000245, g_mt = 0.005339, g_mc = -0.000376, Change = 0.012448, Change in x = 0.012448, Change in theta = 0.011284
+It 631: C = 2228.537269, obj(V) = 0.092645, M = 6.662168, g_ft = 0.003338, g_fc = 0.000335, g_mt = 0.003010, g_mc = -0.000461, Change = 0.008583, Change in x = 0.008583, Change in theta = 0.003718
+It 632: C = 2227.247793, obj(V) = 0.092644, M = 6.665404, g_ft = 0.002093, g_fc = 0.000417, g_mt = 0.005938, g_mc = -0.000300, Change = 0.009896, Change in x = 0.009896, Change in theta = 0.005161
+It 633: C = 2226.292970, obj(V) = 0.092642, M = 6.657875, g_ft = 0.001570, g_fc = 0.000610, g_mt = 0.001553, g_mc = -0.000258, Change = 0.009819, Change in x = 0.009819, Change in theta = 0.002799
+It 634: C = 2224.490158, obj(V) = 0.092645, M = 6.652343, g_ft = 0.000755, g_fc = 0.000520, g_mt = 0.001330, g_mc = -0.000250, Change = 0.009493, Change in x = 0.009493, Change in theta = 0.004832
+It 635: C = 2224.526757, obj(V) = 0.092641, M = 6.650755, g_ft = 0.000379, g_fc = 0.000686, g_mt = 0.001167, g_mc = -0.000188, Change = 0.009248, Change in x = 0.009248, Change in theta = 0.007442
+It 636: C = 2224.047537, obj(V) = 0.092633, M = 6.646403, g_ft = 0.000366, g_fc = 0.000525, g_mt = 0.003416, g_mc = -0.000306, Change = 0.009280, Change in x = 0.009280, Change in theta = 0.005300
+It 637: C = 2223.886822, obj(V) = 0.092624, M = 6.642773, g_ft = 0.000037, g_fc = 0.000663, g_mt = 0.000972, g_mc = 0.002280, Change = 0.008790, Change in x = 0.008790, Change in theta = 0.002194
+It 638: C = 2222.918684, obj(V) = 0.092625, M = 6.637240, g_ft = -0.000134, g_fc = 0.000520, g_mt = 0.001181, g_mc = -0.000261, Change = 0.008656, Change in x = 0.008656, Change in theta = 0.002543
+It 639: C = 2223.505774, obj(V) = 0.092615, M = 6.636178, g_ft = -0.000147, g_fc = 0.000637, g_mt = 0.001221, g_mc = -0.000172, Change = 0.008125, Change in x = 0.008125, Change in theta = 0.002622
+It 640: C = 2223.247708, obj(V) = 0.092604, M = 6.631550, g_ft = -0.000142, g_fc = 0.000526, g_mt = 0.005088, g_mc = -0.000223, Change = 0.007964, Change in x = 0.007964, Change in theta = 0.003118
+It 641: C = 2223.522284, obj(V) = 0.092596, M = 6.629327, g_ft = -0.000059, g_fc = 0.000662, g_mt = 0.001271, g_mc = -0.000195, Change = 0.007601, Change in x = 0.007601, Change in theta = 0.004269
+It 642: C = 2224.210460, obj(V) = 0.092560, M = 6.626015, g_ft = 0.000325, g_fc = 0.001459, g_mt = 0.000885, g_mc = 0.000010, Change = 0.007308, Change in x = 0.007308, Change in theta = 0.006227
+It 643: C = 2225.597864, obj(V) = 0.092563, M = 6.627777, g_ft = 0.001214, g_fc = 0.000658, g_mt = 0.001322, g_mc = -0.000172, Change = 0.009915, Change in x = 0.006664, Change in theta = 0.009915
+It 644: C = 2226.466857, obj(V) = 0.092548, M = 6.619274, g_ft = 0.001923, g_fc = 0.000488, g_mt = 0.007165, g_mc = -0.000331, Change = 0.012943, Change in x = 0.007493, Change in theta = 0.012943
+It 645: C = 2226.455270, obj(V) = 0.092539, M = 6.623118, g_ft = 0.002132, g_fc = 0.000585, g_mt = 0.004783, g_mc = -0.000353, Change = 0.008365, Change in x = 0.006066, Change in theta = 0.008365
+It 646: C = 2227.302592, obj(V) = 0.092530, M = 6.611201, g_ft = 0.002635, g_fc = 0.000400, g_mt = 0.002648, g_mc = -0.000333, Change = 0.006311, Change in x = 0.006311, Change in theta = 0.005471
+It 647: C = 2226.085861, obj(V) = 0.092530, M = 6.618268, g_ft = 0.001454, g_fc = 0.000627, g_mt = 0.001548, g_mc = -0.000237, Change = 0.005796, Change in x = 0.005796, Change in theta = 0.003119
+It 648: C = 2224.386025, obj(V) = 0.092533, M = 6.606526, g_ft = 0.000821, g_fc = 0.000528, g_mt = 0.001827, g_mc = -0.000184, Change = 0.005766, Change in x = 0.005766, Change in theta = 0.002253
+It 649: C = 2224.401701, obj(V) = 0.092532, M = 6.610869, g_ft = 0.000249, g_fc = 0.000709, g_mt = 0.001104, g_mc = -0.000183, Change = 0.005520, Change in x = 0.005520, Change in theta = 0.002183
+It 650: C = 2223.358710, obj(V) = 0.092531, M = 6.601735, g_ft = 0.000112, g_fc = 0.000558, g_mt = 0.001368, g_mc = -0.000211, Change = 0.005439, Change in x = 0.005439, Change in theta = 0.002258
+It 651: C = 2223.935172, obj(V) = 0.092522, M = 6.603037, g_ft = 0.000150, g_fc = 0.000716, g_mt = 0.001162, g_mc = -0.000197, Change = 0.005212, Change in x = 0.005212, Change in theta = 0.003028
+It 652: C = 2223.433283, obj(V) = 0.092516, M = 6.597803, g_ft = 0.000048, g_fc = 0.000720, g_mt = 0.002158, g_mc = -0.000226, Change = 0.006468, Change in x = 0.006468, Change in theta = 0.004579
+It 653: C = 2223.877801, obj(V) = 0.092506, M = 6.598283, g_ft = -0.001279, g_fc = 0.001062, g_mt = 0.000906, g_mc = -0.000237, Change = 0.005803, Change in x = 0.005803, Change in theta = 0.004339
+It 654: C = 2225.694164, obj(V) = 0.092468, M = 6.594750, g_ft = -0.000057, g_fc = 0.001158, g_mt = 0.001077, g_mc = -0.000300, Change = 0.004680, Change in x = 0.004680, Change in theta = 0.004534
+It 655: C = 2226.343847, obj(V) = 0.092459, M = 6.594492, g_ft = -0.000027, g_fc = 0.001291, g_mt = 0.000842, g_mc = -0.000247, Change = 0.005286, Change in x = 0.005286, Change in theta = 0.004469
+It 656: C = 2226.341231, obj(V) = 0.092449, M = 6.590764, g_ft = 0.000241, g_fc = 0.001095, g_mt = 0.004913, g_mc = -0.000305, Change = 0.009038, Change in x = 0.009038, Change in theta = 0.006324
+It 657: C = 2227.278525, obj(V) = 0.092441, M = 6.591634, g_ft = 0.000568, g_fc = 0.001114, g_mt = 0.001439, g_mc = -0.000295, Change = 0.006361, Change in x = 0.006361, Change in theta = 0.004179
+It 658: C = 2227.050337, obj(V) = 0.092441, M = 6.585865, g_ft = 0.001464, g_fc = 0.000633, g_mt = 0.001383, g_mc = -0.000279, Change = 0.014125, Change in x = 0.014125, Change in theta = 0.005218
+It 659: C = 2232.779075, obj(V) = 0.092388, M = 6.588316, g_ft = 0.004767, g_fc = 0.000714, g_mt = 0.001544, g_mc = -0.000307, Change = 0.010982, Change in x = 0.010982, Change in theta = 0.002692
+It 660: C = 2228.629112, obj(V) = 0.092421, M = 6.587147, g_ft = 0.001646, g_fc = 0.000467, g_mt = 0.003979, g_mc = -0.000321, Change = 0.004398, Change in x = 0.004398, Change in theta = 0.002249
+It 661: C = 2226.782636, obj(V) = 0.092431, M = 6.581224, g_ft = 0.000909, g_fc = 0.000625, g_mt = 0.000940, g_mc = -0.000211, Change = 0.005703, Change in x = 0.005703, Change in theta = 0.002175
+It 662: C = 2227.838458, obj(V) = 0.092417, M = 6.579778, g_ft = 0.001795, g_fc = 0.000476, g_mt = 0.001118, g_mc = -0.000241, Change = 0.004738, Change in x = 0.004738, Change in theta = 0.002211
+It 663: C = 2226.919637, obj(V) = 0.092423, M = 6.578897, g_ft = 0.000680, g_fc = 0.000588, g_mt = 0.000893, g_mc = -0.000217, Change = 0.003490, Change in x = 0.003490, Change in theta = 0.002084
+It 664: C = 2225.437656, obj(V) = 0.092428, M = 6.575427, g_ft = 0.000074, g_fc = 0.000493, g_mt = 0.002173, g_mc = -0.000201, Change = 0.003437, Change in x = 0.003437, Change in theta = 0.002212
+It 665: C = 2225.612071, obj(V) = 0.092424, M = 6.573387, g_ft = -0.000070, g_fc = 0.000612, g_mt = 0.000991, g_mc = -0.000174, Change = 0.003286, Change in x = 0.003286, Change in theta = 0.002109
+It 666: C = 2224.857064, obj(V) = 0.092422, M = 6.568836, g_ft = -0.000115, g_fc = 0.000485, g_mt = 0.001127, g_mc = -0.000185, Change = 0.003575, Change in x = 0.003575, Change in theta = 0.002217
+It 667: C = 2225.369690, obj(V) = 0.092414, M = 6.569010, g_ft = -0.000124, g_fc = 0.000613, g_mt = 0.001221, g_mc = -0.000172, Change = 0.003104, Change in x = 0.003104, Change in theta = 0.002010
+It 668: C = 2225.086413, obj(V) = 0.092406, M = 6.563739, g_ft = -0.000102, g_fc = 0.000497, g_mt = 0.004701, g_mc = -0.000207, Change = 0.006313, Change in x = 0.006313, Change in theta = 0.002775
+It 669: C = 2225.383717, obj(V) = 0.092400, M = 6.563796, g_ft = 0.000033, g_fc = 0.000653, g_mt = 0.001201, g_mc = -0.000193, Change = 0.005042, Change in x = 0.003014, Change in theta = 0.005042
+It 670: C = 2225.364985, obj(V) = 0.092391, M = 6.556473, g_ft = 0.000526, g_fc = 0.000524, g_mt = 0.001720, g_mc = -0.000219, Change = 0.007491, Change in x = 0.007491, Change in theta = 0.006469
+It 671: C = 2226.572831, obj(V) = 0.092375, M = 6.559372, g_ft = 0.001210, g_fc = 0.000660, g_mt = 0.003104, g_mc = -0.000237, Change = 0.008756, Change in x = 0.004139, Change in theta = 0.008756
+It 672: C = 2228.353611, obj(V) = 0.092354, M = 6.555952, g_ft = 0.002246, g_fc = 0.000480, g_mt = 0.005567, g_mc = -0.000280, Change = 0.007036, Change in x = 0.007036, Change in theta = 0.004820
+It 673: C = 2228.461617, obj(V) = 0.092348, M = 6.550622, g_ft = 0.002781, g_fc = 0.000672, g_mt = 0.001701, g_mc = -0.000092, Change = 0.006854, Change in x = 0.006854, Change in theta = 0.004617
+It 674: C = 2231.044123, obj(V) = 0.092316, M = 6.560302, g_ft = 0.004774, g_fc = 0.000522, g_mt = 0.002119, g_mc = 0.000298, Change = 0.007834, Change in x = 0.007834, Change in theta = 0.003059
+It 675: C = 2230.946700, obj(V) = 0.092319, M = 6.548198, g_ft = 0.003860, g_fc = 0.000661, g_mt = 0.002077, g_mc = 0.000217, Change = 0.006066, Change in x = 0.006066, Change in theta = 0.002511
+It 676: C = 2228.497432, obj(V) = 0.092328, M = 6.553734, g_ft = 0.002383, g_fc = 0.000513, g_mt = 0.003319, g_mc = 0.000099, Change = 0.002978, Change in x = 0.002978, Change in theta = 0.002286
+It 677: C = 2225.894875, obj(V) = 0.092356, M = 6.547661, g_ft = 0.000263, g_fc = 0.000675, g_mt = 0.001228, g_mc = -0.000151, Change = 0.004380, Change in x = 0.004380, Change in theta = 0.002347
+It 678: C = 2224.587596, obj(V) = 0.092361, M = 6.543443, g_ft = -0.000097, g_fc = 0.000528, g_mt = 0.001572, g_mc = -0.000196, Change = 0.004316, Change in x = 0.004316, Change in theta = 0.002188
+It 679: C = 2225.068008, obj(V) = 0.092355, M = 6.544090, g_ft = -0.000121, g_fc = 0.000659, g_mt = 0.001301, g_mc = -0.000179, Change = 0.004524, Change in x = 0.004524, Change in theta = 0.002160
+It 680: C = 2224.607152, obj(V) = 0.092351, M = 6.539675, g_ft = -0.000123, g_fc = 0.000551, g_mt = 0.003466, g_mc = -0.000208, Change = 0.004774, Change in x = 0.004774, Change in theta = 0.002186
+It 681: C = 2225.012665, obj(V) = 0.092344, M = 6.539756, g_ft = -0.000130, g_fc = 0.000877, g_mt = 0.000982, g_mc = -0.000188, Change = 0.008888, Change in x = 0.008888, Change in theta = 0.002306
+It 682: C = 2224.638257, obj(V) = 0.092331, M = 6.535829, g_ft = -0.000134, g_fc = 0.001235, g_mt = 0.001558, g_mc = -0.000244, Change = 0.008551, Change in x = 0.008551, Change in theta = 0.005321
+It 683: C = 2226.323651, obj(V) = 0.092306, M = 6.538358, g_ft = 0.000357, g_fc = 0.001927, g_mt = 0.000836, g_mc = -0.000294, Change = 0.010805, Change in x = 0.007381, Change in theta = 0.010805
+It 684: C = 2226.297511, obj(V) = 0.092298, M = 6.534464, g_ft = 0.001309, g_fc = 0.001310, g_mt = 0.006574, g_mc = -0.000379, Change = 0.016923, Change in x = 0.007136, Change in theta = 0.016923
+It 685: C = 2231.003675, obj(V) = 0.092278, M = 6.533697, g_ft = 0.003759, g_fc = 0.000708, g_mt = 0.002387, g_mc = -0.000423, Change = 0.006811, Change in x = 0.005671, Change in theta = 0.006811
+It 686: C = 2225.139703, obj(V) = 0.092323, M = 6.529665, g_ft = 0.000461, g_fc = 0.000483, g_mt = 0.001787, g_mc = -0.000303, Change = 0.006453, Change in x = 0.006453, Change in theta = 0.004179
+It 687: C = 2225.141066, obj(V) = 0.092321, M = 6.529555, g_ft = 0.000180, g_fc = 0.000636, g_mt = 0.001325, g_mc = -0.000195, Change = 0.005929, Change in x = 0.005929, Change in theta = 0.003006
+It 688: C = 2224.223660, obj(V) = 0.092321, M = 6.525075, g_ft = 0.000003, g_fc = 0.000506, g_mt = 0.002565, g_mc = -0.000209, Change = 0.006582, Change in x = 0.006582, Change in theta = 0.004492
+It 689: C = 2225.020485, obj(V) = 0.092313, M = 6.526948, g_ft = 0.000002, g_fc = 0.000658, g_mt = 0.003665, g_mc = -0.000211, Change = 0.006502, Change in x = 0.006502, Change in theta = 0.002588
+It 690: C = 2223.849104, obj(V) = 0.092315, M = 6.520153, g_ft = -0.000070, g_fc = 0.000523, g_mt = 0.001259, g_mc = -0.000217, Change = 0.006624, Change in x = 0.006624, Change in theta = 0.002211
+It 691: C = 2224.497457, obj(V) = 0.092307, M = 6.522313, g_ft = -0.000115, g_fc = 0.000675, g_mt = 0.001396, g_mc = -0.000188, Change = 0.006646, Change in x = 0.006646, Change in theta = 0.002262
+Exit: converged after 691 iterations | V = 0.0923 | c/c_max = 0.4843 | max(g) = 0.0014 | M = 6.52 %
+Elapsed time: 163.1 s
+separated  load 0.80: converged V = 0.0923  (691 iterations)
