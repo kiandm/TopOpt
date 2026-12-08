@@ -11,7 +11,7 @@ switch opts.agg
     case 'separated'
         [g, dg_dx, dg_dtheta, FailIdx, vonMises] = Hashin_separated( ...
             U, dK, KE0, xphy, penal, numele, gs, edofMat, coords, conn, matprop, strength, freedofs, dphix_ref, dphiy_ref, opts);
-    case 'smoothmax'
+    case {'smoothmax', 'smoothmax_g'}
         [g, dg_dx, dg_dtheta, FailIdx, vonMises] = Hashin_smoothmax( ...
             U, dK, KE0, xphy, penal, numele, gs, edofMat, coords, conn, matprop, strength, freedofs, dphix_ref, dphiy_ref, opts);
     otherwise

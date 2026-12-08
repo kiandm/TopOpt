@@ -77,7 +77,7 @@ if opts.theta_fixed, xmin_theta = theta - 1e-4; xmax_theta = theta + 1e-4; end  
 % INITIALIZE MMA OPTIMIZER
 %Reference from: https://www.top3d.app/tutorials/3d-topology-optimization-using-method-of-moving-asymptotes-top3dmma
 % m     = 2;                          % The number of general constraints.
-nHS   = 4;  if strcmp(opts.agg, 'smoothmax'), nHS = 1; end   % number of failure constraints
+nHS   = 4;  if startsWith(opts.agg,'smoothmax'), nHS = 1; end   % number of failure constraints
 m     = 1 + nHS;                    % general constraints: compliance + failure constraint(s)
 n     = numel(xval);                % The number of design variables x_j.
 xmin  = [xmin_x; xmin_theta];       % Column vector with the lower bounds for the variables x_j.

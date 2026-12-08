@@ -5,7 +5,7 @@
 %   Slurm  :  array task k runs ONE run (tasks 1..n = aggs{1}, n+1..2n = aggs{2}); afterwards run  summarisePairs(ndiv)
 addpath('Functions');  if ~exist('Results','dir'), mkdir('Results'); end
 %% settings (edit here)
-aggs  = {'separated', 'smoothmax'};
+aggs  = {'separated', 'smoothmax', 'smoothmax_g'};
 loads = [0.76 0.78 0.80];
 %loads = 0.76:0.01:0.90;                  % load_scale instances (0.74 - 0.86 was the feasible window in my ndiv = 50 runs)
 c_rel = 30;                              % c_max = c_rel * compliance of the solid starting design

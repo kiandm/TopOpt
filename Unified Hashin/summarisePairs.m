@@ -6,7 +6,7 @@ function S = summarisePairs(ndiv, aggs, doPlot)
 % active = modes whose MMA shadow price exceeds 1e-3 (trust it only in a converged or nearly converged run)
 % exit*  = a failure-row multiplier sits at the MMA cap (c_MMA/fscale): the last subproblem was infeasible, so the run is stalled, not at a KKT point
 % norm ratio = ||smooth-max||_P / max_k ||mode k||_P on the SEPARATED design: how much stricter the single norm is on that design
-if nargin < 2 || isempty(aggs), aggs = {'separated', 'smoothmax'}; end
+if nargin < 2 || isempty(aggs), aggs = {'separated', 'smoothmax', 'smoothmax_g'}; end
 if nargin < 3, doPlot = true; end
 tolfeas = 0.02;   modes = {'ft','fc','mt','mc'};
 loads = [];

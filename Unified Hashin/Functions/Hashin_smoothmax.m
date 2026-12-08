@@ -74,15 +74,26 @@ for e = 1:numele
             vonMises(e) = vonMises(e) + vm_gp / 4;
             %% ---- Hashin failure index at this Gauss point (Dong et al. 2025, Eqs. 12-16) ----
             % Hf = heavisideBlend(Xt, Xc, s1, delta_f);   % Eq. 12, blends the ALLOWABLE, not the index
-            % Hm = heavisideBlend(Yt, Yc, s2, delta_m);     
-            s1c = min(max(s1, -delta_f), delta_f);
-            Hf = 0.75*(Xt-Xc)*(s1c/delta_f - s1c^3/(3*delta_f^3)) + (Xt+Xc)/2;
-            s2c = min(max(s2, -delta_m), delta_m);
-            Hm = 0.75*(Yt-Yc)*(s2c/delta_m - s2c^3/(3*delta_m^3)) + (Yt+Yc)/2;
-            
-            FI_f = sqrt((s1/Hf)^2 + (t12/S)^2 + opts.eps_sq);         % Eq. 13
-            FI_m = sqrt((s2/Hm)^2 + (t12/S)^2 + opts.eps_sq);         % Eq. 14           
-            diff_fm = FI_f - FI_m;
+            % Hm = heavisideBlend(Yt, Yc, s2, delta_m);    
+
+            gated = strcmp(opts.agg, 'smoothmax_g');
+            if gated
+                kg = opts.k_gate;
+                g1 = 1/(1+exp(-kg*s1));  g2 = 1/(1+exp(-kg*s2));
+                dg1 = kg*g1*(1-g1);      dg2 = kg*g2*(1-g2);
+                a_f = (s1/Xt)^2;  b_f = (s1/Xc)^2;  a_m = (s2/Yt)^2;  b_m = (s2/Yc)^2;
+                FI_f = sqrt(g1*a_f + (1-g1)*b_f + (t12/S)^2 + opts.eps_sq);
+                FI_m = sqrt(g2*a_m + (1-g2)*b_m + (t12/S)^2 + opts.eps_sq);
+            else
+                % existing Dong block: s1c, Hf, s2c, Hm, FI_f, FI_m (Eqs. 12-14), unchanged
+                s1c = min(max(s1, -delta_f), delta_f);
+                Hf = 0.75*(Xt-Xc)*(s1c/delta_f - s1c^3/(3*delta_f^3)) + (Xt+Xc)/2;
+                s2c = min(max(s2, -delta_m), delta_m);
+                Hm = 0.75*(Yt-Yc)*(s2c/delta_m - s2c^3/(3*delta_m^3)) + (Yt+Yc)/2;
+                FI_f = sqrt((s1/Hf)^2 + (t12/S)^2 + opts.eps_sq);         % Eq. 13
+                FI_m = sqrt((s2/Hm)^2 + (t12/S)^2 + opts.eps_sq);         % Eq. 14 
+            end
+            diff_fm = FI_f - FI_m;  % keep the lines that follow
             root_fm = sqrt(diff_fm^2 + eps_max);
             H_gp = 0.5*((FI_f+FI_m) + root_fm - sqrt(eps_max));   % Eq. 16 (corrected)          
             H_e = H_e + H_gp * wt * jac / Ae;
@@ -90,12 +101,21 @@ for e = 1:numele
             %% ---- derivatives of H_gp w.r.t. (s1, s2, t12) ----
             %dHf_ds1 = dHeavisideBlend(Xt, Xc, s1, delta_f);
             %dHm_ds2 = dHeavisideBlend(Yt, Yc, s2, delta_m); 
-            dHf_ds1 = 0.75*(Xt-Xc)*(1/delta_f - s1c^2/delta_f^3);
-            dHm_ds2 = 0.75*(Yt-Yc)*(1/delta_m - s2c^2/delta_m^3);
-            dFIf_ds1  = (1/FI_f) * (s1/Hf) * (1/Hf - s1/Hf^2*dHf_ds1);   % Eq. 34
-            dFIf_dt12 = (1/FI_f) * (t12/S^2);
-            dFIm_ds2  = (1/FI_m) * (s2/Hm) * (1/Hm - s2/Hm^2*dHm_ds2);   % Eq. 35
-            dFIm_dt12 = (1/FI_m) * (t12/S^2);           
+
+            if gated
+                dFIf_ds1  = (dg1*(a_f-b_f) + 2*s1*(g1/Xt^2 + (1-g1)/Xc^2)) / (2*FI_f);
+                dFIm_ds2  = (dg2*(a_m-b_m) + 2*s2*(g2/Yt^2 + (1-g2)/Yc^2)) / (2*FI_m);
+                dFIf_dt12 = (t12/S^2)/FI_f;
+                dFIm_dt12 = (t12/S^2)/FI_m;
+            else
+                % existing Dong derivatives (Eqs. 34-35), unchanged
+                dHf_ds1 = 0.75*(Xt-Xc)*(1/delta_f - s1c^2/delta_f^3);
+                dHm_ds2 = 0.75*(Yt-Yc)*(1/delta_m - s2c^2/delta_m^3);
+                dFIf_ds1  = (1/FI_f) * (s1/Hf) * (1/Hf - s1/Hf^2*dHf_ds1);   % Eq. 34
+                dFIf_dt12 = (1/FI_f) * (t12/S^2);
+                dFIm_ds2  = (1/FI_m) * (s2/Hm) * (1/Hm - s2/Hm^2*dHm_ds2);   % Eq. 35
+                dFIm_dt12 = (1/FI_m) * (t12/S^2); 
+            end
             dmax_dFIf = 0.5 + 0.5*diff_fm/root_fm;    % Eq. 32
             dmax_dFIm = 0.5 - 0.5*diff_fm/root_fm;    % Eq. 33            
             psi = [ dmax_dFIf * dFIf_ds1;

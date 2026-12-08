@@ -2,7 +2,7 @@
 % SAME optimiser as main_heaviside.m (there is no second copy of the optimisation loop to drift out of date).
 % Run this ONCE per formulation, e.g. after changing Hashin.m. Edit opts for the formulation to be checked.
 clear; clc; close all;
-opts = struct('agg', 'smoothmax', 'p', 8, 'ndiv', 50, 'maxiter', 175, 'plot', false, 'save', false);   % set 'agg' to 'separated' or 'smoothmax' and run once for each
+opts = struct('agg', 'smoothmax_g', 'p', 8, 'ndiv', 50, 'maxiter', 175, 'plot', false, 'save', false);   % set 'agg' to 'separated' or 'smoothmax' and run once for each
 main_heaviside;        % runs the optimiser. The workspace (xval, H, Hs, Ht, beta, eta, F, nHS, opts, ...) is shared with this script.
 %%
 % Finite difference checks

@@ -65,7 +65,7 @@ opts = d;
 
 % ---- validation --------------------------------------------------------------------------
 oneOf(opts, 'problem',     {'Lbrac60', 'mbb', 'cantilever'});
-oneOf(opts, 'agg',         {'separated', 'smoothmax'});
+oneOf(opts, 'agg',         {'separated', 'smoothmax', 'smoothmax_g'});
 oneOf(opts, 'gate',        {'sigmoid'}, '  (the cubic gate is added in Phase 2)');
 oneOf(opts, 'pcorr',       {'off'},     '  (the adaptive correction is added in Phase 2)');
 oneOf(opts, 'thetafilter', {'double'},  '  (the continuity filter is added in Phase 2)');
