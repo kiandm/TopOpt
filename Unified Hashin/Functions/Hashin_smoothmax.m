@@ -93,7 +93,7 @@ for e = 1:numele
                 FI_f = sqrt((s1/Hf)^2 + (t12/S)^2 + opts.eps_sq);         % Eq. 13
                 FI_m = sqrt((s2/Hm)^2 + (t12/S)^2 + opts.eps_sq);         % Eq. 14 
             end
-            diff_fm = FI_f - FI_m;  % keep the lines that follow
+            diff_fm = FI_f - FI_m; 
             root_fm = sqrt(diff_fm^2 + eps_max);
             H_gp = 0.5*((FI_f+FI_m) + root_fm - sqrt(eps_max));   % Eq. 16 (corrected)          
             H_e = H_e + H_gp * wt * jac / Ae;

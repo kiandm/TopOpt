@@ -15,7 +15,7 @@
 #SBATCH -c 1
 #SBATCH --mem=6G
 #SBATCH -t 0-02:00:00
-#SBATCH --array=1-30%15
+#SBATCH --array=1-15%15
 #SBATCH -o logs/%x_%A_%a.out
 
 module load matlab/R2023a
