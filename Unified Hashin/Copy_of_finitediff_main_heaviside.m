@@ -77,7 +77,7 @@ h_fd = 1e-5;
 filename = sprintf('finitediff_%s_P%g_h%g.txt', opts.agg, opts.p, h_fd);
 fileID = fopen(filename, 'w');
 
-nCheck = 400;   % elements checked: 1600 = every element at 50 divisions (slow); use about 400 for a quick run
+nCheck = 1600;   % elements checked: 1600 = every element at 50 divisions (slow); use about 400 for a quick run
 check_elems = unique([1, numele, round(linspace(1, numele, nCheck))]);
 modeNames = {'ft','fc','mt','mc'};  if nHS == 1, modeNames = {'H'}; end
 

@@ -1,7 +1,6 @@
 function S = summarisePairs(ndiv, aggs, doPlot)
 % SUMMARISEPAIRS  One row per load from the files scenarioPairs.m saved: Results/scenarioPairs_<agg>_s<load>_ndiv<ndiv>.mat
 %   summarisePairs(50)         also after the Slurm tasks have finished (copy Results/ back first)
-% Run as summarisePairs(50, {'separated', 'smoothmax_g'}) or summarisePairs(50, {'separated', 'smoothmax'})
 % own g  = worst of the compliance constraint and the failure constraint(s) the run optimised; feasible if <= 0.02
 % gpAll / gpP99 = worst / 99th-percentile Gauss-point index of the final design, REAL strengths (> 1 means a Gauss point fails)
 % active = modes whose MMA shadow price exceeds 1e-3 (trust it only in a converged or nearly converged run)
