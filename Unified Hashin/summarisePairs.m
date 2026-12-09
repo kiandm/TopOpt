@@ -11,7 +11,7 @@ if nargin < 3, doPlot = true; end
 tolfeas = 0.02;   modes = {'ft','fc','mt','mc'};
 loads = [];
 for ia = 1:2
-    d = dir(fullfile('Results', sprintf('scenarioPairs_%s_s*_ndiv%d.mat', aggs{ia}, ndiv)));
+    d = dir(fullfile('scenario pairs results', sprintf('scenarioPairs_%s_s*_ndiv%d.mat', aggs{ia}, ndiv)));
     for k = 1:numel(d)
         t = regexp(d(k).name, '_s([0-9.]+)_ndiv', 'tokens', 'once');
         loads(end+1) = str2double(t{1});                                    %#ok<AGROW>
